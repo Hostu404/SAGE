@@ -1,574 +1,574 @@
 {
- "generated": "2026-11-21T15:06:25Z",
- "data_through": "2026-10",
+ "generated": "2026-12-21T16:12:37Z",
+ "data_through": "2026-11",
  "forecasts_made_from": "2018-01",
- "forecasts_made_to": "2026-09",
+ "forecasts_made_to": "2026-10",
  "results": [
   {
    "question": "fighting",
    "title": "Deadly fighting",
    "text": "At least 25 people killed in fighting involving the government",
    "ahead": 1,
-   "forecasts": 13650,
-   "happened": 1739,
+   "forecasts": 13780,
+   "happened": 1757,
    "first_month": 24216,
-   "last_month": 24320,
+   "last_month": 24321,
    "brier": {
-    "base_rate": 0.11205445481761227,
-    "last_month": 0.0351222451891509,
-    "sage": 0.0269523735244579
+    "base_rate": 0.11213584826796917,
+    "last_month": 0.03502506665166645,
+    "sage": 0.026957235205974275
    },
    "log_loss": {
-    "base_rate": 0.3860519399026874,
-    "last_month": 0.12431580334339086,
-    "sage": 0.09086250005713278
+    "base_rate": 0.38626947185252647,
+    "last_month": 0.12399655934860176,
+    "sage": 0.09083395870639416
    },
    "auc": {
-    "base_rate": 0.5314154302064638,
-    "last_month": 0.9676663643317032,
-    "sage": 0.9879017173034683
+    "base_rate": 0.5312931801980183,
+    "last_month": 0.9680330021982624,
+    "sage": 0.9879487527486566
    },
-   "skill_vs_base_rate": 0.7594707540335859,
-   "skill_vs_last_month": 0.23261245460516966,
+   "skill_vs_base_rate": 0.759601986141354,
+   "skill_vs_last_month": 0.2303444994388988,
    "calibration": [
     {
      "from": 0.0,
      "to": 0.02,
-     "forecasts": 10064,
-     "said": 0.0024771259353144875,
-     "happened": 0.0013910969793322733
+     "forecasts": 10141,
+     "said": 0.0024432671014695873,
+     "happened": 0.0012819248594813134
     },
     {
      "from": 0.02,
      "to": 0.05,
-     "forecasts": 640,
-     "said": 0.03191409149673834,
-     "happened": 0.0265625
+     "forecasts": 656,
+     "said": 0.03185086582339685,
+     "happened": 0.024390243902439025
     },
     {
      "from": 0.05,
      "to": 0.1,
-     "forecasts": 376,
-     "said": 0.07221615026450755,
-     "happened": 0.05585106382978723
+     "forecasts": 373,
+     "said": 0.07145836726101416,
+     "happened": 0.05093833780160858
     },
     {
      "from": 0.1,
      "to": 0.2,
-     "forecasts": 336,
-     "said": 0.1449516256130559,
-     "happened": 0.13095238095238096
+     "forecasts": 347,
+     "said": 0.143383294989772,
+     "happened": 0.13544668587896252
     },
     {
      "from": 0.2,
      "to": 0.35,
-     "forecasts": 331,
-     "said": 0.2763849168472815,
-     "happened": 0.29003021148036257
+     "forecasts": 341,
+     "said": 0.27513914218628455,
+     "happened": 0.2756598240469208
     },
     {
      "from": 0.35,
      "to": 0.5,
      "forecasts": 260,
-     "said": 0.4231643067212448,
-     "happened": 0.4346153846153846
+     "said": 0.4244943902011746,
+     "happened": 0.4576923076923077
     },
     {
      "from": 0.5,
      "to": 0.65,
-     "forecasts": 212,
-     "said": 0.5785609472126644,
-     "happened": 0.5801886792452831
+     "forecasts": 222,
+     "said": 0.5788330874538062,
+     "happened": 0.5855855855855856
     },
     {
      "from": 0.65,
      "to": 0.8,
-     "forecasts": 222,
-     "said": 0.7293540884928428,
-     "happened": 0.7342342342342343
+     "forecasts": 217,
+     "said": 0.7286336212938812,
+     "happened": 0.7419354838709677
     },
     {
      "from": 0.8,
      "to": 0.9,
-     "forecasts": 215,
-     "said": 0.8560719988346718,
-     "happened": 0.8325581395348837
+     "forecasts": 211,
+     "said": 0.8558424968559805,
+     "happened": 0.8246445497630331
     },
     {
      "from": 0.9,
      "to": 0.95,
-     "forecasts": 214,
-     "said": 0.9279360439631058,
-     "happened": 0.9626168224299065
+     "forecasts": 222,
+     "said": 0.9275942140159169,
+     "happened": 0.9504504504504504
     },
     {
      "from": 0.95,
      "to": 1.0,
-     "forecasts": 780,
-     "said": 0.9750090937418825,
-     "happened": 0.9782051282051282
+     "forecasts": 790,
+     "said": 0.9753886111058394,
+     "happened": 0.9784810126582278
     }
    ],
    "new": {
-    "forecasts": 10750,
+    "forecasts": 10847,
     "happened": 51,
-    "auc": 0.9310674078024518,
-    "flagged": 20,
-    "flagged_and_happened": 6,
-    "mean_when_happened": 0.08852608718001234,
-    "mean_when_calm": 0.0056614785387673365
+    "auc": 0.9320227535252709,
+    "flagged": 21,
+    "flagged_and_happened": 7,
+    "mean_when_happened": 0.09111491560035512,
+    "mean_when_calm": 0.00566435177890247
    },
    "by_year": [
     {
      "year": 2018,
      "forecasts": 1560,
      "happened": 168,
-     "sage_brier": 0.026866232214676974,
-     "skill_vs_last_month": 0.22285403157851558
+     "sage_brier": 0.026671963325064843,
+     "skill_vs_last_month": 0.22847354990715218
     },
     {
      "year": 2019,
      "forecasts": 1560,
      "happened": 183,
-     "sage_brier": 0.02917965335767884,
-     "skill_vs_last_month": 0.23800125097062907
+     "sage_brier": 0.02931487322180932,
+     "skill_vs_last_month": 0.23447011350136815
     },
     {
      "year": 2020,
      "forecasts": 1560,
      "happened": 184,
-     "sage_brier": 0.026189440397925878,
-     "skill_vs_last_month": 0.21840157750708156
+     "sage_brier": 0.026172357916651796,
+     "skill_vs_last_month": 0.21891138757607198
     },
     {
      "year": 2021,
      "forecasts": 1560,
      "happened": 196,
-     "sage_brier": 0.024516814339281164,
-     "skill_vs_last_month": 0.298659467574812
+     "sage_brier": 0.024606909658876228,
+     "skill_vs_last_month": 0.29608215477473177
     },
     {
      "year": 2022,
      "forecasts": 1560,
      "happened": 193,
-     "sage_brier": 0.022278646092757787,
-     "skill_vs_last_month": 0.292791483364112
+     "sage_brier": 0.022319059846113983,
+     "skill_vs_last_month": 0.29150859793006323
     },
     {
      "year": 2023,
      "forecasts": 1560,
      "happened": 188,
-     "sage_brier": 0.02702320963226422,
-     "skill_vs_last_month": 0.19296456998601952
+     "sage_brier": 0.027079462268015084,
+     "skill_vs_last_month": 0.1912846115095691
     },
     {
      "year": 2024,
      "forecasts": 1560,
      "happened": 233,
-     "sage_brier": 0.02554375357987388,
-     "skill_vs_last_month": 0.22413677269362453
+     "sage_brier": 0.025356064544925675,
+     "skill_vs_last_month": 0.2298376192794478
     },
     {
      "year": 2025,
      "forecasts": 1560,
      "happened": 224,
-     "sage_brier": 0.03285365046702225,
-     "skill_vs_last_month": 0.15596932878189074
+     "sage_brier": 0.03266171028571339,
+     "skill_vs_last_month": 0.16090039116798582
+    },
+    {
+     "year": 2026,
+     "forecasts": 1300,
+     "happened": 188,
+     "sage_brier": 0.02872781190272293,
+     "skill_vs_last_month": 0.23331233921257333
+    }
+   ],
+   "views": {
+    "forecasts": 7482,
+    "from": 24264,
+    "to": 24321,
+    "sage": 0.027387782715871375,
+    "views": 0.037227599779470724,
+    "last_month": 0.035038251916180284,
+    "average": 0.02940255177091
+   }
+  },
+  {
+   "question": "fighting",
+   "title": "Deadly fighting",
+   "text": "At least 25 people killed in fighting involving the government",
+   "ahead": 2,
+   "forecasts": 13650,
+   "happened": 1745,
+   "first_month": 24216,
+   "last_month": 24320,
+   "brier": {
+    "base_rate": 0.11240817074236643,
+    "last_month": 0.03756799080081533,
+    "sage": 0.029643222552233686
+   },
+   "log_loss": {
+    "base_rate": 0.3870293876242861,
+    "last_month": 0.13151603462789166,
+    "sage": 0.10092536647374108
+   },
+   "auc": {
+    "base_rate": 0.5306567393007441,
+    "last_month": 0.9655570544749563,
+    "sage": 0.9850073829468969
+   },
+   "skill_vs_base_rate": 0.7362894320184751,
+   "skill_vs_last_month": 0.21094469200119315,
+   "calibration": [
+    {
+     "from": 0.0,
+     "to": 0.02,
+     "forecasts": 9749,
+     "said": 0.0028481782044352147,
+     "happened": 0.0014360447225356446
+    },
+    {
+     "from": 0.02,
+     "to": 0.05,
+     "forecasts": 787,
+     "said": 0.032558209345399186,
+     "happened": 0.03176620076238882
+    },
+    {
+     "from": 0.05,
+     "to": 0.1,
+     "forecasts": 453,
+     "said": 0.07186352005289692,
+     "happened": 0.05518763796909492
+    },
+    {
+     "from": 0.1,
+     "to": 0.2,
+     "forecasts": 392,
+     "said": 0.14095006404488794,
+     "happened": 0.13520408163265307
+    },
+    {
+     "from": 0.2,
+     "to": 0.35,
+     "forecasts": 328,
+     "said": 0.2770075707431892,
+     "happened": 0.2530487804878049
+    },
+    {
+     "from": 0.35,
+     "to": 0.5,
+     "forecasts": 290,
+     "said": 0.42051834102275965,
+     "happened": 0.4241379310344828
+    },
+    {
+     "from": 0.5,
+     "to": 0.65,
+     "forecasts": 239,
+     "said": 0.5731862971235535,
+     "happened": 0.5941422594142259
+    },
+    {
+     "from": 0.65,
+     "to": 0.8,
+     "forecasts": 258,
+     "said": 0.7262417016222278,
+     "happened": 0.7558139534883721
+    },
+    {
+     "from": 0.8,
+     "to": 0.9,
+     "forecasts": 228,
+     "said": 0.8512117364583938,
+     "happened": 0.8333333333333334
+    },
+    {
+     "from": 0.9,
+     "to": 0.95,
+     "forecasts": 215,
+     "said": 0.9292026873652209,
+     "happened": 0.9395348837209302
+    },
+    {
+     "from": 0.95,
+     "to": 1.0,
+     "forecasts": 711,
+     "said": 0.9733190891597606,
+     "happened": 0.9746835443037974
+    }
+   ],
+   "new": {
+    "forecasts": 10750,
+    "happened": 61,
+    "auc": 0.9167889771773955,
+    "flagged": 6,
+    "flagged_and_happened": 2,
+    "mean_when_happened": 0.05738529326063699,
+    "mean_when_calm": 0.0069290911952859975
+   },
+   "by_year": [
+    {
+     "year": 2018,
+     "forecasts": 1560,
+     "happened": 172,
+     "sage_brier": 0.028224589407430327,
+     "skill_vs_last_month": 0.17981362104625553
+    },
+    {
+     "year": 2019,
+     "forecasts": 1560,
+     "happened": 181,
+     "sage_brier": 0.03320047955029608,
+     "skill_vs_last_month": 0.1832363789492677
+    },
+    {
+     "year": 2020,
+     "forecasts": 1560,
+     "happened": 182,
+     "sage_brier": 0.029991688231486922,
+     "skill_vs_last_month": 0.1386071393153948
+    },
+    {
+     "year": 2021,
+     "forecasts": 1560,
+     "happened": 200,
+     "sage_brier": 0.026097659767619352,
+     "skill_vs_last_month": 0.30362438932781965
+    },
+    {
+     "year": 2022,
+     "forecasts": 1560,
+     "happened": 190,
+     "sage_brier": 0.024597222359412935,
+     "skill_vs_last_month": 0.2500587500159406
+    },
+    {
+     "year": 2023,
+     "forecasts": 1560,
+     "happened": 193,
+     "sage_brier": 0.03182887789277097,
+     "skill_vs_last_month": 0.1745029127905825
+    },
+    {
+     "year": 2024,
+     "forecasts": 1560,
+     "happened": 235,
+     "sage_brier": 0.025679782083586643,
+     "skill_vs_last_month": 0.23892755141881927
+    },
+    {
+     "year": 2025,
+     "forecasts": 1560,
+     "happened": 225,
+     "sage_brier": 0.03566421075923694,
+     "skill_vs_last_month": 0.19534000453548916
     },
     {
      "year": 2026,
      "forecasts": 1170,
-     "happened": 170,
-     "sage_brier": 0.0285091576767008,
-     "skill_vs_last_month": 0.26665386499013666
+     "happened": 167,
+     "sage_brier": 0.032124916373606094,
+     "skill_vs_last_month": 0.2457725636204482
     }
    ],
    "views": {
     "forecasts": 7353,
     "from": 24264,
     "to": 24320,
-    "sage": 0.027385604142752738,
-    "views": 0.036299249468244255,
-    "last_month": 0.035215920311798966,
-    "average": 0.029084270345741084
+    "sage": 0.030097551232047107,
+    "views": 0.03731353076839386,
+    "last_month": 0.038477361444975544,
+    "average": 0.03153378342061778
    }
   },
   {
    "question": "fighting",
    "title": "Deadly fighting",
    "text": "At least 25 people killed in fighting involving the government",
-   "ahead": 2,
+   "ahead": 3,
    "forecasts": 13520,
-   "happened": 1727,
+   "happened": 1730,
    "first_month": 24216,
    "last_month": 24319,
    "brier": {
-    "base_rate": 0.11232864235191152,
-    "last_month": 0.037524613350632,
-    "sage": 0.029680075993822556
+    "base_rate": 0.11250458537513547,
+    "last_month": 0.03901905112109702,
+    "sage": 0.031122018156457994
    },
    "log_loss": {
-    "base_rate": 0.3868172314806481,
-    "last_month": 0.13147817997332514,
-    "sage": 0.10110801220087298
+    "base_rate": 0.3872957108500185,
+    "last_month": 0.139511919011275,
+    "sage": 0.10532231431699644
    },
    "auc": {
-    "base_rate": 0.5307917247092543,
-    "last_month": 0.9653398660182885,
-    "sage": 0.9849136162791949
+    "base_rate": 0.5299175847073301,
+    "last_month": 0.9595386263464187,
+    "sage": 0.9838039486779724
    },
-   "skill_vs_base_rate": 0.7357746397322367,
-   "skill_vs_last_month": 0.20905045132669764,
+   "skill_vs_base_rate": 0.7233711136956358,
+   "skill_vs_last_month": 0.20238915959617532,
    "calibration": [
     {
      "from": 0.0,
      "to": 0.02,
-     "forecasts": 9670,
-     "said": 0.0028195551329010843,
-     "happened": 0.001654601861427094
+     "forecasts": 9568,
+     "said": 0.0031845776817446617,
+     "happened": 0.001358695652173913
     },
     {
      "from": 0.02,
      "to": 0.05,
-     "forecasts": 783,
-     "said": 0.03282014537238461,
-     "happened": 0.03065134099616858
+     "forecasts": 788,
+     "said": 0.032825374340678885,
+     "happened": 0.031725888324873094
     },
     {
      "from": 0.05,
      "to": 0.1,
-     "forecasts": 436,
-     "said": 0.07186053723441752,
-     "happened": 0.05504587155963303
+     "forecasts": 480,
+     "said": 0.07198282480014677,
+     "happened": 0.06875
     },
     {
      "from": 0.1,
      "to": 0.2,
-     "forecasts": 389,
-     "said": 0.1399526651176489,
-     "happened": 0.12853470437017994
+     "forecasts": 421,
+     "said": 0.14025463084297113,
+     "happened": 0.12589073634204276
     },
     {
      "from": 0.2,
      "to": 0.35,
-     "forecasts": 328,
-     "said": 0.2793582619431653,
-     "happened": 0.2682926829268293
+     "forecasts": 323,
+     "said": 0.27624995989921136,
+     "happened": 0.2476780185758514
     },
     {
      "from": 0.35,
      "to": 0.5,
-     "forecasts": 283,
-     "said": 0.4234190507292432,
-     "happened": 0.4098939929328622
+     "forecasts": 342,
+     "said": 0.4206216257804437,
+     "happened": 0.4152046783625731
     },
     {
      "from": 0.5,
      "to": 0.65,
-     "forecasts": 237,
-     "said": 0.5750244398161025,
-     "happened": 0.6160337552742616
+     "forecasts": 270,
+     "said": 0.5734173259845399,
+     "happened": 0.6370370370370371
     },
     {
      "from": 0.65,
      "to": 0.8,
-     "forecasts": 262,
-     "said": 0.7295908484265194,
-     "happened": 0.767175572519084
+     "forecasts": 254,
+     "said": 0.7246535260499465,
+     "happened": 0.7834645669291339
     },
     {
      "from": 0.8,
      "to": 0.9,
-     "forecasts": 221,
-     "said": 0.8536726323638073,
-     "happened": 0.8235294117647058
+     "forecasts": 211,
+     "said": 0.8538728617114084,
+     "happened": 0.8483412322274881
     },
     {
      "from": 0.9,
      "to": 0.95,
-     "forecasts": 190,
-     "said": 0.9297062182351794,
-     "happened": 0.9263157894736842
+     "forecasts": 285,
+     "said": 0.9320091435033694,
+     "happened": 0.9438596491228071
     },
     {
      "from": 0.95,
      "to": 1.0,
-     "forecasts": 721,
-     "said": 0.9741655215602798,
-     "happened": 0.9764216366158114
+     "forecasts": 578,
+     "said": 0.9700351975262413,
+     "happened": 0.9775086505190311
     }
    ],
    "new": {
     "forecasts": 10654,
-    "happened": 61,
-    "auc": 0.9161323670286441,
+    "happened": 72,
+    "auc": 0.9230585480585481,
     "flagged": 6,
-    "flagged_and_happened": 2,
-    "mean_when_happened": 0.05690390691913712,
-    "mean_when_calm": 0.00686721300865601
+    "flagged_and_happened": 3,
+    "mean_when_happened": 0.06674468779736495,
+    "mean_when_calm": 0.007704131429892596
    },
    "by_year": [
     {
      "year": 2018,
      "forecasts": 1560,
      "happened": 172,
-     "sage_brier": 0.028344299715845928,
-     "skill_vs_last_month": 0.17633492511323412
+     "sage_brier": 0.03032541221056979,
+     "skill_vs_last_month": 0.19647988027299357
     },
     {
      "year": 2019,
      "forecasts": 1560,
-     "happened": 181,
-     "sage_brier": 0.03314459318619289,
-     "skill_vs_last_month": 0.18461123707573335
+     "happened": 185,
+     "sage_brier": 0.034916397071971,
+     "skill_vs_last_month": 0.17230727711886418
     },
     {
      "year": 2020,
      "forecasts": 1560,
-     "happened": 182,
-     "sage_brier": 0.03017905853198531,
-     "skill_vs_last_month": 0.13322566702520888
+     "happened": 180,
+     "sage_brier": 0.033080910636427825,
+     "skill_vs_last_month": 0.20387007408353908
     },
     {
      "year": 2021,
      "forecasts": 1560,
-     "happened": 200,
-     "sage_brier": 0.026208625966528752,
-     "skill_vs_last_month": 0.3006634282601387
+     "happened": 199,
+     "sage_brier": 0.026406205195595927,
+     "skill_vs_last_month": 0.2623399693952888
     },
     {
      "year": 2022,
      "forecasts": 1560,
-     "happened": 190,
-     "sage_brier": 0.02471684230928421,
-     "skill_vs_last_month": 0.2464116742031237
+     "happened": 188,
+     "sage_brier": 0.02585099205088767,
+     "skill_vs_last_month": 0.23645038300189525
     },
     {
      "year": 2023,
      "forecasts": 1560,
-     "happened": 193,
-     "sage_brier": 0.03188466800254035,
-     "skill_vs_last_month": 0.17305596975775328
+     "happened": 200,
+     "sage_brier": 0.03399290412328542,
+     "skill_vs_last_month": 0.18717568585038658
     },
     {
      "year": 2024,
      "forecasts": 1560,
-     "happened": 235,
-     "sage_brier": 0.026412523764074523,
-     "skill_vs_last_month": 0.21721126492031206
+     "happened": 234,
+     "sage_brier": 0.026781703096887755,
+     "skill_vs_last_month": 0.2057259876847234
     },
     {
      "year": 2025,
      "forecasts": 1560,
-     "happened": 225,
-     "sage_brier": 0.03554680466076217,
-     "skill_vs_last_month": 0.19798893433528142
+     "happened": 227,
+     "sage_brier": 0.03673347661462972,
+     "skill_vs_last_month": 0.17063716419720887
     },
     {
      "year": 2026,
      "forecasts": 1040,
-     "happened": 149,
-     "sage_brier": 0.03118486371387199,
-     "skill_vs_last_month": 0.2689456237640946
+     "happened": 145,
+     "sage_brier": 0.032454234533571304,
+     "skill_vs_last_month": 0.20464232667897386
     }
    ],
    "views": {
     "forecasts": 7224,
     "from": 24264,
     "to": 24319,
-    "sage": 0.03009230366908188,
-    "views": 0.03627805416943522,
-    "last_month": 0.03840722809374263,
-    "average": 0.031199425301018126
-   }
-  },
-  {
-   "question": "fighting",
-   "title": "Deadly fighting",
-   "text": "At least 25 people killed in fighting involving the government",
-   "ahead": 3,
-   "forecasts": 13390,
-   "happened": 1712,
-   "first_month": 24216,
-   "last_month": 24318,
-   "brier": {
-    "base_rate": 0.11242527797600689,
-    "last_month": 0.038926283753577796,
-    "sage": 0.03101198929298073
-   },
-   "log_loss": {
-    "base_rate": 0.387084394109117,
-    "last_month": 0.13908963443345898,
-    "sage": 0.10511179498744282
-   },
-   "auc": {
-    "base_rate": 0.5300571667629683,
-    "last_month": 0.9602892770654301,
-    "sage": 0.9838368795546543
-   },
-   "skill_vs_base_rate": 0.7241546576420375,
-   "skill_vs_last_month": 0.20331492496685222,
-   "calibration": [
-    {
-     "from": 0.0,
-     "to": 0.02,
-     "forecasts": 9492,
-     "said": 0.0031680064413129403,
-     "happened": 0.0014749262536873156
-    },
-    {
-     "from": 0.02,
-     "to": 0.05,
-     "forecasts": 770,
-     "said": 0.033192619771754237,
-     "happened": 0.02987012987012987
-    },
-    {
-     "from": 0.05,
-     "to": 0.1,
-     "forecasts": 461,
-     "said": 0.07148268068624061,
-     "happened": 0.06724511930585683
-    },
-    {
-     "from": 0.1,
-     "to": 0.2,
-     "forecasts": 432,
-     "said": 0.13930196665684808,
-     "happened": 0.12962962962962962
-    },
-    {
-     "from": 0.2,
-     "to": 0.35,
-     "forecasts": 322,
-     "said": 0.27738412162913945,
-     "happened": 0.2484472049689441
-    },
-    {
-     "from": 0.35,
-     "to": 0.5,
-     "forecasts": 334,
-     "said": 0.4210599134015584,
-     "happened": 0.4281437125748503
-    },
-    {
-     "from": 0.5,
-     "to": 0.65,
-     "forecasts": 262,
-     "said": 0.5713387675812336,
-     "happened": 0.6374045801526718
-    },
-    {
-     "from": 0.65,
-     "to": 0.8,
-     "forecasts": 260,
-     "said": 0.7247949944102235,
-     "happened": 0.7615384615384615
-    },
-    {
-     "from": 0.8,
-     "to": 0.9,
-     "forecasts": 193,
-     "said": 0.8550879543761132,
-     "happened": 0.8704663212435233
-    },
-    {
-     "from": 0.9,
-     "to": 0.95,
-     "forecasts": 273,
-     "said": 0.9300160844700056,
-     "happened": 0.9340659340659341
-    },
-    {
-     "from": 0.95,
-     "to": 1.0,
-     "forecasts": 591,
-     "said": 0.9703345519004883,
-     "happened": 0.9763113367174281
-    }
-   ],
-   "new": {
-    "forecasts": 10557,
-    "happened": 71,
-    "auc": 0.9213276991723371,
-    "flagged": 5,
-    "flagged_and_happened": 3,
-    "mean_when_happened": 0.06742826875305274,
-    "mean_when_calm": 0.007698659700160537
-   },
-   "by_year": [
-    {
-     "year": 2018,
-     "forecasts": 1560,
-     "happened": 172,
-     "sage_brier": 0.03011668329028173,
-     "skill_vs_last_month": 0.20201048562324486
-    },
-    {
-     "year": 2019,
-     "forecasts": 1560,
-     "happened": 185,
-     "sage_brier": 0.035039010412537,
-     "skill_vs_last_month": 0.16940072953019303
-    },
-    {
-     "year": 2020,
-     "forecasts": 1560,
-     "happened": 180,
-     "sage_brier": 0.03304461088884279,
-     "skill_vs_last_month": 0.2047436689997515
-    },
-    {
-     "year": 2021,
-     "forecasts": 1560,
-     "happened": 199,
-     "sage_brier": 0.026790535101517042,
-     "skill_vs_last_month": 0.2516036743440272
-    },
-    {
-     "year": 2022,
-     "forecasts": 1560,
-     "happened": 188,
-     "sage_brier": 0.025901639067942153,
-     "skill_vs_last_month": 0.23495444387515219
-    },
-    {
-     "year": 2023,
-     "forecasts": 1560,
-     "happened": 200,
-     "sage_brier": 0.03371342436248375,
-     "skill_vs_last_month": 0.19385849071073114
-    },
-    {
-     "year": 2024,
-     "forecasts": 1560,
-     "happened": 234,
-     "sage_brier": 0.026991449528590613,
-     "skill_vs_last_month": 0.1995054669331212
-    },
-    {
-     "year": 2025,
-     "forecasts": 1560,
-     "happened": 227,
-     "sage_brier": 0.036691234955177655,
-     "skill_vs_last_month": 0.1715908899455152
-    },
-    {
-     "year": 2026,
-     "forecasts": 910,
-     "happened": 127,
-     "sage_brier": 0.030681692269791765,
-     "skill_vs_last_month": 0.22705720583601885
-    }
-   ],
-   "views": {
-    "forecasts": 7095,
-    "from": 24264,
-    "to": 24318,
-    "sage": 0.031045063182136096,
-    "views": 0.03879264255391121,
-    "last_month": 0.038881938949347855,
-    "average": 0.0329443359936992
+    "sage": 0.03131124690085402,
+    "views": 0.03993205511627907,
+    "last_month": 0.03906172272790022,
+    "average": 0.03350684167156304
    }
   },
   {
@@ -576,178 +576,178 @@
    "title": "Major war",
    "text": "At least 1,000 people killed in fighting involving the government",
    "ahead": 1,
-   "forecasts": 13650,
-   "happened": 173,
+   "forecasts": 13780,
+   "happened": 174,
    "first_month": 24216,
-   "last_month": 24320,
+   "last_month": 24321,
    "brier": {
-    "base_rate": 0.012555578427294467,
-    "last_month": 0.0043040998289109855,
-    "sage": 0.0035568666729941588
+    "base_rate": 0.01250914374592912,
+    "last_month": 0.004306852408344062,
+    "sage": 0.0035655047134523893
    },
    "log_loss": {
-    "base_rate": 0.07061124445220628,
-    "last_month": 0.019737826334034675,
-    "sage": 0.015165043859134251
+    "base_rate": 0.07037086031889485,
+    "last_month": 0.01969298153802377,
+    "sage": 0.015122343639026332
    },
    "auc": {
-    "base_rate": 0.5420691042456833,
-    "last_month": 0.9714866389794474,
-    "sage": 0.9900191763230957
+    "base_rate": 0.5397010446709616,
+    "last_month": 0.9715401927141676,
+    "sage": 0.991216054107299
    },
-   "skill_vs_base_rate": 0.7167102500620827,
-   "skill_vs_last_month": 0.17360962468797803,
+   "skill_vs_base_rate": 0.7149681236485335,
+   "skill_vs_last_month": 0.17213213377254144,
    "calibration": [
     {
      "from": 0.0,
      "to": 0.02,
-     "forecasts": 13305,
-     "said": 0.0008467627011214856,
-     "happened": 0.0009019165727170237
+     "forecasts": 13431,
+     "said": 0.0008529893689204653,
+     "happened": 0.0008934554389099843
     },
     {
      "from": 0.02,
      "to": 0.05,
-     "forecasts": 89,
-     "said": 0.029364656767981306,
-     "happened": 0.06741573033707865
+     "forecasts": 92,
+     "said": 0.029740950580211447,
+     "happened": 0.06521739130434782
     },
     {
      "from": 0.05,
      "to": 0.1,
-     "forecasts": 51,
-     "said": 0.07469170711290447,
-     "happened": 0.13725490196078433
+     "forecasts": 53,
+     "said": 0.07532359873897863,
+     "happened": 0.16981132075471697
     },
     {
      "from": 0.1,
      "to": 0.2,
-     "forecasts": 32,
-     "said": 0.13460574688128646,
-     "happened": 0.1875
+     "forecasts": 29,
+     "said": 0.14079346396101053,
+     "happened": 0.1724137931034483
     },
     {
      "from": 0.2,
      "to": 0.35,
-     "forecasts": 16,
-     "said": 0.2654077116396446,
-     "happened": 0.4375
+     "forecasts": 17,
+     "said": 0.2661971916652251,
+     "happened": 0.4117647058823529
     },
     {
      "from": 0.35,
      "to": 0.5,
-     "forecasts": 9,
-     "said": 0.4236735468852559,
-     "happened": 0.4444444444444444
+     "forecasts": 7,
+     "said": 0.44007192832587244,
+     "happened": 0.42857142857142855
     },
     {
      "from": 0.5,
      "to": 0.65,
      "forecasts": 16,
-     "said": 0.5862982335372031,
-     "happened": 0.5625
+     "said": 0.5707398971077606,
+     "happened": 0.5
     },
     {
      "from": 0.65,
      "to": 0.8,
-     "forecasts": 13,
-     "said": 0.7295250059049979,
-     "happened": 0.8461538461538461
+     "forecasts": 15,
+     "said": 0.749756936111418,
+     "happened": 0.8666666666666667
     },
     {
      "from": 0.8,
      "to": 0.9,
-     "forecasts": 44,
-     "said": 0.8603871442305465,
-     "happened": 0.8863636363636364
+     "forecasts": 42,
+     "said": 0.8579038936379367,
+     "happened": 0.8571428571428571
     },
     {
      "from": 0.9,
      "to": 0.95,
-     "forecasts": 39,
-     "said": 0.9277453283090682,
-     "happened": 0.9230769230769231
+     "forecasts": 55,
+     "said": 0.9261132370750227,
+     "happened": 0.9454545454545454
     },
     {
      "from": 0.95,
      "to": 1.0,
-     "forecasts": 36,
-     "said": 0.9629205267868899,
+     "forecasts": 23,
+     "said": 0.9632021783501731,
      "happened": 1.0
     }
    ],
    "new": {
-    "forecasts": 13268,
+    "forecasts": 13394,
     "happened": 14,
-    "auc": 0.9049424432516329,
+    "auc": 0.9195254110612856,
     "flagged": 1,
     "flagged_and_happened": 0,
-    "mean_when_happened": 0.02593075561135719,
-    "mean_when_calm": 0.001022395223403038
+    "mean_when_happened": 0.026454664865931694,
+    "mean_when_calm": 0.0010311040293204685
    },
    "by_year": [
     {
      "year": 2018,
      "forecasts": 1560,
      "happened": 17,
-     "sage_brier": 0.0019041287489772185,
-     "skill_vs_last_month": 0.2617688375430568
+     "sage_brier": 0.0018629780756252662,
+     "skill_vs_last_month": 0.2777229632505833
     },
     {
      "year": 2019,
      "forecasts": 1560,
      "happened": 16,
-     "sage_brier": 0.0022446463817539127,
-     "skill_vs_last_month": 0.3412210212193577
+     "sage_brier": 0.002199616759991886,
+     "skill_vs_last_month": 0.35443671901496654
     },
     {
      "year": 2020,
      "forecasts": 1560,
      "happened": 18,
-     "sage_brier": 0.0035307581626483416,
-     "skill_vs_last_month": 0.24498513150491608
+     "sage_brier": 0.0035924599063788857,
+     "skill_vs_last_month": 0.23179087356296424
     },
     {
      "year": 2021,
      "forecasts": 1560,
      "happened": 18,
-     "sage_brier": 0.005690685356579275,
-     "skill_vs_last_month": 0.13290002961449376
+     "sage_brier": 0.005832090019204271,
+     "skill_vs_last_month": 0.11135394665758791
     },
     {
      "year": 2022,
      "forecasts": 1560,
      "happened": 14,
-     "sage_brier": 0.0028038834866661757,
-     "skill_vs_last_month": -0.015258029199642698
+     "sage_brier": 0.002816368135963051,
+     "skill_vs_last_month": -0.01977859522910519
     },
     {
      "year": 2023,
      "forecasts": 1560,
      "happened": 18,
-     "sage_brier": 0.0014436026715587968,
-     "skill_vs_last_month": 0.4686444857021058
+     "sage_brier": 0.0014697282791419771,
+     "skill_vs_last_month": 0.4590282762511244
     },
     {
      "year": 2024,
      "forecasts": 1560,
      "happened": 35,
-     "sage_brier": 0.005961332418843078,
-     "skill_vs_last_month": -0.0009781090126637082
+     "sage_brier": 0.005944787783935163,
+     "skill_vs_last_month": 0.0017999305598457305
     },
     {
      "year": 2025,
      "forecasts": 1560,
      "happened": 23,
-     "sage_brier": 0.0044707127228075655,
-     "skill_vs_last_month": 0.23335697613994522
+     "sage_brier": 0.004476916804231492,
+     "skill_vs_last_month": 0.2322930930327063
     },
     {
      "year": 2026,
-     "forecasts": 1170,
-     "happened": 14,
-     "sage_brier": 0.004097111251819365,
-     "skill_vs_last_month": 0.030452761038017417
+     "forecasts": 1300,
+     "happened": 15,
+     "sage_brier": 0.003960415045228933,
+     "skill_vs_last_month": 0.07093705822105345
     }
    ],
    "views": null
@@ -757,178 +757,178 @@
    "title": "Major war",
    "text": "At least 1,000 people killed in fighting involving the government",
    "ahead": 2,
-   "forecasts": 13520,
-   "happened": 171,
+   "forecasts": 13650,
+   "happened": 172,
    "first_month": 24216,
-   "last_month": 24319,
+   "last_month": 24320,
    "brier": {
-    "base_rate": 0.012529673163790559,
-    "last_month": 0.005510858474992956,
-    "sage": 0.004302245812000315
+    "base_rate": 0.012483042765884045,
+    "last_month": 0.005499176969521023,
+    "sage": 0.004273370828832903
    },
    "log_loss": {
-    "base_rate": 0.07046471434528243,
-    "last_month": 0.02445165791842291,
-    "sage": 0.019477783564145788
+    "base_rate": 0.07022342229314153,
+    "last_month": 0.024362519360597634,
+    "sage": 0.019248511776637747
    },
    "auc": {
-    "base_rate": 0.5433963776772818,
-    "last_month": 0.9627534138615198,
-    "sage": 0.9845955125534515
+    "base_rate": 0.5409646900892755,
+    "last_month": 0.9628615280025674,
+    "sage": 0.9847958516376385
    },
-   "skill_vs_base_rate": 0.656635432085064,
-   "skill_vs_last_month": 0.21931477073437022,
+   "skill_vs_base_rate": 0.6576659305764812,
+   "skill_vs_last_month": 0.22290720001958542,
    "calibration": [
     {
      "from": 0.0,
      "to": 0.02,
-     "forecasts": 13101,
-     "said": 0.0011265323980814072,
-     "happened": 0.0016792611251049538
+     "forecasts": 13228,
+     "said": 0.0011188815197978404,
+     "happened": 0.0015875415784699122
     },
     {
      "from": 0.02,
      "to": 0.05,
-     "forecasts": 151,
-     "said": 0.028861631277314944,
-     "happened": 0.026490066225165563
+     "forecasts": 148,
+     "said": 0.028628413603061117,
+     "happened": 0.033783783783783786
     },
     {
      "from": 0.05,
      "to": 0.1,
-     "forecasts": 55,
-     "said": 0.06975981006722033,
-     "happened": 0.16363636363636364
+     "forecasts": 61,
+     "said": 0.0699232136494238,
+     "happened": 0.14754098360655737
     },
     {
      "from": 0.1,
      "to": 0.2,
-     "forecasts": 24,
-     "said": 0.14632248864220732,
-     "happened": 0.125
+     "forecasts": 23,
+     "said": 0.14180913650551422,
+     "happened": 0.13043478260869565
     },
     {
      "from": 0.2,
      "to": 0.35,
-     "forecasts": 31,
-     "said": 0.2663826905375807,
-     "happened": 0.12903225806451613
+     "forecasts": 30,
+     "said": 0.26444501718378166,
+     "happened": 0.16666666666666666
     },
     {
      "from": 0.35,
      "to": 0.5,
-     "forecasts": 17,
-     "said": 0.4311921588306184,
-     "happened": 0.29411764705882354
+     "forecasts": 18,
+     "said": 0.41674381236436947,
+     "happened": 0.3333333333333333
     },
     {
      "from": 0.5,
      "to": 0.65,
-     "forecasts": 16,
-     "said": 0.565324129242214,
-     "happened": 0.625
+     "forecasts": 14,
+     "said": 0.5583034184642217,
+     "happened": 0.42857142857142855
     },
     {
      "from": 0.65,
      "to": 0.8,
-     "forecasts": 24,
-     "said": 0.7208545193844168,
-     "happened": 0.8333333333333334
+     "forecasts": 22,
+     "said": 0.7221201352257954,
+     "happened": 0.8636363636363636
     },
     {
      "from": 0.8,
      "to": 0.9,
-     "forecasts": 26,
-     "said": 0.860481339227168,
-     "happened": 0.8846153846153846
+     "forecasts": 24,
+     "said": 0.8611071025687901,
+     "happened": 0.8333333333333334
     },
     {
      "from": 0.9,
      "to": 0.95,
      "forecasts": 55,
-     "said": 0.9296618614367733,
-     "happened": 0.9636363636363636
+     "said": 0.9271653859085432,
+     "happened": 0.9272727272727272
     },
     {
      "from": 0.95,
      "to": 1.0,
-     "forecasts": 20,
-     "said": 0.9620125817483286,
-     "happened": 0.9
+     "forecasts": 27,
+     "said": 0.9603311204340208,
+     "happened": 1.0
     }
    ],
    "new": {
-    "forecasts": 13143,
+    "forecasts": 13268,
     "happened": 21,
-    "auc": 0.9046367060770353,
+    "auc": 0.9060290380211871,
     "flagged": 0,
     "flagged_and_happened": 0,
-    "mean_when_happened": 0.011679321033981985,
-    "mean_when_calm": 0.0013381980798926453
+    "mean_when_happened": 0.011727231080838467,
+    "mean_when_calm": 0.0013322681635646377
    },
    "by_year": [
     {
      "year": 2018,
      "forecasts": 1560,
      "happened": 16,
-     "sage_brier": 0.002212836608324994,
-     "skill_vs_last_month": 0.2937487656329416
+     "sage_brier": 0.0022598771473953975,
+     "skill_vs_last_month": 0.2787352582376025
     },
     {
      "year": 2019,
      "forecasts": 1560,
      "happened": 17,
-     "sage_brier": 0.003116072812349491,
-     "skill_vs_last_month": 0.2765098460212845
+     "sage_brier": 0.0030494310902080698,
+     "skill_vs_last_month": 0.2919827289470047
     },
     {
      "year": 2020,
      "forecasts": 1560,
      "happened": 19,
-     "sage_brier": 0.0036423136218859536,
-     "skill_vs_last_month": 0.4167718027228252
+     "sage_brier": 0.00361924139066056,
+     "skill_vs_last_month": 0.42046626103193174
     },
     {
      "year": 2021,
      "forecasts": 1560,
      "happened": 16,
-     "sage_brier": 0.005122237732573578,
-     "skill_vs_last_month": 0.1519162055370764
+     "sage_brier": 0.004980994180477029,
+     "skill_vs_last_month": 0.1753017596365497
     },
     {
      "year": 2022,
      "forecasts": 1560,
      "happened": 14,
-     "sage_brier": 0.0035709695298461615,
-     "skill_vs_last_month": 0.04435238709445677
+     "sage_brier": 0.00399767081145552,
+     "skill_vs_last_month": -0.06983958732188245
     },
     {
      "year": 2023,
      "forecasts": 1560,
      "happened": 20,
-     "sage_brier": 0.0038023993751185835,
-     "skill_vs_last_month": 0.26187029536917394
+     "sage_brier": 0.0038276577453070196,
+     "skill_vs_last_month": 0.2569670878185296
     },
     {
      "year": 2024,
      "forecasts": 1560,
      "happened": 33,
-     "sage_brier": 0.007683924452986836,
-     "skill_vs_last_month": 0.014449874631791926
+     "sage_brier": 0.007584060948291419,
+     "skill_vs_last_month": 0.02725849738367503
     },
     {
      "year": 2025,
      "forecasts": 1560,
      "happened": 24,
-     "sage_brier": 0.005552680711878355,
-     "skill_vs_last_month": 0.3188237610727399
+     "sage_brier": 0.005449872461295703,
+     "skill_vs_last_month": 0.33143578418308595
     },
     {
      "year": 2026,
-     "forecasts": 1040,
-     "happened": 12,
-     "sage_brier": 0.003874043288558159,
-     "skill_vs_last_month": 0.1927560761499605
+     "forecasts": 1170,
+     "happened": 13,
+     "sage_brier": 0.0034975853029295813,
+     "skill_vs_last_month": 0.2624082954642881
     }
    ],
    "views": null
@@ -938,178 +938,178 @@
    "title": "Major war",
    "text": "At least 1,000 people killed in fighting involving the government",
    "ahead": 3,
-   "forecasts": 13390,
-   "happened": 169,
+   "forecasts": 13520,
+   "happened": 170,
    "first_month": 24216,
-   "last_month": 24318,
+   "last_month": 24319,
    "brier": {
-    "base_rate": 0.01250323304529772,
-    "last_month": 0.005946607930156168,
-    "sage": 0.0049389530504198005
+    "base_rate": 0.012456408314821362,
+    "last_month": 0.005929986494459191,
+    "sage": 0.004848877430600645
    },
    "log_loss": {
-    "base_rate": 0.07031201176258746,
-    "last_month": 0.02647012201056088,
-    "sage": 0.022885492060652997
+    "base_rate": 0.07006985406497734,
+    "last_month": 0.026357718524181475,
+    "sage": 0.02245745186866192
    },
    "auc": {
-    "base_rate": 0.5468659998952715,
-    "last_month": 0.9563306806591093,
-    "sage": 0.9778087487675381
+    "base_rate": 0.54433575677462,
+    "last_month": 0.9564571491517956,
+    "sage": 0.9784014100022032
    },
-   "skill_vs_base_rate": 0.6049859238385333,
-   "skill_vs_last_month": 0.1694503642364572,
+   "skill_vs_base_rate": 0.6107322987452838,
+   "skill_vs_last_month": 0.18231223036826538,
    "calibration": [
     {
      "from": 0.0,
      "to": 0.02,
-     "forecasts": 12965,
-     "said": 0.0011872430955827682,
-     "happened": 0.002236791361357501
+     "forecasts": 13080,
+     "said": 0.0011862193479750377,
+     "happened": 0.0021406727828746177
     },
     {
      "from": 0.02,
      "to": 0.05,
-     "forecasts": 165,
-     "said": 0.030177643092399068,
-     "happened": 0.024242424242424242
+     "forecasts": 171,
+     "said": 0.029241066181024213,
+     "happened": 0.029239766081871343
     },
     {
      "from": 0.05,
      "to": 0.1,
-     "forecasts": 41,
-     "said": 0.07063553155161696,
-     "happened": 0.12195121951219512
+     "forecasts": 46,
+     "said": 0.06704882286563904,
+     "happened": 0.08695652173913043
     },
     {
      "from": 0.1,
      "to": 0.2,
-     "forecasts": 36,
-     "said": 0.14762696867975725,
-     "happened": 0.08333333333333333
+     "forecasts": 31,
+     "said": 0.14044252709179117,
+     "happened": 0.0967741935483871
     },
     {
      "from": 0.2,
      "to": 0.35,
-     "forecasts": 25,
-     "said": 0.2641312890622621,
-     "happened": 0.24
+     "forecasts": 29,
+     "said": 0.2568369686766197,
+     "happened": 0.2413793103448276
     },
     {
      "from": 0.35,
      "to": 0.5,
-     "forecasts": 21,
-     "said": 0.4196701415299104,
-     "happened": 0.3333333333333333
+     "forecasts": 23,
+     "said": 0.42373478765536066,
+     "happened": 0.2608695652173913
     },
     {
      "from": 0.5,
      "to": 0.65,
-     "forecasts": 21,
-     "said": 0.5793736508268379,
-     "happened": 0.47619047619047616
+     "forecasts": 23,
+     "said": 0.5862716732834293,
+     "happened": 0.4782608695652174
     },
     {
      "from": 0.65,
      "to": 0.8,
-     "forecasts": 17,
-     "said": 0.7363649401716844,
-     "happened": 1.0
+     "forecasts": 21,
+     "said": 0.7460010106600992,
+     "happened": 0.9047619047619048
     },
     {
      "from": 0.8,
      "to": 0.9,
-     "forecasts": 54,
-     "said": 0.8643933251661964,
-     "happened": 0.8703703703703703
+     "forecasts": 44,
+     "said": 0.8592550916307033,
+     "happened": 0.8863636363636364
     },
     {
      "from": 0.9,
      "to": 0.95,
-     "forecasts": 32,
-     "said": 0.91906712401269,
-     "happened": 0.875
+     "forecasts": 34,
+     "said": 0.9201760717096983,
+     "happened": 0.9117647058823529
     },
     {
      "from": 0.95,
      "to": 1.0,
-     "forecasts": 13,
-     "said": 0.9585395232628193,
-     "happened": 1.0
+     "forecasts": 18,
+     "said": 0.9651527899025025,
+     "happened": 0.9444444444444444
     }
    ],
    "new": {
-    "forecasts": 13019,
+    "forecasts": 13143,
     "happened": 27,
-    "auc": 0.8913034802043424,
+    "auc": 0.8932968497622354,
     "flagged": 0,
     "flagged_and_happened": 0,
-    "mean_when_happened": 0.0069833135495470785,
-    "mean_when_calm": 0.0013704370077742187
+    "mean_when_happened": 0.007711055525698303,
+    "mean_when_calm": 0.001380176278815435
    },
    "by_year": [
     {
      "year": 2018,
      "forecasts": 1560,
      "happened": 15,
-     "sage_brier": 0.002796176525590277,
-     "skill_vs_last_month": -0.07411547442328459
+     "sage_brier": 0.0021517570866533024,
+     "skill_vs_last_month": 0.17343001673101766
     },
     {
      "year": 2019,
      "forecasts": 1560,
      "happened": 17,
-     "sage_brier": 0.003078420853421609,
-     "skill_vs_last_month": 0.2911151056865967
+     "sage_brier": 0.003055982267597594,
+     "skill_vs_last_month": 0.2962821622060844
     },
     {
      "year": 2020,
      "forecasts": 1560,
      "happened": 19,
-     "sage_brier": 0.004406657120894932,
-     "skill_vs_last_month": 0.3018354058113283
+     "sage_brier": 0.004366020573926264,
+     "skill_vs_last_month": 0.30827361907486606
     },
     {
      "year": 2021,
      "forecasts": 1560,
      "happened": 16,
-     "sage_brier": 0.007155151941852692,
-     "skill_vs_last_month": 0.049710859669264695
+     "sage_brier": 0.00736093448146345,
+     "skill_vs_last_month": 0.022380494884425728
     },
     {
      "year": 2022,
      "forecasts": 1560,
      "happened": 14,
-     "sage_brier": 0.00388926608301424,
-     "skill_vs_last_month": -0.0357219992875335
+     "sage_brier": 0.0037753453778915157,
+     "skill_vs_last_month": -0.0053846096742957705
     },
     {
      "year": 2023,
      "forecasts": 1560,
      "happened": 21,
-     "sage_brier": 0.00424553919715539,
-     "skill_vs_last_month": 0.27479805518098355
+     "sage_brier": 0.00433154711409812,
+     "skill_vs_last_month": 0.26010660946815345
     },
     {
      "year": 2024,
      "forecasts": 1560,
      "happened": 33,
-     "sage_brier": 0.007978832322331117,
-     "skill_vs_last_month": 0.15183010135584019
+     "sage_brier": 0.007989460540278787,
+     "skill_vs_last_month": 0.1507002951166222
     },
     {
      "year": 2025,
      "forecasts": 1560,
      "happened": 24,
-     "sage_brier": 0.006725499772723276,
-     "skill_vs_last_month": 0.17940492489111148
+     "sage_brier": 0.006812989500727752,
+     "skill_vs_last_month": 0.16873008400950684
     },
     {
      "year": 2026,
-     "forecasts": 910,
-     "happened": 10,
-     "sage_brier": 0.0036293769127767202,
-     "skill_vs_last_month": 0.3040835846773
+     "forecasts": 1040,
+     "happened": 11,
+     "sage_brier": 0.0032693511838531963,
+     "skill_vs_last_month": 0.3577657130869495
     }
    ],
    "views": null
@@ -1119,178 +1119,178 @@
    "title": "Attacks on civilians",
    "text": "Armed groups kill at least 10 civilians",
    "ahead": 1,
-   "forecasts": 13650,
-   "happened": 1006,
+   "forecasts": 13780,
+   "happened": 1019,
    "first_month": 24216,
-   "last_month": 24320,
+   "last_month": 24321,
    "brier": {
-    "base_rate": 0.06870510858515966,
-    "last_month": 0.03562049735476682,
-    "sage": 0.028469312208228164
+    "base_rate": 0.06892509408402238,
+    "last_month": 0.03566384288989036,
+    "sage": 0.028489167402137847
    },
    "log_loss": {
-    "base_rate": 0.26702856101212574,
-    "last_month": 0.12530457198984898,
-    "sage": 0.09425391763161778
+    "base_rate": 0.2677258555785939,
+    "last_month": 0.12567289866464174,
+    "sage": 0.09447343005458636
    },
    "auc": {
-    "base_rate": 0.5433848978259516,
-    "last_month": 0.9261461836384415,
-    "sage": 0.9776028265711018
+    "base_rate": 0.544208237208269,
+    "last_month": 0.9258238519458555,
+    "sage": 0.9774505383529104
    },
-   "skill_vs_base_rate": 0.5856303440239734,
-   "skill_vs_last_month": 0.20076039577200533,
+   "skill_vs_base_rate": 0.5866648021196976,
+   "skill_vs_last_month": 0.20117505311763018,
    "calibration": [
     {
      "from": 0.0,
      "to": 0.02,
-     "forecasts": 10605,
-     "said": 0.002874166349003574,
-     "happened": 0.001603017444601603
+     "forecasts": 10704,
+     "said": 0.0029190597388027077,
+     "happened": 0.0018684603886397607
     },
     {
      "from": 0.02,
      "to": 0.05,
-     "forecasts": 704,
-     "said": 0.03275669818488403,
-     "happened": 0.022727272727272728
+     "forecasts": 703,
+     "said": 0.03270791056690744,
+     "happened": 0.02275960170697013
     },
     {
      "from": 0.05,
      "to": 0.1,
-     "forecasts": 479,
-     "said": 0.07128255951138669,
-     "happened": 0.05636743215031315
+     "forecasts": 501,
+     "said": 0.07141021331546996,
+     "happened": 0.05189620758483034
     },
     {
      "from": 0.1,
      "to": 0.2,
-     "forecasts": 364,
-     "said": 0.1460735903638336,
-     "happened": 0.14835164835164835
+     "forecasts": 358,
+     "said": 0.1476957604549118,
+     "happened": 0.14804469273743018
     },
     {
      "from": 0.2,
      "to": 0.35,
-     "forecasts": 366,
-     "said": 0.27099183731839344,
-     "happened": 0.319672131147541
+     "forecasts": 372,
+     "said": 0.27058307292529804,
+     "happened": 0.32526881720430106
     },
     {
      "from": 0.35,
      "to": 0.5,
-     "forecasts": 299,
-     "said": 0.41812405566567196,
-     "happened": 0.43478260869565216
+     "forecasts": 297,
+     "said": 0.42074254325338895,
+     "happened": 0.44107744107744107
     },
     {
      "from": 0.5,
      "to": 0.65,
-     "forecasts": 214,
-     "said": 0.579322708495761,
-     "happened": 0.602803738317757
+     "forecasts": 229,
+     "said": 0.5776905914116356,
+     "happened": 0.6026200873362445
     },
     {
      "from": 0.65,
      "to": 0.8,
-     "forecasts": 270,
-     "said": 0.7229471678973057,
-     "happened": 0.7555555555555555
+     "forecasts": 267,
+     "said": 0.7239758751172349,
+     "happened": 0.7565543071161048
     },
     {
      "from": 0.8,
      "to": 0.9,
-     "forecasts": 159,
-     "said": 0.8478911251067489,
-     "happened": 0.8301886792452831
+     "forecasts": 157,
+     "said": 0.8468729919672487,
+     "happened": 0.8089171974522293
     },
     {
      "from": 0.9,
      "to": 0.95,
-     "forecasts": 82,
-     "said": 0.9264421832505388,
-     "happened": 0.9024390243902439
+     "forecasts": 83,
+     "said": 0.9260858132049412,
+     "happened": 0.9518072289156626
     },
     {
      "from": 0.95,
      "to": 1.0,
-     "forecasts": 108,
-     "said": 0.9655312458533116,
-     "happened": 0.9814814814814815
+     "forecasts": 109,
+     "said": 0.9649372555510483,
+     "happened": 0.9724770642201835
     }
    ],
    "new": {
-    "forecasts": 11405,
+    "forecasts": 11511,
     "happened": 51,
-    "auc": 0.9117543441544312,
-    "flagged": 8,
-    "flagged_and_happened": 4,
-    "mean_when_happened": 0.06149806911687328,
-    "mean_when_calm": 0.006316791672342651
+    "auc": 0.9084710673099956,
+    "flagged": 7,
+    "flagged_and_happened": 3,
+    "mean_when_happened": 0.06183080663214078,
+    "mean_when_calm": 0.006364303521690052
    },
    "by_year": [
     {
      "year": 2018,
      "forecasts": 1560,
      "happened": 99,
-     "sage_brier": 0.025708542317840755,
-     "skill_vs_last_month": 0.19631861849435162
+     "sage_brier": 0.025862472080711567,
+     "skill_vs_last_month": 0.1915065804196373
     },
     {
      "year": 2019,
      "forecasts": 1560,
      "happened": 92,
-     "sage_brier": 0.024024495212297835,
-     "skill_vs_last_month": 0.18957711748626882
+     "sage_brier": 0.024229094427951195,
+     "skill_vs_last_month": 0.18267533309310635
     },
     {
      "year": 2020,
      "forecasts": 1560,
      "happened": 97,
-     "sage_brier": 0.02412737992213386,
-     "skill_vs_last_month": 0.19391174463186256
+     "sage_brier": 0.02417079565940878,
+     "skill_vs_last_month": 0.19246123835938678
     },
     {
      "year": 2021,
      "forecasts": 1560,
      "happened": 106,
-     "sage_brier": 0.030127194701517642,
-     "skill_vs_last_month": 0.18345184479344212
+     "sage_brier": 0.030053923638936542,
+     "skill_vs_last_month": 0.1854377366620138
     },
     {
      "year": 2022,
      "forecasts": 1560,
      "happened": 117,
-     "sage_brier": 0.03501833061963122,
-     "skill_vs_last_month": 0.16216517752397652
+     "sage_brier": 0.03511583636036956,
+     "skill_vs_last_month": 0.15983229347335592
     },
     {
      "year": 2023,
      "forecasts": 1560,
      "happened": 126,
-     "sage_brier": 0.02987761351194112,
-     "skill_vs_last_month": 0.18380429845189494
+     "sage_brier": 0.02975127098051726,
+     "skill_vs_last_month": 0.18725571973189925
     },
     {
      "year": 2024,
      "forecasts": 1560,
      "happened": 131,
-     "sage_brier": 0.03416824868660783,
-     "skill_vs_last_month": 0.17677987656195293
+     "sage_brier": 0.034045094335245066,
+     "skill_vs_last_month": 0.17974705059714202
     },
     {
      "year": 2025,
      "forecasts": 1560,
      "happened": 126,
-     "sage_brier": 0.025044287990868105,
-     "skill_vs_last_month": 0.29411017017888086
+     "sage_brier": 0.025156656590395243,
+     "skill_vs_last_month": 0.2909429868424501
     },
     {
      "year": 2026,
-     "forecasts": 1170,
-     "happened": 112,
-     "sage_brier": 0.02801385181221078,
-     "skill_vs_last_month": 0.24511167130452605
+     "forecasts": 1300,
+     "happened": 125,
+     "sage_brier": 0.02792300157441895,
+     "skill_vs_last_month": 0.25380365268740546
     }
    ],
    "views": null
@@ -1300,178 +1300,178 @@
    "title": "Attacks on civilians",
    "text": "Armed groups kill at least 10 civilians",
    "ahead": 2,
-   "forecasts": 13520,
-   "happened": 1000,
+   "forecasts": 13650,
+   "happened": 1013,
    "first_month": 24216,
-   "last_month": 24319,
+   "last_month": 24320,
    "brier": {
-    "base_rate": 0.06894338400583448,
-    "last_month": 0.036857609588180934,
-    "sage": 0.03012077761369506
+    "base_rate": 0.06916316039511253,
+    "last_month": 0.03690354502510884,
+    "sage": 0.03007223369373231
    },
    "log_loss": {
-    "base_rate": 0.26780694346405504,
-    "last_month": 0.13020688696002863,
-    "sage": 0.09982963754097328
+    "base_rate": 0.26850313004404386,
+    "last_month": 0.13035266345654792,
+    "sage": 0.09979105802276582
    },
    "auc": {
-    "base_rate": 0.5420111821086262,
-    "last_month": 0.9201027555910544,
-    "sage": 0.9744149361022365
+    "base_rate": 0.5428500085264905,
+    "last_month": 0.9203611732294603,
+    "sage": 0.9746456624145664
    },
-   "skill_vs_base_rate": 0.5631085121794134,
-   "skill_vs_last_month": 0.18277994828634136,
+   "skill_vs_base_rate": 0.5651986762615118,
+   "skill_vs_last_month": 0.1851126044050393,
    "calibration": [
     {
      "from": 0.0,
      "to": 0.02,
-     "forecasts": 10379,
-     "said": 0.003259835762791337,
-     "happened": 0.001734271124385779
+     "forecasts": 10460,
+     "said": 0.003250707956194311,
+     "happened": 0.0019120458891013384
     },
     {
      "from": 0.02,
      "to": 0.05,
-     "forecasts": 733,
-     "said": 0.03260010608378763,
-     "happened": 0.03137789904502047
+     "forecasts": 742,
+     "said": 0.03231605138178122,
+     "happened": 0.02830188679245283
     },
     {
      "from": 0.05,
      "to": 0.1,
-     "forecasts": 484,
-     "said": 0.07151442311826975,
-     "happened": 0.05165289256198347
+     "forecasts": 508,
+     "said": 0.07135863591069684,
+     "happened": 0.0531496062992126
     },
     {
      "from": 0.1,
      "to": 0.2,
-     "forecasts": 381,
-     "said": 0.14243833773361675,
-     "happened": 0.14435695538057744
+     "forecasts": 392,
+     "said": 0.14310605349987163,
+     "happened": 0.14285714285714285
     },
     {
      "from": 0.2,
      "to": 0.35,
-     "forecasts": 435,
-     "said": 0.26969831931962096,
-     "happened": 0.2827586206896552
+     "forecasts": 421,
+     "said": 0.26990093930799586,
+     "happened": 0.27078384798099764
     },
     {
      "from": 0.35,
      "to": 0.5,
-     "forecasts": 296,
-     "said": 0.422800526256155,
-     "happened": 0.4560810810810811
+     "forecasts": 295,
+     "said": 0.41887661097299644,
+     "happened": 0.45084745762711864
     },
     {
      "from": 0.5,
      "to": 0.65,
-     "forecasts": 271,
-     "said": 0.5805915087115089,
-     "happened": 0.6531365313653137
+     "forecasts": 282,
+     "said": 0.5807730014025845,
+     "happened": 0.6737588652482269
     },
     {
      "from": 0.65,
      "to": 0.8,
-     "forecasts": 262,
-     "said": 0.7230839593048761,
-     "happened": 0.7251908396946565
+     "forecasts": 265,
+     "said": 0.7219444484985688,
+     "happened": 0.7245283018867924
     },
     {
      "from": 0.8,
      "to": 0.9,
-     "forecasts": 113,
-     "said": 0.8476382428985216,
-     "happened": 0.8495575221238938
+     "forecasts": 118,
+     "said": 0.8464528086807689,
+     "happened": 0.8559322033898306
     },
     {
      "from": 0.9,
      "to": 0.95,
-     "forecasts": 87,
-     "said": 0.929684729208808,
-     "happened": 0.9195402298850575
+     "forecasts": 77,
+     "said": 0.9275394366554424,
+     "happened": 0.922077922077922
     },
     {
      "from": 0.95,
      "to": 1.0,
-     "forecasts": 79,
-     "said": 0.9619600853801654,
-     "happened": 0.9873417721518988
+     "forecasts": 90,
+     "said": 0.9610557535642925,
+     "happened": 0.9777777777777777
     }
    ],
    "new": {
-    "forecasts": 11299,
+    "forecasts": 11405,
     "happened": 57,
-    "auc": 0.9011632443499783,
+    "auc": 0.9037994174721258,
     "flagged": 7,
     "flagged_and_happened": 2,
-    "mean_when_happened": 0.056428806471803594,
-    "mean_when_calm": 0.00712984299205671
+    "mean_when_happened": 0.056007275546661295,
+    "mean_when_calm": 0.007154891666167479
    },
    "by_year": [
     {
      "year": 2018,
      "forecasts": 1560,
      "happened": 102,
-     "sage_brier": 0.02706668629361711,
-     "skill_vs_last_month": 0.19860198386117878
+     "sage_brier": 0.027015045436548448,
+     "skill_vs_last_month": 0.20013098079702796
     },
     {
      "year": 2019,
      "forecasts": 1560,
      "happened": 91,
-     "sage_brier": 0.026690598764812706,
-     "skill_vs_last_month": 0.13114204047353084
+     "sage_brier": 0.026659236280002233,
+     "skill_vs_last_month": 0.13216298214659783
     },
     {
      "year": 2020,
      "forecasts": 1560,
      "happened": 95,
-     "sage_brier": 0.02647555426110842,
-     "skill_vs_last_month": 0.15790331092809395
+     "sage_brier": 0.02644577016775858,
+     "skill_vs_last_month": 0.15885064091218237
     },
     {
      "year": 2021,
      "forecasts": 1560,
      "happened": 107,
-     "sage_brier": 0.03007432856907,
-     "skill_vs_last_month": 0.2147172483495171
+     "sage_brier": 0.029820634399761313,
+     "skill_vs_last_month": 0.2213415576801434
     },
     {
      "year": 2022,
      "forecasts": 1560,
      "happened": 121,
-     "sage_brier": 0.0371632908431376,
-     "skill_vs_last_month": 0.1102463587784479
+     "sage_brier": 0.03728563128612027,
+     "skill_vs_last_month": 0.10731731637819475
     },
     {
      "year": 2023,
      "forecasts": 1560,
      "happened": 127,
-     "sage_brier": 0.03275169330935509,
-     "skill_vs_last_month": 0.21007944860620698
+     "sage_brier": 0.03310674409289185,
+     "skill_vs_last_month": 0.2015161688986492
     },
     {
      "year": 2024,
      "forecasts": 1560,
      "happened": 132,
-     "sage_brier": 0.03280332163954495,
-     "skill_vs_last_month": 0.21698731473532773
+     "sage_brier": 0.03293021171597454,
+     "skill_vs_last_month": 0.2139584586770804
     },
     {
      "year": 2025,
      "forecasts": 1560,
      "happened": 126,
-     "sage_brier": 0.026385351839333524,
-     "skill_vs_last_month": 0.2430320741358304
+     "sage_brier": 0.026271986025718855,
+     "skill_vs_last_month": 0.2462844198054407
     },
     {
      "year": 2026,
-     "forecasts": 1040,
-     "happened": 99,
-     "sage_brier": 0.032453870698066684,
-     "skill_vs_last_month": 0.14215281139146108
+     "forecasts": 1170,
+     "happened": 112,
+     "sage_brier": 0.03146238055384215,
+     "skill_vs_last_month": 0.1776569757541634
     }
    ],
    "views": null
@@ -1481,178 +1481,178 @@
    "title": "Attacks on civilians",
    "text": "Armed groups kill at least 10 civilians",
    "ahead": 3,
-   "forecasts": 13390,
-   "happened": 992,
+   "forecasts": 13520,
+   "happened": 1005,
    "first_month": 24216,
-   "last_month": 24318,
+   "last_month": 24319,
    "brier": {
-    "base_rate": 0.06905082869744195,
-    "last_month": 0.03769416953035135,
-    "sage": 0.03093583965133158
+    "base_rate": 0.06927163340488181,
+    "last_month": 0.037657926774188194,
+    "sage": 0.030969065083121205
    },
    "log_loss": {
-    "base_rate": 0.26815048682307596,
-    "last_month": 0.13334891166717794,
-    "sage": 0.10270069867678476
+    "base_rate": 0.2688495666793235,
+    "last_month": 0.13329223065625279,
+    "sage": 0.10285050110601601
    },
    "auc": {
-    "base_rate": 0.5414718782686072,
-    "last_month": 0.9175989786333903,
-    "sage": 0.9720557653679833
+    "base_rate": 0.5423149931524955,
+    "last_month": 0.9180248179796185,
+    "sage": 0.9720140011091167
    },
-   "skill_vs_base_rate": 0.5519845274141131,
-   "skill_vs_last_month": 0.17929377310138017,
+   "skill_vs_base_rate": 0.5529329458407327,
+   "skill_vs_last_month": 0.1776216128725313,
    "calibration": [
     {
      "from": 0.0,
      "to": 0.02,
-     "forecasts": 10150,
-     "said": 0.0033036527680838893,
-     "happened": 0.0020689655172413794
+     "forecasts": 10242,
+     "said": 0.0033256890428355716,
+     "happened": 0.002148017965241164
     },
     {
      "from": 0.02,
      "to": 0.05,
-     "forecasts": 823,
-     "said": 0.03258080400863442,
-     "happened": 0.024301336573511544
+     "forecasts": 842,
+     "said": 0.03282831042201198,
+     "happened": 0.023752969121140142
     },
     {
      "from": 0.05,
      "to": 0.1,
-     "forecasts": 556,
-     "said": 0.07068864749743665,
-     "happened": 0.0683453237410072
+     "forecasts": 550,
+     "said": 0.07063475353293784,
+     "happened": 0.07090909090909091
     },
     {
      "from": 0.1,
      "to": 0.2,
-     "forecasts": 364,
-     "said": 0.14627448101479873,
-     "happened": 0.13736263736263737
+     "forecasts": 375,
+     "said": 0.14730496738737706,
+     "happened": 0.13866666666666666
     },
     {
      "from": 0.2,
      "to": 0.35,
-     "forecasts": 389,
-     "said": 0.27393922604538795,
-     "happened": 0.30848329048843187
+     "forecasts": 370,
+     "said": 0.2719909014565524,
+     "happened": 0.2756756756756757
     },
     {
      "from": 0.35,
      "to": 0.5,
-     "forecasts": 302,
-     "said": 0.4237499623217284,
-     "happened": 0.45695364238410596
+     "forecasts": 317,
+     "said": 0.4184513662884115,
+     "happened": 0.4794952681388013
     },
     {
      "from": 0.5,
      "to": 0.65,
-     "forecasts": 259,
-     "said": 0.5755175471717271,
-     "happened": 0.6293436293436293
+     "forecasts": 282,
+     "said": 0.5739661547770434,
+     "happened": 0.624113475177305
     },
     {
      "from": 0.65,
      "to": 0.8,
-     "forecasts": 292,
-     "said": 0.7191664364727809,
-     "happened": 0.7226027397260274
+     "forecasts": 287,
+     "said": 0.7231989248292232,
+     "happened": 0.7317073170731707
     },
     {
      "from": 0.8,
      "to": 0.9,
-     "forecasts": 99,
-     "said": 0.8465853974835453,
-     "happened": 0.797979797979798
+     "forecasts": 100,
+     "said": 0.8482948027390118,
+     "happened": 0.81
     },
     {
      "from": 0.9,
      "to": 0.95,
-     "forecasts": 66,
-     "said": 0.9278162925986049,
-     "happened": 1.0
+     "forecasts": 64,
+     "said": 0.9265715275867394,
+     "happened": 0.984375
     },
     {
      "from": 0.95,
      "to": 1.0,
-     "forecasts": 90,
-     "said": 0.9619666206827759,
-     "happened": 0.9555555555555556
+     "forecasts": 91,
+     "said": 0.9620040752835626,
+     "happened": 0.967032967032967
     }
    ],
    "new": {
-    "forecasts": 11191,
+    "forecasts": 11299,
     "happened": 62,
-    "auc": 0.8855402479427477,
-    "flagged": 6,
-    "flagged_and_happened": 2,
-    "mean_when_happened": 0.04958937428459052,
-    "mean_when_calm": 0.007259532121018104
+    "auc": 0.8841284696007141,
+    "flagged": 3,
+    "flagged_and_happened": 1,
+    "mean_when_happened": 0.049588570632484154,
+    "mean_when_calm": 0.0073226252117286166
    },
    "by_year": [
     {
      "year": 2018,
      "forecasts": 1560,
      "happened": 105,
-     "sage_brier": 0.02949710119084634,
-     "skill_vs_last_month": 0.13146786157436352
+     "sage_brier": 0.029495171627498852,
+     "skill_vs_last_month": 0.1315246769125752
     },
     {
      "year": 2019,
      "forecasts": 1560,
      "happened": 86,
-     "sage_brier": 0.025402431673986852,
-     "skill_vs_last_month": 0.17341126531331796
+     "sage_brier": 0.025608430336374027,
+     "skill_vs_last_month": 0.1667081206744473
     },
     {
      "year": 2020,
      "forecasts": 1560,
      "happened": 98,
-     "sage_brier": 0.027485216926568506,
-     "skill_vs_last_month": 0.15563757530152222
+     "sage_brier": 0.02759640386112497,
+     "skill_vs_last_month": 0.15222184567829578
     },
     {
      "year": 2021,
      "forecasts": 1560,
      "happened": 110,
-     "sage_brier": 0.031536535152798785,
-     "skill_vs_last_month": 0.22939196161876485
+     "sage_brier": 0.031535212562406226,
+     "skill_vs_last_month": 0.2294242796518986
     },
     {
      "year": 2022,
      "forecasts": 1560,
      "happened": 119,
-     "sage_brier": 0.03596634818868388,
-     "skill_vs_last_month": 0.1528228933498208
+     "sage_brier": 0.0356292616485855,
+     "skill_vs_last_month": 0.16076287097093267
     },
     {
      "year": 2023,
      "forecasts": 1560,
      "happened": 125,
-     "sage_brier": 0.03408428361552426,
-     "skill_vs_last_month": 0.19135008959947464
+     "sage_brier": 0.03433477024146722,
+     "skill_vs_last_month": 0.18540729232932618
     },
     {
      "year": 2024,
      "forecasts": 1560,
      "happened": 135,
-     "sage_brier": 0.034265559557459725,
-     "skill_vs_last_month": 0.18897134977360508
+     "sage_brier": 0.03420875528619113,
+     "skill_vs_last_month": 0.19031584529765488
     },
     {
      "year": 2025,
      "forecasts": 1560,
      "happened": 129,
-     "sage_brier": 0.028821285638355766,
-     "skill_vs_last_month": 0.19393452796961608
+     "sage_brier": 0.02910904820678998,
+     "skill_vs_last_month": 0.18588646677386877
     },
     {
      "year": 2026,
-     "forecasts": 910,
-     "happened": 85,
-     "sage_brier": 0.031669477250923256,
-     "skill_vs_last_month": 0.18843706375318192
+     "forecasts": 1040,
+     "happened": 98,
+     "sage_brier": 0.03132226542491879,
+     "skill_vs_last_month": 0.18400970978375497
     }
    ],
    "views": null
@@ -1668,19 +1668,19 @@
      "alerts": 35,
      "followed": 8,
      "rate": 0.22857142857142856,
-     "usual": 0.03728232032075961
+     "usual": 0.037294963173267734
     },
     "major_war": {
      "alerts": 59,
      "followed": 8,
      "rate": 0.13559322033898305,
-     "usual": 0.00555571619171145
+     "usual": 0.00553306813449233
     },
     "attacks": {
      "alerts": 50,
      "followed": 4,
      "rate": 0.08,
-     "usual": 0.03491321095073934
+     "usual": 0.03498917991367026
     }
    },
    "own_forces": {
@@ -1692,23 +1692,23 @@
       "alerts": 92,
       "followed": 15,
       "rate": 0.16304347826086957,
-      "usual": 0.03728232032075961
+      "usual": 0.037294963173267734
      },
      "major_war": {
       "alerts": 133,
       "followed": 9,
       "rate": 0.06766917293233082,
-      "usual": 0.00555571619171145
+      "usual": 0.00553306813449233
      },
      "attacks": {
       "alerts": 109,
       "followed": 9,
       "rate": 0.08256880733944955,
-      "usual": 0.03491321095073934
+      "usual": 0.03498917991367026
      }
     }
    },
-   "checked_through": "2026-11-20"
+   "checked_through": "2026-12-20"
   },
   "list": [
    {
@@ -2487,422 +2487,422 @@
   {
    "question": "clash",
    "within": 3,
-   "forecasts": 174832,
-   "happened": 523,
+   "forecasts": 175840,
+   "happened": 528,
    "brier": {
-    "base_rate": 0.002983877563159317,
-    "recent": 0.001692314810968219,
-    "trees": 0.0016149208736459123,
-    "line": 0.0015564149197372483,
-    "sage": 0.0014845737885490486
+    "base_rate": 0.002995116324775258,
+    "recent": 0.0017048470678048275,
+    "trees": 0.0016479584355042463,
+    "line": 0.0015663813396517446,
+    "sage": 0.0015033538993373618
    },
    "auc": {
-    "base_rate": 0.6310542264963255,
-    "recent": 0.886300884299148,
-    "trees": 0.9874837225341468,
-    "line": 0.9797201310825714,
-    "sage": 0.9874058844556249
+    "base_rate": 0.6317199240972285,
+    "recent": 0.8867357057011431,
+    "trees": 0.9857578268251097,
+    "line": 0.9805094026303927,
+    "sage": 0.9854078771423276
    },
-   "skill_vs_recent": 0.1227555423333535,
+   "skill_vs_recent": 0.11818841248142553,
    "calibration": [
     {
      "from": 0.0,
      "to": 0.02,
-     "forecasts": 173676,
-     "said": 0.00028823831526970744,
-     "happened": 0.00033395518091158246
+     "forecasts": 174692,
+     "said": 0.00029689430297639513,
+     "happened": 0.0003720834382799441
     },
     {
      "from": 0.02,
      "to": 0.05,
-     "forecasts": 189,
-     "said": 0.029763981470861022,
-     "happened": 0.08994708994708994
+     "forecasts": 195,
+     "said": 0.031114062826714844,
+     "happened": 0.035897435897435895
     },
     {
      "from": 0.05,
      "to": 0.1,
-     "forecasts": 110,
-     "said": 0.07038532407011236,
-     "happened": 0.09090909090909091
+     "forecasts": 94,
+     "said": 0.07515562081437227,
+     "happened": 0.1702127659574468
     },
     {
      "from": 0.1,
      "to": 0.2,
-     "forecasts": 116,
-     "said": 0.14412333241417094,
-     "happened": 0.25
+     "forecasts": 122,
+     "said": 0.1481757724927019,
+     "happened": 0.2540983606557377
     },
     {
      "from": 0.2,
      "to": 0.35,
-     "forecasts": 130,
-     "said": 0.2787400624114461,
-     "happened": 0.2846153846153846
+     "forecasts": 118,
+     "said": 0.2717694014979383,
+     "happened": 0.3220338983050847
     },
     {
      "from": 0.35,
      "to": 0.5,
-     "forecasts": 110,
-     "said": 0.425361653304242,
-     "happened": 0.32727272727272727
+     "forecasts": 112,
+     "said": 0.42091834755964924,
+     "happened": 0.2857142857142857
     },
     {
      "from": 0.5,
      "to": 0.65,
-     "forecasts": 125,
-     "said": 0.5736939174384066,
-     "happened": 0.472
+     "forecasts": 139,
+     "said": 0.5746596073708455,
+     "happened": 0.45323741007194246
     },
     {
      "from": 0.65,
      "to": 0.8,
-     "forecasts": 138,
-     "said": 0.7206054354875996,
-     "happened": 0.5652173913043478
+     "forecasts": 114,
+     "said": 0.7299011042968453,
+     "happened": 0.5789473684210527
     },
     {
      "from": 0.8,
      "to": 0.9,
-     "forecasts": 138,
-     "said": 0.8588690923941897,
-     "happened": 0.7898550724637681
+     "forecasts": 132,
+     "said": 0.8569675130325328,
+     "happened": 0.7727272727272727
     },
     {
      "from": 0.9,
      "to": 0.95,
-     "forecasts": 71,
-     "said": 0.9210826842807638,
-     "happened": 0.8732394366197183
+     "forecasts": 91,
+     "said": 0.923363436982995,
+     "happened": 0.8571428571428571
     },
     {
      "from": 0.95,
      "to": 1.0,
-     "forecasts": 29,
-     "said": 0.965097507928099,
-     "happened": 0.9655172413793104
+     "forecasts": 31,
+     "said": 0.962962668868072,
+     "happened": 0.967741935483871
     }
    ],
    "fresh": {
-    "forecasts": 173971,
-    "happened": 87,
-    "auc": 0.9294682384371984,
-    "mean_when_happened": 0.031004293811979496,
-    "mean_when_calm": 0.00037176023129348166
+    "forecasts": 174968,
+    "happened": 88,
+    "auc": 0.9176397581718374,
+    "mean_when_happened": 0.027471828548757647,
+    "mean_when_calm": 0.0003764704669503597
    }
   },
   {
    "question": "clash",
    "within": 6,
-   "forecasts": 172480,
-   "happened": 689,
+   "forecasts": 173485,
+   "happened": 695,
    "brier": {
-    "base_rate": 0.0039812660498828945,
-    "recent": 0.0021453299456915494,
-    "trees": 0.0020163558535988882,
-    "line": 0.001889185898683224,
-    "sage": 0.0018401536633552123
+    "base_rate": 0.003992647401812505,
+    "recent": 0.0021603064415271042,
+    "trees": 0.0019986519635742687,
+    "line": 0.001928969889918965,
+    "sage": 0.0018566723205091953
    },
    "auc": {
-    "base_rate": 0.6204971792140953,
-    "recent": 0.8481986528691042,
-    "trees": 0.9797262510537517,
-    "line": 0.9651839703388192,
-    "sage": 0.9768943426793142
+    "base_rate": 0.6209866553195317,
+    "recent": 0.8486577169192363,
+    "trees": 0.9770445765038529,
+    "line": 0.967156859846922,
+    "sage": 0.9757182440863676
    },
-   "skill_vs_recent": 0.14225144386261912,
+   "skill_vs_recent": 0.1405514121428404,
    "calibration": [
     {
      "from": 0.0,
      "to": 0.02,
-     "forecasts": 171131,
-     "said": 0.00043812117398871534,
-     "happened": 0.0006077215700253022
+     "forecasts": 172100,
+     "said": 0.00045737715558899305,
+     "happened": 0.0005984892504357931
     },
     {
      "from": 0.02,
      "to": 0.05,
-     "forecasts": 266,
-     "said": 0.031997018073722315,
-     "happened": 0.06015037593984962
+     "forecasts": 290,
+     "said": 0.0303627717155978,
+     "happened": 0.07931034482758621
     },
     {
      "from": 0.05,
      "to": 0.1,
-     "forecasts": 134,
-     "said": 0.07178696761557384,
-     "happened": 0.1044776119402985
+     "forecasts": 150,
+     "said": 0.07226257956434892,
+     "happened": 0.05333333333333334
     },
     {
      "from": 0.1,
      "to": 0.2,
-     "forecasts": 133,
-     "said": 0.1421901849898472,
-     "happened": 0.2556390977443609
+     "forecasts": 124,
+     "said": 0.14740664504155923,
+     "happened": 0.25806451612903225
     },
     {
      "from": 0.2,
      "to": 0.35,
-     "forecasts": 117,
-     "said": 0.26491474418882327,
-     "happened": 0.3247863247863248
+     "forecasts": 122,
+     "said": 0.2745605607327242,
+     "happened": 0.3524590163934426
     },
     {
      "from": 0.35,
      "to": 0.5,
-     "forecasts": 97,
-     "said": 0.42117573378712253,
-     "happened": 0.4639175257731959
+     "forecasts": 87,
+     "said": 0.42279486807126937,
+     "happened": 0.5517241379310345
     },
     {
      "from": 0.5,
      "to": 0.65,
-     "forecasts": 119,
-     "said": 0.5792562469289099,
-     "happened": 0.5126050420168067
+     "forecasts": 133,
+     "said": 0.5848900456746068,
+     "happened": 0.48872180451127817
     },
     {
      "from": 0.65,
      "to": 0.8,
-     "forecasts": 158,
-     "said": 0.7232773141755385,
-     "happened": 0.6582278481012658
+     "forecasts": 131,
+     "said": 0.7265901222754032,
+     "happened": 0.6106870229007634
     },
     {
      "from": 0.8,
      "to": 0.9,
-     "forecasts": 117,
-     "said": 0.8528294759954792,
-     "happened": 0.717948717948718
+     "forecasts": 136,
+     "said": 0.8477034751381853,
+     "happened": 0.75
     },
     {
      "from": 0.9,
      "to": 0.95,
-     "forecasts": 123,
-     "said": 0.9300963410528112,
-     "happened": 0.9105691056910569
+     "forecasts": 145,
+     "said": 0.9293389258998738,
+     "happened": 0.8827586206896552
     },
     {
      "from": 0.95,
      "to": 1.0,
-     "forecasts": 85,
-     "said": 0.9619357965553803,
-     "happened": 0.9058823529411765
+     "forecasts": 67,
+     "said": 0.9618507423180815,
+     "happened": 0.9402985074626866
     }
    ],
    "fresh": {
-    "forecasts": 171652,
-    "happened": 165,
-    "auc": 0.9065255410296142,
-    "mean_when_happened": 0.050525841878965354,
-    "mean_when_calm": 0.0006447890754081037
+    "forecasts": 172646,
+    "happened": 166,
+    "auc": 0.9013829436484341,
+    "mean_when_happened": 0.05718148314598614,
+    "mean_when_calm": 0.0006554946815746774
    }
   },
   {
    "question": "war",
    "within": 3,
-   "forecasts": 174832,
-   "happened": 60,
+   "forecasts": 175840,
+   "happened": 61,
    "brier": {
-    "base_rate": 0.0003431003151514826,
-    "recent": 0.0003210611874860628,
-    "trees": 0.00013873108448193052,
-    "line": 0.00011395851079994528,
-    "sage": 0.00011531986199116162
+    "base_rate": 0.0003468182283043211,
+    "recent": 0.0003243086745295241,
+    "trees": 0.0001475818113775093,
+    "line": 0.00010451692972432966,
+    "sage": 0.00010818119146333553
    },
    "auc": {
-    "base_rate": 0.6274353634068005,
-    "recent": 0.9517016455725172,
-    "trees": 0.9971123807017143,
-    "line": 0.9996548836960917,
-    "sage": 0.9995844109277611
+    "base_rate": 0.6307537902241068,
+    "recent": 0.9524551087295812,
+    "trees": 0.9982502712282441,
+    "line": 0.9997792496334117,
+    "sage": 0.9997504317782044
    },
-   "skill_vs_recent": 0.6408165593165396,
+   "skill_vs_recent": 0.666425230159895,
    "calibration": [
     {
      "from": 0.0,
      "to": 0.02,
-     "forecasts": 174711,
-     "said": 3.731625401728283e-05,
-     "happened": 3.434242835310885e-05
+     "forecasts": 175727,
+     "said": 4.2056375038297935e-05,
+     "happened": 3.4143870890642874e-05
     },
     {
      "from": 0.02,
      "to": 0.05,
-     "forecasts": 32,
-     "said": 0.030244219111009437,
+     "forecasts": 28,
+     "said": 0.02921408710372709,
      "happened": 0.0
     },
     {
      "from": 0.05,
      "to": 0.1,
-     "forecasts": 10,
-     "said": 0.06513862195880542,
+     "forecasts": 6,
+     "said": 0.07096324331713594,
      "happened": 0.0
     },
     {
      "from": 0.1,
      "to": 0.2,
-     "forecasts": 22,
-     "said": 0.14036262924660645,
-     "happened": 0.4090909090909091
+     "forecasts": 8,
+     "said": 0.16997154524474173,
+     "happened": 0.5
     },
     {
      "from": 0.2,
      "to": 0.35,
-     "forecasts": 9,
-     "said": 0.24416524273882884,
-     "happened": 0.3333333333333333
+     "forecasts": 17,
+     "said": 0.26880089678750113,
+     "happened": 0.29411764705882354
     },
     {
      "from": 0.35,
      "to": 0.5,
-     "forecasts": 15,
-     "said": 0.4275115360867004,
-     "happened": 0.6666666666666666
+     "forecasts": 11,
+     "said": 0.4039998584073704,
+     "happened": 0.5454545454545454
     },
     {
      "from": 0.5,
      "to": 0.65,
-     "forecasts": 2,
-     "said": 0.6021316234048802,
-     "happened": 0.5
+     "forecasts": 10,
+     "said": 0.5533668880293603,
+     "happened": 0.8
+    },
+    {
+     "from": 0.65,
+     "to": 0.8,
+     "forecasts": 13,
+     "said": 0.7625050352331804,
+     "happened": 0.9230769230769231
     },
     {
      "from": 0.8,
      "to": 0.9,
-     "forecasts": 16,
-     "said": 0.8731007858948172,
+     "forecasts": 18,
+     "said": 0.8348754172140932,
      "happened": 1.0
     },
     {
      "from": 0.9,
      "to": 0.95,
-     "forecasts": 12,
-     "said": 0.9183486510314304,
-     "happened": 1.0
-    },
-    {
-     "from": 0.95,
-     "to": 1.0,
-     "forecasts": 3,
-     "said": 0.9531039635756885,
+     "forecasts": 2,
+     "said": 0.9231477737793239,
      "happened": 1.0
     }
    ],
    "fresh": {
-    "forecasts": 173971,
+    "forecasts": 174968,
     "happened": 3,
-    "auc": 0.9958708881326834,
-    "mean_when_happened": 0.0003740040751949376,
-    "mean_when_calm": 3.234841465651898e-05
+    "auc": 0.9981005724954515,
+    "mean_when_happened": 0.0009473226361794725,
+    "mean_when_calm": 3.95344698583918e-05
    }
   },
   {
    "question": "war",
    "within": 6,
-   "forecasts": 172480,
-   "happened": 63,
+   "forecasts": 173485,
+   "happened": 64,
    "brier": {
-    "base_rate": 0.00036515240521016874,
-    "recent": 0.0003423700003393101,
-    "trees": 0.000167191848756842,
-    "line": 0.00016132913676838125,
-    "sage": 0.00015036713498308476
+    "base_rate": 0.00036879838111830953,
+    "recent": 0.00034555652009685605,
+    "trees": 0.0001787763692798033,
+    "line": 0.0001331295530517186,
+    "sage": 0.0001330958157506293
    },
    "auc": {
-    "base_rate": 0.48498730145841507,
-    "recent": 0.9099239468431602,
-    "trees": 0.980914994663639,
-    "line": 0.9956119673316933,
-    "sage": 0.9949332878916389
+    "base_rate": 0.49084079530449015,
+    "recent": 0.9112671439733365,
+    "trees": 0.9542982197225249,
+    "line": 0.9951535929904682,
+    "sage": 0.993698859999654
    },
-   "skill_vs_recent": 0.560805167409348,
+   "skill_vs_recent": 0.614836334984147,
    "calibration": [
     {
      "from": 0.0,
      "to": 0.02,
-     "forecasts": 172332,
-     "said": 6.780776734278972e-05,
-     "happened": 5.802752825940626e-05
+     "forecasts": 173311,
+     "said": 6.776646029042351e-05,
+     "happened": 4.038981945750703e-05
     },
     {
      "from": 0.02,
      "to": 0.05,
-     "forecasts": 58,
-     "said": 0.031049819057766628,
-     "happened": 0.017241379310344827
+     "forecasts": 64,
+     "said": 0.030414462486367935,
+     "happened": 0.0625
     },
     {
      "from": 0.05,
      "to": 0.1,
-     "forecasts": 21,
-     "said": 0.07193677107097173,
-     "happened": 0.09523809523809523
+     "forecasts": 23,
+     "said": 0.06547562611561626,
+     "happened": 0.043478260869565216
     },
     {
      "from": 0.1,
      "to": 0.2,
-     "forecasts": 17,
-     "said": 0.14047200422655395,
-     "happened": 0.47058823529411764
+     "forecasts": 15,
+     "said": 0.1346112301462573,
+     "happened": 0.0
     },
     {
      "from": 0.2,
      "to": 0.35,
-     "forecasts": 7,
-     "said": 0.27562966432450825,
-     "happened": 0.2857142857142857
+     "forecasts": 17,
+     "said": 0.2832751702497984,
+     "happened": 0.4117647058823529
     },
     {
      "from": 0.35,
      "to": 0.5,
-     "forecasts": 15,
-     "said": 0.4411603626559634,
-     "happened": 0.6666666666666666
+     "forecasts": 14,
+     "said": 0.4365342648261316,
+     "happened": 0.5
     },
     {
      "from": 0.5,
      "to": 0.65,
-     "forecasts": 5,
-     "said": 0.5877392952184182,
-     "happened": 1.0
+     "forecasts": 7,
+     "said": 0.5591675197945277,
+     "happened": 0.7142857142857143
     },
     {
      "from": 0.65,
      "to": 0.8,
-     "forecasts": 12,
-     "said": 0.7365200330467144,
-     "happened": 1.0
+     "forecasts": 4,
+     "said": 0.7662390887531778,
+     "happened": 0.75
     },
     {
      "from": 0.8,
      "to": 0.9,
-     "forecasts": 9,
-     "said": 0.8449286471883577,
+     "forecasts": 16,
+     "said": 0.8830708979875123,
      "happened": 1.0
     },
     {
      "from": 0.9,
      "to": 0.95,
-     "forecasts": 1,
-     "said": 0.9366780541396562,
+     "forecasts": 13,
+     "said": 0.921102699615692,
      "happened": 1.0
     },
     {
      "from": 0.95,
      "to": 1.0,
-     "forecasts": 3,
-     "said": 0.9648686579187071,
+     "forecasts": 1,
+     "said": 0.9581298062604722,
      "happened": 1.0
     }
    ],
    "fresh": {
-    "forecasts": 171652,
+    "forecasts": 172646,
     "happened": 6,
-    "auc": 0.9502755671556576,
-    "mean_when_happened": 0.0025010116859579524,
-    "mean_when_calm": 6.0819166470296805e-05
+    "auc": 0.9363782051282051,
+    "mean_when_happened": 0.0018761462109386394,
+    "mean_when_calm": 6.28754342491021e-05
    }
   }
  ]

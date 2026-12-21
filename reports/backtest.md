@@ -1,8 +1,8 @@
 # How SAGE would have done, 2018 to now
 
-SAGE replayed every month from Jan 2018 to Sep 2026: each forecast was made using only the data that existed at the time, then checked against what actually happened. The model was retrained each January on everything up to the December before.
+SAGE replayed every month from Jan 2018 to Oct 2026: each forecast was made using only the data that existed at the time, then checked against what actually happened. The model was retrained each January on everything up to the December before.
 
-Data: UCDP conflict deaths (checked data to 2025, monthly candidate data after), up to October 2026. 130 countries: every country with organised violence recorded since 1989.
+Data: UCDP conflict deaths (checked data to 2025, monthly candidate data after), up to November 2026. 130 countries: every country with organised violence recorded since 1989.
 
 ## The short version (forecasts for next month)
 
@@ -10,7 +10,7 @@ Data: UCDP conflict deaths (checked data to 2025, monthly candidate data after),
 |---|---|---|---|
 | **Deadly fighting**: at least 25 people killed in fighting involving the government in a month | 21% smaller error | 74% smaller error | off by 0.4% on average |
 | **Major war**: at least 1,000 people killed in fighting involving the government in a month | 22% smaller error | 66% smaller error | off by 0.2% on average |
-| **Attacks on civilians**: armed groups kill at least 10 civilians in a month | 18% smaller error | 56% smaller error | off by 0.5% on average |
+| **Attacks on civilians**: armed groups kill at least 10 civilians in a month | 19% smaller error | 57% smaller error | off by 0.5% on average |
 
 "Same as last month" is the forecast to beat: it says a war that's on now will still be on, and a quiet country will stay quiet. It's right most of the time, which is why beating it at all is hard. The error measure is the Brier score: the average squared gap between the forecast and what happened.
 
@@ -18,14 +18,14 @@ Data: UCDP conflict deaths (checked data to 2025, monthly candidate data after),
 
 ## Compared with ViEWS
 
-ViEWS (Uppsala University and PRIO) publishes monthly forecasts of the same "deadly fighting" question. On the same countries and months, using the ViEWS forecast that was out when SAGE made its own (Jan 2022 to Sep 2026), the error of each (lower is better):
+ViEWS (Uppsala University and PRIO) publishes monthly forecasts of the same "deadly fighting" question. On the same countries and months, using the ViEWS forecast that was out when SAGE made its own (Jan 2022 to Oct 2026), the error of each (lower is better):
 
 | | This month | Next month | The month after |
 |---|---|---|---|
-| SAGE | 0.0274 | 0.0301 | 0.0310 |
-| ViEWS | 0.0363 | 0.0363 | 0.0388 |
-| Same as last month | 0.0352 | 0.0384 | 0.0389 |
-| Average of SAGE and ViEWS | 0.0291 | 0.0312 | 0.0329 |
+| SAGE | 0.0274 | 0.0301 | 0.0313 |
+| ViEWS | 0.0372 | 0.0373 | 0.0399 |
+| Same as last month | 0.0350 | 0.0385 | 0.0391 |
+| Average of SAGE and ViEWS | 0.0294 | 0.0315 | 0.0335 |
 
 Averaging the two was worse than SAGE alone, so SAGE doesn't use ViEWS's numbers. This only covers the 130 countries SAGE follows, not every country ViEWS forecasts.
 
@@ -131,11 +131,11 @@ At least 25 people killed in fighting involving the government, in a given month
 
 | | This month (made mid-month) | Next month | The month after |
 |---|---|---|---|
-| Forecasts checked | 13,650 | 13,520 | 13,390 |
-| Times it happened | 1,739 | 1,727 | 1,712 |
-| Error: SAGE | 0.0270 | 0.0297 | 0.0310 |
-| Error: same as last month | 0.0351 | 0.0375 | 0.0389 |
-| Error: base rate | 0.1121 | 0.1123 | 0.1124 |
+| Forecasts checked | 13,780 | 13,650 | 13,520 |
+| Times it happened | 1,757 | 1,745 | 1,730 |
+| Error: SAGE | 0.0270 | 0.0296 | 0.0311 |
+| Error: same as last month | 0.0350 | 0.0376 | 0.0390 |
+| Error: base rate | 0.1121 | 0.1124 | 0.1125 |
 | SAGE better than last month by | 23% | 21% | 20% |
 | Ranking (AUC: 50% = guessing, 100% = perfect) | 98.8% | 98.5% | 98.4% |
 
@@ -143,21 +143,21 @@ When SAGE said… (next month)
 
 | SAGE said | Forecasts | It happened |
 |---|---|---|
-| 0%–2% (avg 0.3%) | 9,670 | 0.2% |
-| 2%–5% (avg 3.3%) | 783 | 3.1% |
-| 5%–10% (avg 7.2%) | 436 | 5.5% |
-| 10%–20% (avg 14.0%) | 389 | 12.9% |
-| 20%–35% (avg 27.9%) | 328 | 26.8% |
-| 35%–50% (avg 42.3%) | 283 | 41.0% |
-| 50%–65% (avg 57.5%) | 237 | 61.6% |
-| 65%–80% (avg 73.0%) | 262 | 76.7% |
-| 80%–90% (avg 85.4%) | 221 | 82.4% |
-| 90%–95% (avg 93.0%) | 190 | 92.6% |
-| 95%–100% (avg 97.4%) | 721 | 97.6% |
+| 0%–2% (avg 0.3%) | 9,749 | 0.1% |
+| 2%–5% (avg 3.3%) | 787 | 3.2% |
+| 5%–10% (avg 7.2%) | 453 | 5.5% |
+| 10%–20% (avg 14.1%) | 392 | 13.5% |
+| 20%–35% (avg 27.7%) | 328 | 25.3% |
+| 35%–50% (avg 42.1%) | 290 | 42.4% |
+| 50%–65% (avg 57.3%) | 239 | 59.4% |
+| 65%–80% (avg 72.6%) | 258 | 75.6% |
+| 80%–90% (avg 85.1%) | 228 | 83.3% |
+| 90%–95% (avg 92.9%) | 215 | 94.0% |
+| 95%–100% (avg 97.3%) | 711 | 97.5% |
 
-**New outbreaks** (after 12+ calm months): 61 happened in 10,654 calm country-months. SAGE rated those that happened at 5.7% on average, against 0.7% for places that stayed calm, so it does point at the right places (ranking 92%), but almost never with confidence: it went above 20% 6 times, 2 of which happened.
+**New outbreaks** (after 12+ calm months): 61 happened in 10,750 calm country-months. SAGE rated those that happened at 5.7% on average, against 0.7% for places that stayed calm, so it does point at the right places (ranking 92%), but almost never with confidence: it went above 20% 6 times, 2 of which happened.
 
-Biggest surprises: Sri Lanka, Mar 2026 (SAGE said 0.1%); Kyrgyzstan, Apr 2021 (SAGE said 0.1%); Lebanon, Oct 2023 (SAGE said 0.2%); Cambodia, Jul 2025 (SAGE said 0.3%); Tanzania, Oct 2020 (SAGE said 0.3%); Haiti, Mar 2024 (SAGE said 0.6%).
+Biggest surprises: Sri Lanka, Mar 2026 (SAGE said 0.1%); Kyrgyzstan, Apr 2021 (SAGE said 0.1%); Tanzania, Oct 2020 (SAGE said 0.3%); Cambodia, Jul 2025 (SAGE said 0.3%); Lebanon, Oct 2023 (SAGE said 0.3%); Haiti, Mar 2024 (SAGE said 0.7%).
 
 Year by year (next month):
 
@@ -165,13 +165,13 @@ Year by year (next month):
 |---|---|---|---|
 | 2018 | 1,560 | 172 | 18% |
 | 2019 | 1,560 | 181 | 18% |
-| 2020 | 1,560 | 182 | 13% |
+| 2020 | 1,560 | 182 | 14% |
 | 2021 | 1,560 | 200 | 30% |
 | 2022 | 1,560 | 190 | 25% |
 | 2023 | 1,560 | 193 | 17% |
-| 2024 | 1,560 | 235 | 22% |
+| 2024 | 1,560 | 235 | 24% |
 | 2025 | 1,560 | 225 | 20% |
-| 2026 | 1,040 | 149 | 27% |
+| 2026 | 1,170 | 167 | 25% |
 
 ## Major war
 
@@ -179,47 +179,47 @@ At least 1,000 people killed in fighting involving the government, in a given mo
 
 | | This month (made mid-month) | Next month | The month after |
 |---|---|---|---|
-| Forecasts checked | 13,650 | 13,520 | 13,390 |
-| Times it happened | 173 | 171 | 169 |
-| Error: SAGE | 0.0036 | 0.0043 | 0.0049 |
+| Forecasts checked | 13,780 | 13,650 | 13,520 |
+| Times it happened | 174 | 172 | 170 |
+| Error: SAGE | 0.0036 | 0.0043 | 0.0048 |
 | Error: same as last month | 0.0043 | 0.0055 | 0.0059 |
-| Error: base rate | 0.0126 | 0.0125 | 0.0125 |
-| SAGE better than last month by | 17% | 22% | 17% |
-| Ranking (AUC: 50% = guessing, 100% = perfect) | 99.0% | 98.5% | 97.8% |
+| Error: base rate | 0.0125 | 0.0125 | 0.0125 |
+| SAGE better than last month by | 17% | 22% | 18% |
+| Ranking (AUC: 50% = guessing, 100% = perfect) | 99.1% | 98.5% | 97.8% |
 
 When SAGE said… (next month)
 
 | SAGE said | Forecasts | It happened |
 |---|---|---|
-| 0%–2% (avg 0.1%) | 13,101 | 0.2% |
-| 2%–5% (avg 2.9%) | 151 | 2.6% |
-| 5%–10% (avg 7.0%) | 55 | 16.4% |
-| 10%–20% (avg 14.6%) | 24 | 12.5% |
-| 20%–35% (avg 26.6%) | 31 | 12.9% |
-| 35%–50% (avg 43.1%) | 17 | 29.4% |
-| 50%–65% (avg 56.5%) | 16 | 62.5% |
-| 65%–80% (avg 72.1%) | 24 | 83.3% |
-| 80%–90% (avg 86.0%) | 26 | 88.5% |
-| 90%–95% (avg 93.0%) | 55 | 96.4% |
-| 95%–100% (avg 96.2%) | 20 | 90.0% |
+| 0%–2% (avg 0.1%) | 13,228 | 0.2% |
+| 2%–5% (avg 2.9%) | 148 | 3.4% |
+| 5%–10% (avg 7.0%) | 61 | 14.8% |
+| 10%–20% (avg 14.2%) | 23 | 13.0% |
+| 20%–35% (avg 26.4%) | 30 | 16.7% |
+| 35%–50% (avg 41.7%) | 18 | 33.3% |
+| 50%–65% (avg 55.8%) | 14 | 42.9% |
+| 65%–80% (avg 72.2%) | 22 | 86.4% |
+| 80%–90% (avg 86.1%) | 24 | 83.3% |
+| 90%–95% (avg 92.7%) | 55 | 92.7% |
+| 95%–100% (avg 96.0%) | 27 | 100.0% |
 
-**New outbreaks** (after 12+ calm months): 21 happened in 13,143 calm country-months. SAGE rated those that happened at 1.2% on average, against 0.1% for places that stayed calm, so it does point at the right places (ranking 90%), but almost never with confidence: it went above 20% 0 times, 0 of which happened.
+**New outbreaks** (after 12+ calm months): 21 happened in 13,268 calm country-months. SAGE rated those that happened at 1.2% on average, against 0.1% for places that stayed calm, so it does point at the right places (ranking 91%), but almost never with confidence: it went above 20% 0 times, 0 of which happened.
 
-Biggest surprises: Ethiopia, Nov 2020 (SAGE said 0.0%); Azerbaijan, Oct 2020 (SAGE said 0.0%); Sudan, Apr 2023 (SAGE said 0.1%); Israel, Oct 2023 (SAGE said 0.2%); Iran, Jun 2025 (SAGE said 0.3%); DR Congo, Jan 2025 (SAGE said 0.3%).
+Biggest surprises: Ethiopia, Nov 2020 (SAGE said 0.0%); Azerbaijan, Oct 2020 (SAGE said 0.1%); Sudan, Apr 2023 (SAGE said 0.1%); Israel, Oct 2023 (SAGE said 0.2%); Lebanon, Mar 2026 (SAGE said 0.3%); DR Congo, Jan 2025 (SAGE said 0.3%).
 
 Year by year (next month):
 
 | Year | Forecasts | Happened | Better than last month by |
 |---|---|---|---|
-| 2018 | 1,560 | 16 | 29% |
-| 2019 | 1,560 | 17 | 28% |
+| 2018 | 1,560 | 16 | 28% |
+| 2019 | 1,560 | 17 | 29% |
 | 2020 | 1,560 | 19 | 42% |
-| 2021 | 1,560 | 16 | 15% |
-| 2022 | 1,560 | 14 | 4% |
+| 2021 | 1,560 | 16 | 18% |
+| 2022 | 1,560 | 14 | -7% |
 | 2023 | 1,560 | 20 | 26% |
-| 2024 | 1,560 | 33 | 1% |
-| 2025 | 1,560 | 24 | 32% |
-| 2026 | 1,040 | 12 | 19% |
+| 2024 | 1,560 | 33 | 3% |
+| 2025 | 1,560 | 24 | 33% |
+| 2026 | 1,170 | 13 | 26% |
 
 ## Attacks on civilians
 
@@ -227,33 +227,33 @@ Armed groups kill at least 10 civilians, in a given month.
 
 | | This month (made mid-month) | Next month | The month after |
 |---|---|---|---|
-| Forecasts checked | 13,650 | 13,520 | 13,390 |
-| Times it happened | 1,006 | 1,000 | 992 |
-| Error: SAGE | 0.0285 | 0.0301 | 0.0309 |
-| Error: same as last month | 0.0356 | 0.0369 | 0.0377 |
-| Error: base rate | 0.0687 | 0.0689 | 0.0691 |
-| SAGE better than last month by | 20% | 18% | 18% |
-| Ranking (AUC: 50% = guessing, 100% = perfect) | 97.8% | 97.4% | 97.2% |
+| Forecasts checked | 13,780 | 13,650 | 13,520 |
+| Times it happened | 1,019 | 1,013 | 1,005 |
+| Error: SAGE | 0.0285 | 0.0301 | 0.0310 |
+| Error: same as last month | 0.0357 | 0.0369 | 0.0377 |
+| Error: base rate | 0.0689 | 0.0692 | 0.0693 |
+| SAGE better than last month by | 20% | 19% | 18% |
+| Ranking (AUC: 50% = guessing, 100% = perfect) | 97.7% | 97.5% | 97.2% |
 
 When SAGE said… (next month)
 
 | SAGE said | Forecasts | It happened |
 |---|---|---|
-| 0%–2% (avg 0.3%) | 10,379 | 0.2% |
-| 2%–5% (avg 3.3%) | 733 | 3.1% |
-| 5%–10% (avg 7.2%) | 484 | 5.2% |
-| 10%–20% (avg 14.2%) | 381 | 14.4% |
-| 20%–35% (avg 27.0%) | 435 | 28.3% |
-| 35%–50% (avg 42.3%) | 296 | 45.6% |
-| 50%–65% (avg 58.1%) | 271 | 65.3% |
-| 65%–80% (avg 72.3%) | 262 | 72.5% |
-| 80%–90% (avg 84.8%) | 113 | 85.0% |
-| 90%–95% (avg 93.0%) | 87 | 92.0% |
-| 95%–100% (avg 96.2%) | 79 | 98.7% |
+| 0%–2% (avg 0.3%) | 10,460 | 0.2% |
+| 2%–5% (avg 3.2%) | 742 | 2.8% |
+| 5%–10% (avg 7.1%) | 508 | 5.3% |
+| 10%–20% (avg 14.3%) | 392 | 14.3% |
+| 20%–35% (avg 27.0%) | 421 | 27.1% |
+| 35%–50% (avg 41.9%) | 295 | 45.1% |
+| 50%–65% (avg 58.1%) | 282 | 67.4% |
+| 65%–80% (avg 72.2%) | 265 | 72.5% |
+| 80%–90% (avg 84.6%) | 118 | 85.6% |
+| 90%–95% (avg 92.8%) | 77 | 92.2% |
+| 95%–100% (avg 96.1%) | 90 | 97.8% |
 
-**New outbreaks** (after 12+ calm months): 57 happened in 11,299 calm country-months. SAGE rated those that happened at 5.6% on average, against 0.7% for places that stayed calm, so it does point at the right places (ranking 90%), but almost never with confidence: it went above 20% 7 times, 2 of which happened.
+**New outbreaks** (after 12+ calm months): 57 happened in 11,405 calm country-months. SAGE rated those that happened at 5.6% on average, against 0.7% for places that stayed calm, so it does point at the right places (ranking 90%), but almost never with confidence: it went above 20% 7 times, 2 of which happened.
 
-Biggest surprises: Argentina, Jan 2022 (SAGE said 0.1%); Sri Lanka, Apr 2019 (SAGE said 0.1%); Haiti, May 2020 (SAGE said 0.2%); Papua New Guinea, Jul 2024 (SAGE said 0.4%); Uganda, Jun 2023 (SAGE said 0.7%); Iran, Jan 2024 (SAGE said 0.8%).
+Biggest surprises: Argentina, Jan 2022 (SAGE said 0.1%); Sri Lanka, Apr 2019 (SAGE said 0.1%); Haiti, May 2020 (SAGE said 0.2%); Papua New Guinea, Jul 2024 (SAGE said 0.4%); Uganda, Jun 2023 (SAGE said 0.7%); Sudan, Apr 2023 (SAGE said 0.8%).
 
 Year by year (next month):
 
@@ -262,12 +262,12 @@ Year by year (next month):
 | 2018 | 1,560 | 102 | 20% |
 | 2019 | 1,560 | 91 | 13% |
 | 2020 | 1,560 | 95 | 16% |
-| 2021 | 1,560 | 107 | 21% |
+| 2021 | 1,560 | 107 | 22% |
 | 2022 | 1,560 | 121 | 11% |
-| 2023 | 1,560 | 127 | 21% |
-| 2024 | 1,560 | 132 | 22% |
-| 2025 | 1,560 | 126 | 24% |
-| 2026 | 1,040 | 99 | 14% |
+| 2023 | 1,560 | 127 | 20% |
+| 2024 | 1,560 | 132 | 21% |
+| 2025 | 1,560 | 126 | 25% |
+| 2026 | 1,170 | 112 | 18% |
 
 ## Between countries
 
@@ -275,41 +275,41 @@ For every pair of countries with real friction between them, SAGE reads each sid
 
 | | Pair-months | It happened | Error: SAGE | Error: "clashed recently?" | Ranking (AUC) |
 |---|---|---|---|---|---|
-| Deadly clashes, within 3 months | 174,832 | 523 | 0.00148 | 0.00169 | 98.7% |
-| Deadly clashes, within 6 months | 172,480 | 689 | 0.00184 | 0.00215 | 97.7% |
-| War, within 3 months | 174,832 | 60 | 0.00012 | 0.00032 | 100.0% |
-| War, within 6 months | 172,480 | 63 | 0.00015 | 0.00034 | 99.5% |
+| Deadly clashes, within 3 months | 175,840 | 528 | 0.00150 | 0.00170 | 98.5% |
+| Deadly clashes, within 6 months | 173,485 | 695 | 0.00186 | 0.00216 | 97.6% |
+| War, within 3 months | 175,840 | 61 | 0.00011 | 0.00032 | 100.0% |
+| War, within 6 months | 173,485 | 64 | 0.00013 | 0.00035 | 99.4% |
 
-"Clashed recently?" says pairs that fought in the last six months will fight again, and others won't: the forecast to beat. For **new clashes** (pairs that hadn't fought for a year or more), 165 of 171,652 pair-months saw fighting within six months; SAGE rated those at 5.1% on average, against 0.06% for pairs that stayed calm (ranking 91%).
+"Clashed recently?" says pairs that fought in the last six months will fight again, and others won't: the forecast to beat. For **new clashes** (pairs that hadn't fought for a year or more), 166 of 172,646 pair-months saw fighting within six months; SAGE rated those at 5.7% on average, against 0.07% for pairs that stayed calm (ranking 90%).
 
 When SAGE said… (deadly clashes within 6 months)
 
 | SAGE said | Pair-months | It happened |
 |---|---|---|
-| 0%–2% (avg 0.0%) | 171,131 | 0.1% |
-| 2%–5% (avg 3.2%) | 266 | 6.0% |
-| 5%–10% (avg 7.2%) | 134 | 10.4% |
-| 10%–20% (avg 14.2%) | 133 | 25.6% |
-| 20%–35% (avg 26.5%) | 117 | 32.5% |
-| 35%–50% (avg 42.1%) | 97 | 46.4% |
-| 50%–65% (avg 57.9%) | 119 | 51.3% |
-| 65%–80% (avg 72.3%) | 158 | 65.8% |
-| 80%–90% (avg 85.3%) | 117 | 71.8% |
-| 90%–95% (avg 93.0%) | 123 | 91.1% |
-| 95%–100% (avg 96.2%) | 85 | 90.6% |
+| 0%–2% (avg 0.0%) | 172,100 | 0.1% |
+| 2%–5% (avg 3.0%) | 290 | 7.9% |
+| 5%–10% (avg 7.2%) | 150 | 5.3% |
+| 10%–20% (avg 14.7%) | 124 | 25.8% |
+| 20%–35% (avg 27.5%) | 122 | 35.2% |
+| 35%–50% (avg 42.3%) | 87 | 55.2% |
+| 50%–65% (avg 58.5%) | 133 | 48.9% |
+| 65%–80% (avg 72.7%) | 131 | 61.1% |
+| 80%–90% (avg 84.8%) | 136 | 75.0% |
+| 90%–95% (avg 92.9%) | 145 | 88.3% |
+| 95%–100% (avg 96.2%) | 67 | 94.0% |
 
 Before well-known clashes: the chance SAGE gave of deadly clashes within six months, the month before and three months before, and where that ranked among all the pairs it follows (1 = the highest in the world that month):
 
 | Clash | Began | A month before | Three months before |
 |---|---|---|---|
-| Russia–Ukraine, Crimea and Donbas | Mar 2014 | 1.2% (#5 of 784) | 0.1% (#29 of 784) |
-| China–India, Galwan valley | Jun 2020 | 0.4% (#9 of 784) | 0.1% (#69 of 784) |
-| India–Pakistan, Pulwama and Balakot | Feb 2019 | 96.2% (#1 of 784) | 94.6% (#1 of 784) |
-| Russia–Ukraine, full invasion | Feb 2022 | 1.7% (#7 of 784) | 3.3% (#10 of 784) |
-| Iran–Israel, first direct strikes | Apr 2024 | 95.0% (#2 of 784) | 97.4% (#1 of 784) |
-| India–Pakistan, Operation Sindoor | May 2025 | 92.2% (#2 of 784) | 84.4% (#5 of 784) |
-| Thailand–Cambodia border war | Jul 2025 | 82.0% (#7 of 784) | 0.2% (#24 of 784) |
-| United States–Venezuela | Jan 2026 | 2.7% (#8 of 784) | 0.2% (#17 of 784) |
+| Russia–Ukraine, Crimea and Donbas | Mar 2014 | 2.2% (#5 of 785) | 0.2% (#31 of 785) |
+| China–India, Galwan valley | Jun 2020 | 0.2% (#19 of 785) | 0.1% (#46 of 785) |
+| India–Pakistan, Pulwama and Balakot | Feb 2019 | 95.2% (#1 of 785) | 93.1% (#1 of 785) |
+| Russia–Ukraine, full invasion | Feb 2022 | 2.6% (#7 of 785) | 2.6% (#7 of 785) |
+| Iran–Israel, first direct strikes | Apr 2024 | 95.1% (#2 of 785) | 94.3% (#2 of 785) |
+| India–Pakistan, Operation Sindoor | May 2025 | 91.8% (#2 of 785) | 82.1% (#6 of 785) |
+| Thailand–Cambodia border war | Jul 2025 | 80.0% (#7 of 785) | 0.4% (#17 of 785) |
+| United States–Venezuela | Jan 2026 | 5.4% (#8 of 785) | 0.2% (#15 of 785) |
 
 ## Before the big surprises
 
@@ -317,12 +317,12 @@ What SAGE said before wars that started suddenly. A forecast for a month is made
 
 | War | Began | Question | Forecast a month before | Two months before | Build-up alert before? |
 |---|---|---|---|---|---|
-| Russia's full invasion of Ukraine | 24 Feb 2022 | Deadly fighting | 17.0% | 37.5% | Yes, from 25 Nov 2021 (91 days before) |
+| Russia's full invasion of Ukraine | 24 Feb 2022 | Deadly fighting | 18.9% | 39.5% | Yes, from 25 Nov 2021 (91 days before) |
 | Russia's full invasion of Ukraine | 24 Feb 2022 | Major war | 6.1% | 0.3% | Yes, from 25 Nov 2021 (91 days before) |
-| Hamas's 7 October attack and the Gaza war | 7 Oct 2023 | Deadly fighting | 22.3% | 36.3% | No |
-| Hamas's 7 October attack and the Gaza war | 7 Oct 2023 | Major war | 0.2% | 0.3% | No |
-| Sudan's civil war | 15 Apr 2023 | Deadly fighting | 7.4% | 4.8% | No |
-| Sudan's civil war | 15 Apr 2023 | Major war | 0.1% | 0.0% | No |
+| Hamas's 7 October attack and the Gaza war | 7 Oct 2023 | Deadly fighting | 23.3% | 35.7% | No |
+| Hamas's 7 October attack and the Gaza war | 7 Oct 2023 | Major war | 0.2% | 0.4% | No |
+| Sudan's civil war | 15 Apr 2023 | Deadly fighting | 5.4% | 4.7% | No |
+| Sudan's civil war | 15 Apr 2023 | Major war | 0.1% | 0.1% | No |
 
 ## Caveats
 
