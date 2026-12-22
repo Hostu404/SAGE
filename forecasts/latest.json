@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T16:13:15Z",
+ "generated": "2026-12-22T01:01:26Z",
  "data_through": "2026-11",
  "months": [
   "2026-12",
@@ -965,8 +965,8 @@
  },
  "summary": [
   "Global threat level: High. SAGE expects about 19 countries to see deadly fighting in January and about 2 to be at full-scale war, more than in 84% of months since 1989.",
-  "Most likely to see full-scale war in January: Ukraine (98%), Yemen (35%).",
-  "Among countries below the fighting mark last month, the highest chance of deadly fighting in January: Niger (59%), Afghanistan (51%), Iran (46%).",
+  "Most likely to see full-scale war in January: Ukraine (98%), Yemen (34%).",
+  "Among countries below the fighting mark last month, the highest chance of deadly fighting in January: Niger (57%), Afghanistan (51%), Iran (47%).",
   "Most tense between countries not already fighting: Russia–Estonia, Poland–Russia.",
   "Highest chance of new clashes between countries in the next six months: Israel–Yemen (6%), Lebanon–Israel (2%), Tajikistan–Kyrgyzstan (2%).",
   "No build-up alerts right now: no country shows the pattern of news that came before past wars."
@@ -15308,7 +15308,7 @@
    "fighting": {
     "chance": [
      0.6049,
-     0.5096,
+     0.5136,
      0.4711
     ],
     "usual": [
@@ -15329,8 +15329,8 @@
    },
    "major_war": {
     "chance": [
-     0.0039,
-     0.0071,
+     0.0038,
+     0.0072,
      0.0056
     ],
     "usual": [
@@ -15350,9 +15350,9 @@
    },
    "attacks": {
     "chance": [
-     0.0324,
-     0.0354,
-     0.0436
+     0.0333,
+     0.0369,
+     0.0428
     ],
     "usual": [
      0.0084,
@@ -15360,8 +15360,8 @@
      0.0098
     ],
     "rank": [
+     28,
      29,
-     31,
      29
     ],
     "why": [
@@ -15397,7 +15397,7 @@
    "fighting": {
     "chance": [
      0.001,
-     0.0011,
+     0.0012,
      0.0014
     ],
     "usual": [
@@ -15407,7 +15407,7 @@
     ],
     "rank": [
      95,
-     104,
+     101,
      102
     ],
     "why": [
@@ -15416,7 +15416,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -15427,7 +15427,7 @@
     ],
     "rank": [
      79,
-     90,
+     88,
      104
     ],
     "why": [
@@ -15437,7 +15437,7 @@
    "attacks": {
     "chance": [
      0.001,
-     0.0018,
+     0.0014,
      0.0011
     ],
     "usual": [
@@ -15446,9 +15446,9 @@
      0.0098
     ],
     "rank": [
-     98,
-     76,
-     98
+     102,
+     79,
+     95
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -15473,7 +15473,7 @@
    "fighting": {
     "chance": [
      0.0037,
-     0.0063,
+     0.0059,
      0.0074
     ],
     "usual": [
@@ -15483,7 +15483,7 @@
     ],
     "rank": [
      57,
-     51,
+     55,
      52
     ],
     "why": [
@@ -15492,7 +15492,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0002,
      0.0002
     ],
@@ -15503,7 +15503,7 @@
     ],
     "rank": [
      77,
-     59,
+     60,
      65
     ],
     "why": [
@@ -15512,9 +15512,9 @@
    },
    "attacks": {
     "chance": [
-     0.0012,
      0.0013,
-     0.0016
+     0.0013,
+     0.0015
     ],
     "usual": [
      0.0084,
@@ -15522,9 +15522,9 @@
      0.0098
     ],
     "rank": [
+     80,
      84,
-     83,
-     79
+     80
     ],
     "why": [
      "None in November 2026; the last month at this level was January 2013"
@@ -15559,7 +15559,7 @@
     ],
     "rank": [
      80,
-     81,
+     80,
      82
     ],
     "why": [
@@ -15568,7 +15568,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -15579,7 +15579,7 @@
     ],
     "rank": [
      81,
-     104,
+     108,
      113
     ],
     "why": [
@@ -15588,9 +15588,9 @@
    },
    "attacks": {
     "chance": [
-     0.0011,
+     0.0013,
      0.0014,
-     0.0014
+     0.0013
     ],
     "usual": [
      0.0084,
@@ -15598,8 +15598,8 @@
      0.0098
     ],
     "rank": [
-     89,
-     80,
+     84,
+     78,
      85
     ],
     "why": [
@@ -15625,7 +15625,7 @@
    "fighting": {
     "chance": [
      0.0015,
-     0.0015,
+     0.0016,
      0.0018
     ],
     "usual": [
@@ -15635,7 +15635,7 @@
     ],
     "rank": [
      82,
-     87,
+     86,
      86
     ],
     "why": [
@@ -15644,7 +15644,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -15655,7 +15655,7 @@
     ],
     "rank": [
      109,
-     115,
+     114,
      120
     ],
     "why": [
@@ -15665,8 +15665,8 @@
    "attacks": {
     "chance": [
      0.0066,
-     0.0063,
-     0.0045
+     0.0056,
+     0.0047
     ],
     "usual": [
      0.0084,
@@ -15675,8 +15675,8 @@
     ],
     "rank": [
      48,
-     52,
-     59
+     55,
+     58
     ],
     "why": [
      "None in November 2026; the last month at this level was December 2022"
@@ -15711,7 +15711,7 @@
    "fighting": {
     "chance": [
      0.0008,
-     0.0012,
+     0.0013,
      0.0016
     ],
     "usual": [
@@ -15721,7 +15721,7 @@
     ],
     "rank": [
      101,
-     99,
+     98,
      93
     ],
     "why": [
@@ -15731,7 +15731,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0002,
      0.0003
     ],
@@ -15742,7 +15742,7 @@
     ],
     "rank": [
      71,
-     60,
+     57,
      52
     ],
     "why": [
@@ -15753,8 +15753,8 @@
    "attacks": {
     "chance": [
      0.0009,
-     0.0008,
-     0.001
+     0.0009,
+     0.0009
     ],
     "usual": [
      0.0084,
@@ -15762,9 +15762,9 @@
      0.0098
     ],
     "rank": [
-     110,
-     118,
-     115
+     111,
+     117,
+     117
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years",
@@ -15800,7 +15800,7 @@
     ],
     "rank": [
      110,
-     130,
+     129,
      124
     ],
     "why": [
@@ -15809,7 +15809,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -15820,7 +15820,7 @@
     ],
     "rank": [
      95,
-     124,
+     118,
      119
     ],
     "why": [
@@ -15830,8 +15830,8 @@
    "attacks": {
     "chance": [
      0.0011,
-     0.0009,
-     0.0009
+     0.001,
+     0.001
     ],
     "usual": [
      0.0084,
@@ -15840,8 +15840,8 @@
     ],
     "rank": [
      90,
-     109,
-     120
+     104,
+     112
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -15866,7 +15866,7 @@
    "fighting": {
     "chance": [
      0.0007,
-     0.0011,
+     0.0012,
      0.0012
     ],
     "usual": [
@@ -15876,7 +15876,7 @@
     ],
     "rank": [
      117,
-     108,
+     102,
      116
     ],
     "why": [
@@ -15885,7 +15885,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -15896,7 +15896,7 @@
     ],
     "rank": [
      110,
-     96,
+     98,
      86
     ],
     "why": [
@@ -15906,8 +15906,8 @@
    "attacks": {
     "chance": [
      0.0009,
-     0.0011,
-     0.0013
+     0.001,
+     0.0012
     ],
     "usual": [
      0.0084,
@@ -15915,9 +15915,9 @@
      0.0098
     ],
     "rank": [
-     109,
-     88,
-     87
+     108,
+     95,
+     88
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -15952,7 +15952,7 @@
     ],
     "rank": [
      123,
-     111,
+     113,
      97
     ],
     "why": [
@@ -15962,7 +15962,7 @@
    },
    "major_war": {
     "chance": [
-     0.0004,
+     0.0003,
      0.0002,
      0.0002
     ],
@@ -15972,8 +15972,8 @@
      0.0004
     ],
     "rank": [
-     40,
-     58,
+     42,
+     52,
      57
     ],
     "why": [
@@ -15993,9 +15993,9 @@
      0.0098
     ],
     "rank": [
-     114,
-     125,
-     118
+     122,
+     123,
+     119
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -16030,7 +16030,7 @@
     ],
     "rank": [
      78,
-     74,
+     73,
      58
     ],
     "why": [
@@ -16039,7 +16039,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0002
     ],
@@ -16050,7 +16050,7 @@
     ],
     "rank": [
      129,
-     82,
+     86,
      66
     ],
     "why": [
@@ -16059,9 +16059,9 @@
    },
    "attacks": {
     "chance": [
-     0.0013,
-     0.0019,
-     0.003
+     0.0014,
+     0.0016,
+     0.0026
     ],
     "usual": [
      0.0084,
@@ -16069,9 +16069,9 @@
      0.0098
     ],
     "rank": [
-     81,
-     75,
-     67
+     78,
+     76,
+     68
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -16096,7 +16096,7 @@
    "fighting": {
     "chance": [
      0.0232,
-     0.0364,
+     0.0363,
      0.0485
     ],
     "usual": [
@@ -16126,8 +16126,8 @@
      0.0034
     ],
     "rank": [
+     35,
      34,
-     33,
      34
     ],
     "why": [
@@ -16137,9 +16137,9 @@
    },
    "attacks": {
     "chance": [
-     0.0225,
-     0.0224,
-     0.0205
+     0.022,
+     0.0215,
+     0.02
     ],
     "usual": [
      0.0084,
@@ -16184,7 +16184,7 @@
    "fighting": {
     "chance": [
      0.0013,
-     0.0014,
+     0.0013,
      0.0015
     ],
     "usual": [
@@ -16194,7 +16194,7 @@
     ],
     "rank": [
      89,
-     94,
+     95,
      99
     ],
     "why": [
@@ -16214,7 +16214,7 @@
     ],
     "rank": [
      65,
-     84,
+     85,
      95
     ],
     "why": [
@@ -16223,8 +16223,8 @@
    },
    "attacks": {
     "chance": [
-     0.0011,
-     0.0011,
+     0.0012,
+     0.0012,
      0.0012
     ],
     "usual": [
@@ -16233,9 +16233,9 @@
      0.0098
     ],
     "rank": [
-     94,
-     89,
-     89
+     86,
+     86,
+     92
     ],
     "why": [
      "None in November 2026; the last month at this level was March 2016"
@@ -16260,7 +16260,7 @@
    "fighting": {
     "chance": [
      0.0025,
-     0.0028,
+     0.0027,
      0.0028
     ],
     "usual": [
@@ -16270,7 +16270,7 @@
     ],
     "rank": [
      64,
-     73,
+     72,
      75
     ],
     "why": [
@@ -16279,7 +16279,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -16290,7 +16290,7 @@
     ],
     "rank": [
      83,
-     98,
+     99,
      85
     ],
     "why": [
@@ -16299,9 +16299,9 @@
    },
    "attacks": {
     "chance": [
-     0.002,
-     0.0018,
-     0.002
+     0.0019,
+     0.0017,
+     0.0018
     ],
     "usual": [
      0.0084,
@@ -16309,9 +16309,9 @@
      0.0098
     ],
     "rank": [
-     68,
-     78,
-     74
+     71,
+     75,
+     77
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -16336,7 +16336,7 @@
    "fighting": {
     "chance": [
      0.0123,
-     0.0196,
+     0.0183,
      0.0248
     ],
     "usual": [
@@ -16346,7 +16346,7 @@
     ],
     "rank": [
      43,
-     42,
+     43,
      41
     ],
     "why": [
@@ -16366,7 +16366,7 @@
      0.0004
     ],
     "rank": [
-     36,
+     37,
      43,
      42
     ],
@@ -16377,9 +16377,9 @@
    },
    "attacks": {
     "chance": [
-     0.0038,
-     0.0099,
-     0.0066
+     0.0035,
+     0.0096,
+     0.0058
     ],
     "usual": [
      0.0084,
@@ -16387,9 +16387,9 @@
      0.0098
     ],
     "rank": [
-     56,
+     58,
      45,
-     53
+     54
     ],
     "why": [
      "None in November 2026; the last month at this level was May 2023",
@@ -16415,7 +16415,7 @@
    "fighting": {
     "chance": [
      0.0009,
-     0.0014,
+     0.0013,
      0.0018
     ],
     "usual": [
@@ -16425,7 +16425,7 @@
     ],
     "rank": [
      100,
-     95,
+     97,
      84
     ],
     "why": [
@@ -16456,7 +16456,7 @@
    },
    "attacks": {
     "chance": [
-     0.0009,
+     0.001,
      0.001,
      0.001
     ],
@@ -16467,8 +16467,8 @@
     ],
     "rank": [
      106,
-     103,
-     111
+     108,
+     109
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -16493,7 +16493,7 @@
    "fighting": {
     "chance": [
      0.0014,
-     0.0015,
+     0.0014,
      0.0016
     ],
     "usual": [
@@ -16503,7 +16503,7 @@
     ],
     "rank": [
      83,
-     89,
+     91,
      91
     ],
     "why": [
@@ -16533,7 +16533,7 @@
    "attacks": {
     "chance": [
      0.0011,
-     0.0011,
+     0.0012,
      0.001
     ],
     "usual": [
@@ -16542,9 +16542,9 @@
      0.0098
     ],
     "rank": [
-     93,
-     94,
-     101
+     91,
+     88,
+     100
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -16579,7 +16579,7 @@
     ],
     "rank": [
      115,
-     113,
+     111,
      111
     ],
     "why": [
@@ -16588,7 +16588,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -16599,7 +16599,7 @@
     ],
     "rank": [
      121,
-     110,
+     105,
      82
     ],
     "why": [
@@ -16608,8 +16608,8 @@
    },
    "attacks": {
     "chance": [
-     0.0008,
-     0.001,
+     0.0009,
+     0.0011,
      0.0011
     ],
     "usual": [
@@ -16618,9 +16618,9 @@
      0.0098
     ],
     "rank": [
-     119,
-     100,
-     99
+     116,
+     91,
+     94
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -16655,7 +16655,7 @@
     ],
     "rank": [
      112,
-     101,
+     100,
      103
     ],
     "why": [
@@ -16664,7 +16664,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -16675,7 +16675,7 @@
     ],
     "rank": [
      91,
-     92,
+     93,
      101
     ],
     "why": [
@@ -16694,9 +16694,9 @@
      0.0098
     ],
     "rank": [
-     95,
-     104,
-     96
+     96,
+     107,
+     97
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -16721,7 +16721,7 @@
    "fighting": {
     "chance": [
      0.0174,
-     0.0159,
+     0.0163,
      0.0259
     ],
     "usual": [
@@ -16750,8 +16750,8 @@
      0.0034
     ],
     "rank": [
-     41,
-     45,
+     40,
+     44,
      49
     ],
     "why": [
@@ -16761,8 +16761,8 @@
    "attacks": {
     "chance": [
      0.2533,
-     0.3317,
-     0.2593
+     0.3189,
+     0.2416
     ],
     "usual": [
      0.2156,
@@ -16780,7 +16780,7 @@
     ]
    },
    "relations": [],
-   "summary": "Brazil saw some armed clashes in November (2 killed), below the level SAGE counts as fighting. Deadly fighting in January is very unlikely (2%). Armed groups killing 10 or more civilians in January is a real possibility (33%)."
+   "summary": "Brazil saw some armed clashes in November (2 killed), below the level SAGE counts as fighting. Deadly fighting in January is very unlikely (2%). Armed groups killing 10 or more civilians in January is a real possibility (32%)."
   },
   {
    "id": 439,
@@ -16798,7 +16798,7 @@
    "fighting": {
     "chance": [
      0.8366,
-     0.8025,
+     0.8194,
      0.8804
     ],
     "usual": [
@@ -16808,7 +16808,7 @@
     ],
     "rank": [
      12,
-     13,
+     12,
      12
     ],
     "why": [
@@ -16820,7 +16820,7 @@
    "major_war": {
     "chance": [
      0.0053,
-     0.0086,
+     0.0083,
      0.009
     ],
     "usual": [
@@ -16829,8 +16829,8 @@
      0.0374
     ],
     "rank": [
-     12,
-     13,
+     11,
+     14,
      14
     ],
     "why": [
@@ -16840,9 +16840,9 @@
    },
    "attacks": {
     "chance": [
-     0.1386,
-     0.2099,
-     0.2996
+     0.1504,
+     0.2108,
+     0.3297
     ],
     "usual": [
      0.2156,
@@ -16861,7 +16861,7 @@
     ]
    },
    "relations": [],
-   "summary": "Fighting is going on in Burkina Faso: 126 people were killed in fighting involving the government in November. More deadly fighting in January is very likely (80%). It's leaning calmer: deaths are down 68% on the three months before. Armed groups killing 10 or more civilians in January is a real possibility (21%)."
+   "summary": "Fighting is going on in Burkina Faso: 126 people were killed in fighting involving the government in November. More deadly fighting in January is very likely (82%). It's leaning calmer: deaths are down 68% on the three months before. Armed groups killing 10 or more civilians in January is a real possibility (21%)."
   },
   {
    "id": 516,
@@ -16879,7 +16879,7 @@
    "fighting": {
     "chance": [
      0.0407,
-     0.0245,
+     0.0264,
      0.0225
     ],
     "usual": [
@@ -16889,7 +16889,7 @@
     ],
     "rank": [
      32,
-     39,
+     37,
      43
     ],
     "why": [
@@ -16901,7 +16901,7 @@
    "major_war": {
     "chance": [
      0.0008,
-     0.0006,
+     0.0005,
      0.0009
     ],
     "usual": [
@@ -16910,8 +16910,8 @@
      0.0004
     ],
     "rank": [
-     31,
-     35,
+     30,
+     36,
      33
     ],
     "why": [
@@ -16922,9 +16922,9 @@
    },
    "attacks": {
     "chance": [
-     0.0614,
-     0.0534,
-     0.0632
+     0.0667,
+     0.054,
+     0.0621
     ],
     "usual": [
      0.0084,
@@ -16942,7 +16942,7 @@
     ]
    },
    "relations": [],
-   "summary": "Burundi was largely calm in November. Deadly fighting in January is very unlikely (2%). It's leaning worse: the news shows fighting at about 3 times the usual level."
+   "summary": "Burundi was largely calm in November. Deadly fighting in January is very unlikely (3%). It's leaning worse: the news shows fighting at about 3 times the usual level."
   },
   {
    "id": 811,
@@ -16960,7 +16960,7 @@
    "fighting": {
     "chance": [
      0.0073,
-     0.0058,
+     0.0055,
      0.0103
     ],
     "usual": [
@@ -16970,7 +16970,7 @@
     ],
     "rank": [
      47,
-     55,
+     56,
      49
     ],
     "why": [
@@ -16989,8 +16989,8 @@
      0.0004
     ],
     "rank": [
-     37,
-     36,
+     34,
+     35,
      36
     ],
     "why": [
@@ -16999,8 +16999,8 @@
    },
    "attacks": {
     "chance": [
-     0.0011,
-     0.0009,
+     0.0012,
+     0.0008,
      0.0011
     ],
     "usual": [
@@ -17009,9 +17009,9 @@
      0.0098
     ],
     "rank": [
-     87,
-     117,
-     91
+     85,
+     125,
+     99
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -17046,7 +17046,7 @@
    "fighting": {
     "chance": [
      0.3257,
-     0.3605,
+     0.3658,
      0.3831
     ],
     "usual": [
@@ -17056,7 +17056,7 @@
     ],
     "rank": [
      23,
-     21,
+     20,
      20
     ],
     "why": [
@@ -17066,7 +17066,7 @@
    },
    "major_war": {
     "chance": [
-     0.0018,
+     0.0017,
      0.0026,
      0.0032
     ],
@@ -17087,9 +17087,9 @@
    },
    "attacks": {
     "chance": [
-     0.443,
-     0.4628,
-     0.5221
+     0.4587,
+     0.459,
+     0.5273
     ],
     "usual": [
      0.2156,
@@ -17108,7 +17108,7 @@
     ]
    },
    "relations": [],
-   "summary": "Cameroon saw some armed clashes in November (21 killed), below the level SAGE counts as fighting. Deadly fighting in January is a real possibility (36%). Armed groups killing 10 or more civilians in January is about as likely as not (46%)."
+   "summary": "Cameroon saw some armed clashes in November (21 killed), below the level SAGE counts as fighting. Deadly fighting in January is a real possibility (37%). Armed groups killing 10 or more civilians in January is about as likely as not (46%)."
   },
   {
    "id": 20,
@@ -17145,7 +17145,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -17156,7 +17156,7 @@
     ],
     "rank": [
      114,
-     125,
+     120,
      100
     ],
     "why": [
@@ -17165,9 +17165,9 @@
    },
    "attacks": {
     "chance": [
-     0.0051,
-     0.0065,
-     0.0075
+     0.0052,
+     0.0063,
+     0.0073
     ],
     "usual": [
      0.0084,
@@ -17175,9 +17175,9 @@
      0.0098
     ],
     "rank": [
-     51,
-     51,
-     50
+     52,
+     52,
+     51
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -17202,7 +17202,7 @@
    "fighting": {
     "chance": [
      0.2007,
-     0.22,
+     0.2224,
      0.2844
     ],
     "usual": [
@@ -17223,7 +17223,7 @@
    },
    "major_war": {
     "chance": [
-     0.0017,
+     0.0016,
      0.0023,
      0.0026
     ],
@@ -17244,9 +17244,9 @@
    },
    "attacks": {
     "chance": [
-     0.0587,
-     0.0795,
-     0.0848
+     0.0593,
+     0.0743,
+     0.0805
     ],
     "usual": [
      0.0084,
@@ -17254,8 +17254,8 @@
      0.0098
     ],
     "rank": [
-     24,
-     21,
+     25,
+     22,
      22
     ],
     "why": [
@@ -17282,7 +17282,7 @@
    "fighting": {
     "chance": [
      0.1311,
-     0.1588,
+     0.1628,
      0.1533
     ],
     "usual": [
@@ -17303,7 +17303,7 @@
    },
    "major_war": {
     "chance": [
-     0.0015,
+     0.0014,
      0.0021,
      0.0024
     ],
@@ -17324,9 +17324,9 @@
    },
    "attacks": {
     "chance": [
-     0.0606,
-     0.0674,
-     0.0688
+     0.0607,
+     0.0639,
+     0.0668
     ],
     "usual": [
      0.0084,
@@ -17345,7 +17345,7 @@
     ]
    },
    "relations": [],
-   "summary": "Chad saw some armed clashes in November (23 killed), below the level SAGE counts as fighting. Deadly fighting in January is unlikely (16%), lower than usual for a country in its situation."
+   "summary": "Chad saw some armed clashes in November (23 killed), below the level SAGE counts as fighting. Deadly fighting in January is unlikely (16%)."
   },
   {
    "id": 155,
@@ -17363,7 +17363,7 @@
    "fighting": {
     "chance": [
      0.0023,
-     0.003,
+     0.0029,
      0.0038
     ],
     "usual": [
@@ -17382,7 +17382,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -17392,7 +17392,7 @@
      0.0004
     ],
     "rank": [
-     98,
+     97,
      112,
      88
     ],
@@ -17404,7 +17404,7 @@
     "chance": [
      0.0034,
      0.0045,
-     0.0051
+     0.0054
     ],
     "usual": [
      0.0084,
@@ -17414,7 +17414,7 @@
     "rank": [
      59,
      60,
-     57
+     56
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -17449,7 +17449,7 @@
     ],
     "rank": [
      99,
-     118,
+     122,
      107
     ],
     "why": [
@@ -17458,7 +17458,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -17468,8 +17468,8 @@
      0.0004
     ],
     "rank": [
-     97,
-     117,
+     96,
+     122,
      118
     ],
     "why": [
@@ -17478,9 +17478,9 @@
    },
    "attacks": {
     "chance": [
-     0.0009,
-     0.0009,
-     0.0009
+     0.001,
+     0.001,
+     0.0008
     ],
     "usual": [
      0.0084,
@@ -17489,8 +17489,8 @@
     ],
     "rank": [
      103,
-     114,
-     128
+     105,
+     126
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -17534,7 +17534,7 @@
    "fighting": {
     "chance": [
      0.3531,
-     0.3754,
+     0.3616,
      0.3695
     ],
     "usual": [
@@ -17544,7 +17544,7 @@
     ],
     "rank": [
      21,
-     20,
+     21,
      21
     ],
     "why": [
@@ -17565,7 +17565,7 @@
      0.0004
     ],
     "rank": [
-     20,
+     21,
      28,
      27
     ],
@@ -17576,9 +17576,9 @@
    },
    "attacks": {
     "chance": [
-     0.9623,
-     0.9474,
-     0.9351
+     0.9502,
+     0.9505,
+     0.9354
     ],
     "usual": [
      0.5253,
@@ -17595,7 +17595,7 @@
     ]
    },
    "relations": [],
-   "summary": "There was no fighting involving the government in Colombia in November, but armed groups killed 17 civilians. Deadly fighting in January is a real possibility (38%), about 43 times what's usual for a country in its situation. The signs are mixed: deaths are down 83% on the three months before, but the news shows shelling and air strikes at about 3 times the usual level. Armed groups killing 10 or more civilians in January is very likely (95%)."
+   "summary": "There was no fighting involving the government in Colombia in November, but armed groups killed 17 civilians. Deadly fighting in January is a real possibility (36%), about 41 times what's usual for a country in its situation. The signs are mixed: deaths are down 83% on the three months before, but the news shows shelling and air strikes at about 3 times the usual level. Armed groups killing 10 or more civilians in January is almost certain (95%)."
   },
   {
    "id": 581,
@@ -17613,7 +17613,7 @@
    "fighting": {
     "chance": [
      0.0008,
-     0.0014,
+     0.0015,
      0.0016
     ],
     "usual": [
@@ -17623,7 +17623,7 @@
     ],
     "rank": [
      103,
-     93,
+     90,
      90
     ],
     "why": [
@@ -17632,7 +17632,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -17642,8 +17642,8 @@
      0.0004
     ],
     "rank": [
+     73,
      74,
-     75,
      87
     ],
     "why": [
@@ -17654,7 +17654,7 @@
     "chance": [
      0.0008,
      0.0009,
-     0.0009
+     0.0008
     ],
     "usual": [
      0.0084,
@@ -17662,9 +17662,9 @@
      0.0098
     ],
     "rank": [
-     122,
-     116,
-     127
+     119,
+     119,
+     129
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -17689,7 +17689,7 @@
    "fighting": {
     "chance": [
      0.001,
-     0.0015,
+     0.0014,
      0.0014
     ],
     "usual": [
@@ -17708,7 +17708,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -17718,8 +17718,8 @@
      0.0004
     ],
     "rank": [
-     73,
-     83,
+     72,
+     80,
      94
     ],
     "why": [
@@ -17730,7 +17730,7 @@
     "chance": [
      0.0011,
      0.0011,
-     0.0011
+     0.0012
     ],
     "usual": [
      0.0084,
@@ -17739,8 +17739,8 @@
     ],
     "rank": [
      92,
-     86,
-     94
+     92,
+     90
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -17765,7 +17765,7 @@
    "fighting": {
     "chance": [
      0.0018,
-     0.0021,
+     0.002,
      0.0028
     ],
     "usual": [
@@ -17784,7 +17784,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -17795,7 +17795,7 @@
     ],
     "rank": [
      86,
-     78,
+     77,
      91
     ],
     "why": [
@@ -17804,9 +17804,9 @@
    },
    "attacks": {
     "chance": [
-     0.0029,
-     0.0025,
-     0.003
+     0.0024,
+     0.0027,
+     0.0022
     ],
     "usual": [
      0.0084,
@@ -17814,9 +17814,9 @@
      0.0098
     ],
     "rank": [
-     62,
+     64,
      68,
-     66
+     73
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -17851,7 +17851,7 @@
     ],
     "rank": [
      107,
-     100,
+     103,
      119
     ],
     "why": [
@@ -17860,7 +17860,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -17870,8 +17870,8 @@
      0.0004
     ],
     "rank": [
-     107,
-     113,
+     108,
+     115,
      116
     ],
     "why": [
@@ -17880,9 +17880,9 @@
    },
    "attacks": {
     "chance": [
-     0.0009,
-     0.0009,
-     0.001
+     0.001,
+     0.001,
+     0.0009
     ],
     "usual": [
      0.0084,
@@ -17890,9 +17890,9 @@
      0.0098
     ],
     "rank": [
-     104,
-     107,
-     104
+     101,
+     102,
+     116
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -17917,7 +17917,7 @@
    "fighting": {
     "chance": [
      0.0006,
-     0.001,
+     0.0009,
      0.0013
     ],
     "usual": [
@@ -17927,7 +17927,7 @@
     ],
     "rank": [
      129,
-     124,
+     127,
      105
     ],
     "why": [
@@ -17937,7 +17937,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0002
     ],
@@ -17948,7 +17948,7 @@
     ],
     "rank": [
      112,
-     74,
+     76,
      76
     ],
     "why": [
@@ -17968,9 +17968,9 @@
      0.0098
     ],
     "rank": [
-     117,
-     120,
-     117
+     121,
+     124,
+     114
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years",
@@ -17996,7 +17996,7 @@
    "fighting": {
     "chance": [
      0.9698,
-     0.9625,
+     0.9617,
      0.952
     ],
     "usual": [
@@ -18016,8 +18016,8 @@
    },
    "major_war": {
     "chance": [
-     0.011,
      0.0105,
+     0.0106,
      0.0107
     ],
     "usual": [
@@ -18027,7 +18027,7 @@
     ],
     "rank": [
      7,
-     9,
+     10,
      10
     ],
     "why": [
@@ -18036,9 +18036,9 @@
    },
    "attacks": {
     "chance": [
-     0.9718,
-     0.9597,
-     0.9681
+     0.9682,
+     0.9664,
+     0.975
     ],
     "usual": [
      0.8504,
@@ -18065,7 +18065,7 @@
      "summary": "DR Congo and Rwanda have clashed in the past year. Deadly clashes between their forces in the next six months: about as likely as not (40%); war: extremely unlikely (under 1%). They last fought in April 2026."
     }
    ],
-   "summary": "Fighting is going on in DR Congo: 132 people were killed in fighting involving the government in November. More deadly fighting in January is almost certain (96%). It's leaning worse: deaths are up 44% on the three months before. Armed groups killing 10 or more civilians in January is almost certain (96%)."
+   "summary": "Fighting is going on in DR Congo: 132 people were killed in fighting involving the government in November. More deadly fighting in January is almost certain (96%). It's leaning worse: deaths are up 44% on the three months before. Armed groups killing 10 or more civilians in January is almost certain (97%)."
   },
   {
    "id": 522,
@@ -18083,7 +18083,7 @@
    "fighting": {
     "chance": [
      0.0071,
-     0.0171,
+     0.0164,
      0.0161
     ],
     "usual": [
@@ -18103,7 +18103,7 @@
    },
    "major_war": {
     "chance": [
-     0.0003,
+     0.0002,
      0.0005,
      0.0007
     ],
@@ -18124,9 +18124,9 @@
    },
    "attacks": {
     "chance": [
-     0.0018,
+     0.002,
      0.0028,
-     0.0022
+     0.0021
     ],
     "usual": [
      0.0084,
@@ -18134,9 +18134,9 @@
      0.0098
     ],
     "rank": [
-     73,
-     66,
-     72
+     70,
+     65,
+     74
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -18161,7 +18161,7 @@
    "fighting": {
     "chance": [
      0.0034,
-     0.0044,
+     0.0043,
      0.0051
     ],
     "usual": [
@@ -18192,7 +18192,7 @@
     ],
     "rank": [
      59,
-     56,
+     59,
      55
     ],
     "why": [
@@ -18202,9 +18202,9 @@
    },
    "attacks": {
     "chance": [
-     0.0049,
      0.005,
-     0.008
+     0.005,
+     0.0087
     ],
     "usual": [
      0.0084,
@@ -18214,7 +18214,7 @@
     "rank": [
      53,
      57,
-     48
+     47
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -18239,7 +18239,7 @@
    "fighting": {
     "chance": [
      0.0043,
-     0.0057,
+     0.0064,
      0.0066
     ],
     "usual": [
@@ -18249,7 +18249,7 @@
     ],
     "rank": [
      55,
-     56,
+     51,
      54
     ],
     "why": [
@@ -18258,7 +18258,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -18269,7 +18269,7 @@
     ],
     "rank": [
      94,
-     94,
+     92,
      98
     ],
     "why": [
@@ -18278,9 +18278,9 @@
    },
    "attacks": {
     "chance": [
-     0.1901,
-     0.2058,
-     0.1776
+     0.1935,
+     0.2086,
+     0.1721
     ],
     "usual": [
      0.2156,
@@ -18290,7 +18290,7 @@
     "rank": [
      17,
      18,
-     17
+     18
     ],
     "why": [
      "5 civilians killed by armed groups in November 2026, below the 10 mark",
@@ -18316,7 +18316,7 @@
    "fighting": {
     "chance": [
      0.0013,
-     0.0018,
+     0.0019,
      0.0021
     ],
     "usual": [
@@ -18326,7 +18326,7 @@
     ],
     "rank": [
      88,
-     83,
+     82,
      80
     ],
     "why": [
@@ -18336,7 +18336,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0002,
      0.0001
     ],
@@ -18347,7 +18347,7 @@
     ],
     "rank": [
      85,
-     71,
+     68,
      80
     ],
     "why": [
@@ -18357,9 +18357,9 @@
    },
    "attacks": {
     "chance": [
-     0.0009,
-     0.0011,
-     0.0019
+     0.001,
+     0.001,
+     0.0015
     ],
     "usual": [
      0.0084,
@@ -18367,9 +18367,9 @@
      0.0098
     ],
     "rank": [
-     102,
-     92,
-     75
+     104,
+     96,
+     81
     ],
     "why": [
      "None in November 2026; the last month at this level was July 2019",
@@ -18395,7 +18395,7 @@
    "fighting": {
     "chance": [
      0.0025,
-     0.0033,
+     0.0031,
      0.0028
     ],
     "usual": [
@@ -18405,7 +18405,7 @@
     ],
     "rank": [
      66,
-     66,
+     67,
      76
     ],
     "why": [
@@ -18415,7 +18415,7 @@
    },
    "major_war": {
     "chance": [
-     0.0003,
+     0.0002,
      0.0002,
      0.0002
     ],
@@ -18425,8 +18425,8 @@
      0.0004
     ],
     "rank": [
-     49,
-     64,
+     53,
+     63,
      59
     ],
     "why": [
@@ -18436,9 +18436,9 @@
    },
    "attacks": {
     "chance": [
-     0.0019,
-     0.0017,
-     0.0023
+     0.0015,
+     0.0015,
+     0.0022
     ],
     "usual": [
      0.0084,
@@ -18446,9 +18446,9 @@
      0.0098
     ],
     "rank": [
-     69,
-     79,
-     71
+     77,
+     77,
+     72
     ],
     "why": [
      "None in November 2026; the last month at this level was March 2022"
@@ -18473,7 +18473,7 @@
    "fighting": {
     "chance": [
      0.0112,
-     0.0228,
+     0.0235,
      0.0219
     ],
     "usual": [
@@ -18493,7 +18493,7 @@
    },
    "major_war": {
     "chance": [
-     0.0003,
+     0.0002,
      0.0005,
      0.0006
     ],
@@ -18503,7 +18503,7 @@
      0.0034
     ],
     "rank": [
-     50,
+     49,
      37,
      41
     ],
@@ -18515,8 +18515,8 @@
    "attacks": {
     "chance": [
      0.0047,
-     0.0076,
-     0.0085
+     0.0065,
+     0.0084
     ],
     "usual": [
      0.0084,
@@ -18525,8 +18525,8 @@
     ],
     "rank": [
      54,
-     49,
-     47
+     50,
+     48
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -18561,7 +18561,7 @@
    "fighting": {
     "chance": [
      0.981,
-     0.981,
+     0.9803,
      0.9734
     ],
     "usual": [
@@ -18582,7 +18582,7 @@
    },
    "major_war": {
     "chance": [
-     0.015,
+     0.0147,
      0.0196,
      0.0172
     ],
@@ -18604,9 +18604,9 @@
    },
    "attacks": {
     "chance": [
-     0.7514,
-     0.7507,
-     0.6851
+     0.7596,
+     0.7216,
+     0.6936
     ],
     "usual": [
      0.5253,
@@ -18652,7 +18652,7 @@
      "summary": "Tension between Kenya and Ethiopia is above usual. From Ethiopia towards Kenya: fighting (about 2× usual). Deadly clashes between their forces in the next six months: extremely unlikely (under 1%); war: extremely unlikely (under 1%). Their last deadly military stand-off was in 2006. Since 1990, about 8 in 100 military stand-offs between countries led to deaths, and about 1 in 100 to war."
     }
    ],
-   "summary": "Fighting is going on in Ethiopia: 178 people were killed in fighting involving the government in November. More deadly fighting in January is almost certain (98%). It's leaning worse: deaths are up 69% on the three months before. Armed groups killing 10 or more civilians in January is likely (75%). Tension with Sudan is above usual; deadly clashes between their forces in the next six months are extremely unlikely (under 1%)."
+   "summary": "Fighting is going on in Ethiopia: 178 people were killed in fighting involving the government in November. More deadly fighting in January is almost certain (98%). It's leaning worse: deaths are up 69% on the three months before. Armed groups killing 10 or more civilians in January is likely (72%). Tension with Sudan is above usual; deadly clashes between their forces in the next six months are extremely unlikely (under 1%)."
   },
   {
    "id": 220,
@@ -18680,7 +18680,7 @@
     ],
     "rank": [
      126,
-     126,
+     123,
      129
     ],
     "why": [
@@ -18689,7 +18689,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -18700,7 +18700,7 @@
     ],
     "rank": [
      126,
-     126,
+     123,
      105
     ],
     "why": [
@@ -18709,9 +18709,9 @@
    },
    "attacks": {
     "chance": [
-     0.0012,
      0.0013,
-     0.0016
+     0.0013,
+     0.0013
     ],
     "usual": [
      0.0084,
@@ -18719,9 +18719,9 @@
      0.0098
     ],
     "rank": [
-     85,
-     82,
-     80
+     81,
+     83,
+     87
     ],
     "why": [
      "None in November 2026; the last month at this level was July 2016"
@@ -18795,7 +18795,7 @@
     ],
     "rank": [
      67,
-     85,
+     90,
      102
     ],
     "why": [
@@ -18804,7 +18804,7 @@
    },
    "attacks": {
     "chance": [
-     0.0012,
+     0.0011,
      0.0012,
      0.001
     ],
@@ -18814,9 +18814,9 @@
      0.0098
     ],
     "rank": [
-     86,
-     85,
-     107
+     93,
+     87,
+     113
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -18851,7 +18851,7 @@
     ],
     "rank": [
      127,
-     97,
+     94,
      98
     ],
     "why": [
@@ -18861,7 +18861,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0002,
      0.0002
     ],
@@ -18872,7 +18872,7 @@
     ],
     "rank": [
      90,
-     63,
+     62,
      69
     ],
     "why": [
@@ -18882,8 +18882,8 @@
    },
    "attacks": {
     "chance": [
-     0.0007,
-     0.0009,
+     0.0008,
+     0.0008,
      0.001
     ],
     "usual": [
@@ -18893,8 +18893,8 @@
     ],
     "rank": [
      124,
-     112,
-     113
+     120,
+     102
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years",
@@ -18939,7 +18939,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -18950,7 +18950,7 @@
     ],
     "rank": [
      119,
-     119,
+     117,
      97
     ],
     "why": [
@@ -18959,8 +18959,8 @@
    },
    "attacks": {
     "chance": [
-     0.0014,
-     0.0012,
+     0.0013,
+     0.0013,
      0.0013
     ],
     "usual": [
@@ -18969,9 +18969,9 @@
      0.0098
     ],
     "rank": [
-     78,
-     84,
-     88
+     83,
+     82,
+     84
     ],
     "why": [
      "None in November 2026; the last month at this level was December 2016"
@@ -19006,7 +19006,7 @@
    "fighting": {
     "chance": [
      0.0139,
-     0.0212,
+     0.0207,
      0.0278
     ],
     "usual": [
@@ -19036,7 +19036,7 @@
      0.0004
     ],
     "rank": [
-     42,
+     41,
      39,
      38
     ],
@@ -19047,9 +19047,9 @@
    },
    "attacks": {
     "chance": [
-     0.0125,
-     0.013,
-     0.0126
+     0.0119,
+     0.0129,
+     0.0121
     ],
     "usual": [
      0.0084,
@@ -19059,7 +19059,7 @@
     "rank": [
      41,
      40,
-     44
+     46
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years",
@@ -19085,7 +19085,7 @@
    "fighting": {
     "chance": [
      0.0043,
-     0.005,
+     0.0048,
      0.0056
     ],
     "usual": [
@@ -19104,7 +19104,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -19115,7 +19115,7 @@
     ],
     "rank": [
      76,
-     76,
+     83,
      83
     ],
     "why": [
@@ -19124,9 +19124,9 @@
    },
    "attacks": {
     "chance": [
-     0.0289,
-     0.0353,
-     0.0345
+     0.032,
+     0.0345,
+     0.034
     ],
     "usual": [
      0.0084,
@@ -19134,16 +19134,16 @@
      0.0098
     ],
     "rank": [
+     29,
      31,
-     32,
-     33
+     34
     ],
     "why": [
      "None in November 2026; the last month at this level was May 2011"
     ]
    },
    "relations": [],
-   "summary": "Guatemala was largely calm in November. Deadly fighting in January is extremely unlikely (0%)."
+   "summary": "Guatemala was largely calm in November. Deadly fighting in January is extremely unlikely (under 1%)."
   },
   {
    "id": 438,
@@ -19161,7 +19161,7 @@
    "fighting": {
     "chance": [
      0.0007,
-     0.0012,
+     0.0011,
      0.0012
     ],
     "usual": [
@@ -19171,7 +19171,7 @@
     ],
     "rank": [
      119,
-     102,
+     107,
      109
     ],
     "why": [
@@ -19180,7 +19180,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -19191,7 +19191,7 @@
     ],
     "rank": [
      115,
-     114,
+     116,
      128
     ],
     "why": [
@@ -19200,9 +19200,9 @@
    },
    "attacks": {
     "chance": [
-     0.0008,
-     0.0008,
-     0.001
+     0.0009,
+     0.0009,
+     0.0009
     ],
     "usual": [
      0.0084,
@@ -19210,9 +19210,9 @@
      0.0098
     ],
     "rank": [
-     115,
-     122,
-     116
+     107,
+     118,
+     121
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -19237,7 +19237,7 @@
    "fighting": {
     "chance": [
      0.0006,
-     0.0011,
+     0.001,
      0.0011
     ],
     "usual": [
@@ -19256,7 +19256,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -19267,7 +19267,7 @@
     ],
     "rank": [
      118,
-     120,
+     124,
      125
     ],
     "why": [
@@ -19277,8 +19277,8 @@
    "attacks": {
     "chance": [
      0.0007,
-     0.0008,
-     0.0009
+     0.0007,
+     0.0008
     ],
     "usual": [
      0.0084,
@@ -19288,7 +19288,7 @@
     "rank": [
      128,
      127,
-     124
+     127
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -19313,7 +19313,7 @@
    "fighting": {
     "chance": [
      0.0007,
-     0.001,
+     0.0009,
      0.0011
     ],
     "usual": [
@@ -19323,7 +19323,7 @@
     ],
     "rank": [
      121,
-     123,
+     130,
      123
     ],
     "why": [
@@ -19332,7 +19332,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -19354,7 +19354,7 @@
     "chance": [
      0.0008,
      0.0009,
-     0.001
+     0.0009
     ],
     "usual": [
      0.0084,
@@ -19362,9 +19362,9 @@
      0.0098
     ],
     "rank": [
-     120,
-     113,
-     114
+     118,
+     115,
+     115
     ],
     "why": [
      "None in November 2026; the last month at this level was January 2008"
@@ -19389,7 +19389,7 @@
    "fighting": {
     "chance": [
      0.7576,
-     0.6338,
+     0.6319,
      0.7207
     ],
     "usual": [
@@ -19410,8 +19410,8 @@
    },
    "major_war": {
     "chance": [
-     0.0044,
-     0.006,
+     0.0042,
+     0.0061,
      0.0063
     ],
     "usual": [
@@ -19431,9 +19431,9 @@
    },
    "attacks": {
     "chance": [
-     0.6259,
-     0.6877,
-     0.6077
+     0.602,
+     0.6693,
+     0.6065
     ],
     "usual": [
      0.7041,
@@ -19441,9 +19441,9 @@
      0.6819
     ],
     "rank": [
-     11,
+     12,
      9,
-     11
+     10
     ],
     "why": [
      "41 civilians killed by armed groups in November 2026",
@@ -19461,7 +19461,7 @@
      "summary": "Tension between United States of America and Haiti is above usual. From United States of America towards Haiti: seizures and arrests (about 2× usual). Deadly clashes between their forces in the next six months: extremely unlikely (under 1%); war: extremely unlikely (under 1%). There's no record of their forces fighting each other; their last military stand-off was in 1994. Since 1990, about 8 in 100 military stand-offs between countries led to deaths, and about 1 in 100 to war."
     }
    ],
-   "summary": "Fighting is going on in Haiti: 142 people were killed in fighting involving the government in November. More deadly fighting in January is likely (63%). It's leaning worse: deaths are 6 times the three months before and the news shows troop mobilisations and military alerts at about 2 times the usual level. Armed groups killing 10 or more civilians in January is likely (69%). Tension with United States of America is above usual; deadly clashes between their forces in the next six months are extremely unlikely (under 1%)."
+   "summary": "Fighting is going on in Haiti: 142 people were killed in fighting involving the government in November. More deadly fighting in January is likely (63%). It's leaning worse: deaths are 6 times the three months before and the news shows troop mobilisations and military alerts at about 2 times the usual level. Armed groups killing 10 or more civilians in January is likely (67%). Tension with United States of America is above usual; deadly clashes between their forces in the next six months are extremely unlikely (under 1%)."
   },
   {
    "id": 91,
@@ -19479,7 +19479,7 @@
    "fighting": {
     "chance": [
      0.006,
-     0.0062,
+     0.0061,
      0.0071
     ],
     "usual": [
@@ -19489,7 +19489,7 @@
     ],
     "rank": [
      51,
-     52,
+     53,
      53
     ],
     "why": [
@@ -19508,8 +19508,8 @@
      0.0004
     ],
     "rank": [
-     56,
-     79,
+     57,
+     75,
      74
     ],
     "why": [
@@ -19518,9 +19518,9 @@
    },
    "attacks": {
     "chance": [
-     0.0354,
-     0.0474,
-     0.0435
+     0.0409,
+     0.0523,
+     0.0386
     ],
     "usual": [
      0.5253,
@@ -19538,7 +19538,7 @@
     ]
    },
    "relations": [],
-   "summary": "There was no fighting involving the government in Honduras in November, but armed groups killed 12 civilians. Deadly fighting in January is extremely unlikely (1%). Armed groups killing 10 or more civilians in January is very unlikely (5%)."
+   "summary": "There was no fighting involving the government in Honduras in November, but armed groups killed 12 civilians. Deadly fighting in January is extremely unlikely (1%). Armed groups killing 10 or more civilians in January is unlikely (5%)."
   },
   {
    "id": 750,
@@ -19556,7 +19556,7 @@
    "fighting": {
     "chance": [
      0.0896,
-     0.1334,
+     0.1348,
      0.1621
     ],
     "usual": [
@@ -19577,7 +19577,7 @@
    },
    "major_war": {
     "chance": [
-     0.001,
+     0.0009,
      0.0012,
      0.0018
     ],
@@ -19587,8 +19587,8 @@
      0.0034
     ],
     "rank": [
-     28,
-     30,
+     29,
+     29,
      28
     ],
     "why": [
@@ -19598,9 +19598,9 @@
    },
    "attacks": {
     "chance": [
-     0.0557,
-     0.0852,
-     0.0867
+     0.0584,
+     0.0843,
+     0.0817
     ],
     "usual": [
      0.0084,
@@ -19646,7 +19646,7 @@
    "fighting": {
     "chance": [
      0.0509,
-     0.053,
+     0.0545,
      0.0611
     ],
     "usual": [
@@ -19665,7 +19665,7 @@
    },
    "major_war": {
     "chance": [
-     0.0011,
+     0.001,
      0.001,
      0.001
     ],
@@ -19676,7 +19676,7 @@
     ],
     "rank": [
      27,
-     31,
+     32,
      32
     ],
     "why": [
@@ -19685,9 +19685,9 @@
    },
    "attacks": {
     "chance": [
-     0.031,
-     0.035,
-     0.0359
+     0.0312,
+     0.0336,
+     0.034
     ],
     "usual": [
      0.0084,
@@ -19696,8 +19696,8 @@
     ],
     "rank": [
      30,
-     34,
-     32
+     33,
+     35
     ],
     "why": [
      "None in November 2026; the last month at this level was October 2023",
@@ -19723,7 +19723,7 @@
    "fighting": {
     "chance": [
      0.3557,
-     0.4587,
+     0.4738,
      0.4114
     ],
     "usual": [
@@ -19743,8 +19743,8 @@
    },
    "major_war": {
     "chance": [
-     0.0029,
-     0.0098,
+     0.0023,
+     0.0084,
      0.0096
     ],
     "usual": [
@@ -19753,8 +19753,8 @@
      0.004
     ],
     "rank": [
-     16,
-     11,
+     18,
+     13,
      13
     ],
     "why": [
@@ -19763,9 +19763,9 @@
    },
    "attacks": {
     "chance": [
-     0.0284,
-     0.0288,
-     0.0508
+     0.0298,
+     0.0297,
+     0.0465
     ],
     "usual": [
      0.2156,
@@ -19775,7 +19775,7 @@
     "rank": [
      32,
      36,
-     27
+     28
     ],
     "why": [
      "1 civilians killed by armed groups in November 2026, below the 10 mark"
@@ -19810,7 +19810,7 @@
      "summary": "Tension between France and Iran is above usual. From France towards Iran: criticism and demands (about 4× usual). Deadly clashes between their forces in the next six months: extremely unlikely (under 1%); war: extremely unlikely (under 1%). There's no record of their forces fighting each other; their last military stand-off was in 1988. Since 1990, about 8 in 100 military stand-offs between countries led to deaths, and about 1 in 100 to war."
     }
    ],
-   "summary": "Iran saw some armed clashes in November (10 killed), below the level SAGE counts as fighting. Deadly fighting in January is about as likely as not (46%). It's leaning calmer: deaths are down 43% on the three months before."
+   "summary": "Iran saw some armed clashes in November (10 killed), below the level SAGE counts as fighting. Deadly fighting in January is about as likely as not (47%). It's leaning calmer: deaths are down 43% on the three months before."
   },
   {
    "id": 645,
@@ -19828,7 +19828,7 @@
    "fighting": {
     "chance": [
      0.0784,
-     0.148,
+     0.1549,
      0.1756
     ],
     "usual": [
@@ -19849,8 +19849,8 @@
    },
    "major_war": {
     "chance": [
-     0.001,
-     0.0031,
+     0.0008,
+     0.0026,
      0.0035
     ],
     "usual": [
@@ -19859,7 +19859,7 @@
      0.0034
     ],
     "rank": [
-     29,
+     31,
      22,
      22
     ],
@@ -19870,9 +19870,9 @@
    },
    "attacks": {
     "chance": [
-     0.0075,
-     0.01,
-     0.0169
+     0.0073,
+     0.0099,
+     0.0157
     ],
     "usual": [
      0.0084,
@@ -19882,7 +19882,7 @@
     "rank": [
      47,
      44,
-     41
+     40
     ],
     "why": [
      "None in November 2026; the last month at this level was November 2023",
@@ -19927,7 +19927,7 @@
    "fighting": {
     "chance": [
      0.979,
-     0.9864,
+     0.9866,
      0.9742
     ],
     "usual": [
@@ -19948,7 +19948,7 @@
    "major_war": {
     "chance": [
      0.0064,
-     0.0161,
+     0.0157,
      0.0139
     ],
     "usual": [
@@ -19968,9 +19968,9 @@
    },
    "attacks": {
     "chance": [
-     0.0266,
-     0.0391,
-     0.0339
+     0.0256,
+     0.0376,
+     0.0347
     ],
     "usual": [
      0.2156,
@@ -19978,9 +19978,9 @@
      0.2184
     ],
     "rank": [
-     33,
+     35,
      28,
-     34
+     32
     ],
     "why": [
      "2 civilians killed by armed groups in November 2026, below the 10 mark",
@@ -20034,7 +20034,7 @@
    "fighting": {
     "chance": [
      0.0014,
-     0.002,
+     0.0018,
      0.0019
     ],
     "usual": [
@@ -20044,7 +20044,7 @@
     ],
     "rank": [
      85,
-     80,
+     83,
      83
     ],
     "why": [
@@ -20053,7 +20053,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0002
     ],
@@ -20064,7 +20064,7 @@
     ],
     "rank": [
      127,
-     105,
+     95,
      77
     ],
     "why": [
@@ -20073,9 +20073,9 @@
    },
    "attacks": {
     "chance": [
-     0.0013,
-     0.0022,
-     0.0027
+     0.0015,
+     0.0023,
+     0.0024
     ],
     "usual": [
      0.0084,
@@ -20083,9 +20083,9 @@
      0.0098
     ],
     "rank": [
-     79,
+     76,
      70,
-     70
+     69
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -20120,7 +20120,7 @@
    "fighting": {
     "chance": [
      0.0023,
-     0.0034,
+     0.0035,
      0.0038
     ],
     "usual": [
@@ -20130,7 +20130,7 @@
     ],
     "rank": [
      68,
-     65,
+     64,
      67
     ],
     "why": [
@@ -20140,7 +20140,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0002,
      0.0002
     ],
@@ -20151,7 +20151,7 @@
     ],
     "rank": [
      75,
-     62,
+     64,
      67
     ],
     "why": [
@@ -20161,9 +20161,9 @@
    },
    "attacks": {
     "chance": [
-     0.0025,
+     0.0026,
      0.0034,
-     0.0037
+     0.0035
     ],
     "usual": [
      0.0084,
@@ -20171,8 +20171,8 @@
      0.0098
     ],
     "rank": [
-     64,
-     62,
+     63,
+     63,
      63
     ],
     "why": [
@@ -20208,7 +20208,7 @@
     ],
     "rank": [
      67,
-     72,
+     71,
      64
     ],
     "why": [
@@ -20229,7 +20229,7 @@
     ],
     "rank": [
      66,
-     68,
+     69,
      63
     ],
     "why": [
@@ -20239,9 +20239,9 @@
    },
    "attacks": {
     "chance": [
-     0.0031,
-     0.0033,
-     0.0042
+     0.0032,
+     0.0034,
+     0.004
     ],
     "usual": [
      0.0084,
@@ -20250,7 +20250,7 @@
     ],
     "rank": [
      60,
-     63,
+     62,
      60
     ],
     "why": [
@@ -20276,7 +20276,7 @@
    "fighting": {
     "chance": [
      0.0048,
-     0.0124,
+     0.0132,
      0.0155
     ],
     "usual": [
@@ -20286,7 +20286,7 @@
     ],
     "rank": [
      53,
-     47,
+     46,
      47
     ],
     "why": [
@@ -20296,7 +20296,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0002,
      0.0004
     ],
@@ -20307,7 +20307,7 @@
     ],
     "rank": [
      92,
-     52,
+     53,
      48
     ],
     "why": [
@@ -20317,9 +20317,9 @@
    },
    "attacks": {
     "chance": [
-     0.0235,
-     0.0369,
-     0.0338
+     0.0233,
+     0.0312,
+     0.0345
     ],
     "usual": [
      0.0084,
@@ -20328,8 +20328,8 @@
     ],
     "rank": [
      36,
-     29,
-     35
+     34,
+     33
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years",
@@ -20355,7 +20355,7 @@
    "fighting": {
     "chance": [
      0.0466,
-     0.0724,
+     0.0692,
      0.0782
     ],
     "usual": [
@@ -20385,7 +20385,7 @@
      0.004
     ],
     "rank": [
-     30,
+     28,
      27,
      26
     ],
@@ -20396,9 +20396,9 @@
    },
    "attacks": {
     "chance": [
-     0.026,
-     0.0352,
-     0.0373
+     0.0259,
+     0.0344,
+     0.0365
     ],
     "usual": [
      0.0084,
@@ -20406,8 +20406,8 @@
      0.0098
     ],
     "rank": [
-     34,
      33,
+     32,
      31
     ],
     "why": [
@@ -20454,7 +20454,7 @@
     ],
     "rank": [
      111,
-     114,
+     110,
      110
     ],
     "why": [
@@ -20463,7 +20463,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -20474,7 +20474,7 @@
     ],
     "rank": [
      88,
-     93,
+     97,
      107
     ],
     "why": [
@@ -20483,9 +20483,9 @@
    },
    "attacks": {
     "chance": [
-     0.0007,
      0.0008,
-     0.0009
+     0.0008,
+     0.0008
     ],
     "usual": [
      0.0084,
@@ -20493,9 +20493,9 @@
      0.0098
     ],
     "rank": [
-     125,
-     124,
-     126
+     123,
+     122,
+     128
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -20520,7 +20520,7 @@
    "fighting": {
     "chance": [
      0.0145,
-     0.031,
+     0.0291,
      0.0285
     ],
     "usual": [
@@ -20540,7 +20540,7 @@
    },
    "major_war": {
     "chance": [
-     0.0003,
+     0.0002,
      0.0004,
      0.0006
     ],
@@ -20550,7 +20550,7 @@
      0.0034
     ],
     "rank": [
-     47,
+     46,
      41,
      39
     ],
@@ -20562,8 +20562,8 @@
    "attacks": {
     "chance": [
      0.0046,
-     0.0056,
-     0.0075
+     0.0058,
+     0.0071
     ],
     "usual": [
      0.0084,
@@ -20572,15 +20572,15 @@
     ],
     "rank": [
      55,
-     55,
-     49
+     53,
+     52
     ],
     "why": [
      "None in November 2026; the last month at this level was June 2015"
     ]
    },
    "relations": [],
-   "summary": "Kuwait saw some armed clashes in November (2 killed), below the level SAGE counts as fighting. Deadly fighting in January is very unlikely (3%), lower than usual for a country in its situation."
+   "summary": "Kuwait saw some armed clashes in November (2 killed), below the level SAGE counts as fighting. Deadly fighting in January is very unlikely (3%)."
   },
   {
    "id": 703,
@@ -20608,7 +20608,7 @@
     ],
     "rank": [
      92,
-     90,
+     88,
      87
     ],
     "why": [
@@ -20629,7 +20629,7 @@
     ],
     "rank": [
      55,
-     53,
+     56,
      54
     ],
     "why": [
@@ -20650,8 +20650,8 @@
     ],
     "rank": [
      99,
-     102,
-     103
+     103,
+     110
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -20696,7 +20696,7 @@
     ],
     "rank": [
      128,
-     117,
+     116,
      106
     ],
     "why": [
@@ -20706,7 +20706,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -20716,8 +20716,8 @@
      0.0004
     ],
     "rank": [
-     108,
-     86,
+     107,
+     89,
      93
     ],
     "why": [
@@ -20727,9 +20727,9 @@
    },
    "attacks": {
     "chance": [
-     0.0006,
-     0.0008,
-     0.0009
+     0.0007,
+     0.0007,
+     0.0008
     ],
     "usual": [
      0.0084,
@@ -20739,7 +20739,7 @@
     "rank": [
      129,
      128,
-     129
+     123
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -20764,7 +20764,7 @@
    "fighting": {
     "chance": [
      0.366,
-     0.3474,
+     0.3262,
      0.3494
     ],
     "usual": [
@@ -20785,8 +20785,8 @@
    },
    "major_war": {
     "chance": [
-     0.0025,
-     0.0078,
+     0.0024,
+     0.0086,
      0.0221
     ],
     "usual": [
@@ -20795,8 +20795,8 @@
      0.0034
     ],
     "rank": [
-     17,
-     14,
+     16,
+     12,
      4
     ],
     "why": [
@@ -20806,9 +20806,9 @@
    },
    "attacks": {
     "chance": [
-     0.0114,
-     0.0102,
-     0.0157
+     0.0116,
+     0.0106,
+     0.014
     ],
     "usual": [
      0.0084,
@@ -20816,9 +20816,9 @@
      0.0098
     ],
     "rank": [
+     42,
      43,
-     43,
-     42
+     43
     ],
     "why": [
      "None in November 2026; the last month at this level was August 2013",
@@ -20836,7 +20836,7 @@
      "summary": "Tension between Lebanon and Israel is at its usual level. Deadly clashes between their forces in the next six months: very unlikely (2%); war: extremely unlikely (under 1%)."
     }
    ],
-   "summary": "Lebanon saw some armed clashes in November (6 killed), below the level SAGE counts as fighting. Deadly fighting in January is a real possibility (35%), about 3 times what's usual for a country in its situation. It's leaning calmer: deaths are down 86% on the three months before. Tension with Israel is usual; deadly clashes between their forces in the next six months are very unlikely (2%)."
+   "summary": "Lebanon saw some armed clashes in November (6 killed), below the level SAGE counts as fighting. Deadly fighting in January is a real possibility (33%), about 3 times what's usual for a country in its situation. It's leaning calmer: deaths are down 86% on the three months before. Tension with Israel is usual; deadly clashes between their forces in the next six months are very unlikely (2%)."
   },
   {
    "id": 570,
@@ -20864,7 +20864,7 @@
     ],
     "rank": [
      130,
-     128,
+     124,
      130
     ],
     "why": [
@@ -20873,7 +20873,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -20895,7 +20895,7 @@
     "chance": [
      0.0006,
      0.0007,
-     0.0008
+     0.0007
     ],
     "usual": [
      0.0084,
@@ -20904,7 +20904,7 @@
     ],
     "rank": [
      130,
-     130,
+     129,
      130
     ],
     "why": [
@@ -20949,7 +20949,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -20960,7 +20960,7 @@
     ],
     "rank": [
      93,
-     109,
+     103,
      96
     ],
     "why": [
@@ -20980,8 +20980,8 @@
     ],
     "rank": [
      127,
-     121,
-     123
+     126,
+     120
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -21006,7 +21006,7 @@
    "fighting": {
     "chance": [
      0.0175,
-     0.0284,
+     0.0283,
      0.0266
     ],
     "usual": [
@@ -21025,7 +21025,7 @@
    },
    "major_war": {
     "chance": [
-     0.0003,
+     0.0002,
      0.0003,
      0.0005
     ],
@@ -21035,8 +21035,8 @@
      0.0034
     ],
     "rank": [
+     45,
      46,
-     47,
      43
     ],
     "why": [
@@ -21045,9 +21045,9 @@
    },
    "attacks": {
     "chance": [
-     0.0075,
+     0.0093,
      0.0094,
-     0.0155
+     0.0147
     ],
     "usual": [
      0.0084,
@@ -21055,9 +21055,9 @@
      0.0098
     ],
     "rank": [
-     46,
+     45,
      47,
-     43
+     42
     ],
     "why": [
      "None in November 2026; the last month at this level was July 2015"
@@ -21102,7 +21102,7 @@
     ],
     "rank": [
      98,
-     107,
+     112,
      96
     ],
     "why": [
@@ -21111,7 +21111,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -21122,7 +21122,7 @@
     ],
     "rank": [
      84,
-     95,
+     96,
      99
     ],
     "why": [
@@ -21132,8 +21132,8 @@
    "attacks": {
     "chance": [
      0.0009,
-     0.0008,
-     0.0009
+     0.0009,
+     0.0008
     ],
     "usual": [
      0.0084,
@@ -21141,8 +21141,8 @@
      0.0098
     ],
     "rank": [
-     105,
-     119,
+     110,
+     116,
      125
     ],
     "why": [
@@ -21178,7 +21178,7 @@
     ],
     "rank": [
      108,
-     98,
+     99,
      113
     ],
     "why": [
@@ -21187,7 +21187,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -21198,7 +21198,7 @@
     ],
     "rank": [
      89,
-     88,
+     84,
      78
     ],
     "why": [
@@ -21217,8 +21217,8 @@
      0.0098
     ],
     "rank": [
-     121,
-     111,
+     120,
+     112,
      108
     ],
     "why": [
@@ -21244,7 +21244,7 @@
    "fighting": {
     "chance": [
      0.9716,
-     0.9752,
+     0.9785,
      0.9668
     ],
     "usual": [
@@ -21254,7 +21254,7 @@
     ],
     "rank": [
      8,
-     8,
+     6,
      8
     ],
     "why": [
@@ -21264,8 +21264,8 @@
    },
    "major_war": {
     "chance": [
-     0.0023,
-     0.0051,
+     0.0021,
+     0.005,
      0.0054
     ],
     "usual": [
@@ -21285,9 +21285,9 @@
    },
    "attacks": {
     "chance": [
-     0.2881,
-     0.2859,
-     0.3184
+     0.2814,
+     0.2931,
+     0.3526
     ],
     "usual": [
      0.2156,
@@ -21334,7 +21334,7 @@
     ],
     "rank": [
      81,
-     85,
+     84,
      85
     ],
     "why": [
@@ -21354,7 +21354,7 @@
     ],
     "rank": [
      54,
-     69,
+     70,
      84
     ],
     "why": [
@@ -21363,9 +21363,9 @@
    },
    "attacks": {
     "chance": [
-     0.0019,
+     0.0018,
      0.0011,
-     0.0011
+     0.0012
     ],
     "usual": [
      0.0084,
@@ -21373,9 +21373,9 @@
      0.0098
     ],
     "rank": [
-     71,
-     87,
-     95
+     73,
+     90,
+     93
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -21400,7 +21400,7 @@
    "fighting": {
     "chance": [
      0.001,
-     0.0012,
+     0.0011,
      0.0015
     ],
     "usual": [
@@ -21410,7 +21410,7 @@
     ],
     "rank": [
      96,
-     103,
+     104,
      94
     ],
     "why": [
@@ -21419,7 +21419,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -21430,7 +21430,7 @@
     ],
     "rank": [
      78,
-     102,
+     101,
      109
     ],
     "why": [
@@ -21439,9 +21439,9 @@
    },
    "attacks": {
     "chance": [
-     0.0009,
      0.001,
-     0.0009
+     0.001,
+     0.0008
     ],
     "usual": [
      0.0084,
@@ -21449,9 +21449,9 @@
      0.0098
     ],
     "rank": [
-     107,
-     99,
-     119
+     100,
+     106,
+     122
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -21476,7 +21476,7 @@
    "fighting": {
     "chance": [
      0.0345,
-     0.0348,
+     0.0325,
      0.0466
     ],
     "usual": [
@@ -21505,7 +21505,7 @@
      0.0034
     ],
     "rank": [
-     35,
+     36,
      40,
      45
     ],
@@ -21515,9 +21515,9 @@
    },
    "attacks": {
     "chance": [
-     0.8031,
-     0.8307,
-     0.7021
+     0.8195,
+     0.7975,
+     0.6943
     ],
     "usual": [
      0.5253,
@@ -21535,7 +21535,7 @@
     ]
    },
    "relations": [],
-   "summary": "Mexico saw some armed clashes in November (2 killed), below the level SAGE counts as fighting. Deadly fighting in January is very unlikely (3%), lower than usual for a country in its situation. Armed groups killing 10 or more civilians in January is very likely (83%)."
+   "summary": "Mexico saw some armed clashes in November (2 killed), below the level SAGE counts as fighting. Deadly fighting in January is very unlikely (3%), lower than usual for a country in its situation. Armed groups killing 10 or more civilians in January is likely (80%)."
   },
   {
    "id": 359,
@@ -21553,7 +21553,7 @@
    "fighting": {
     "chance": [
      0.0017,
-     0.0031,
+     0.003,
      0.003
     ],
     "usual": [
@@ -21584,7 +21584,7 @@
     ],
     "rank": [
      64,
-     54,
+     55,
      56
     ],
     "why": [
@@ -21594,8 +21594,8 @@
    },
    "attacks": {
     "chance": [
-     0.0015,
-     0.002,
+     0.0016,
+     0.0018,
      0.002
     ],
     "usual": [
@@ -21605,8 +21605,8 @@
     ],
     "rank": [
      75,
-     73,
-     73
+     74,
+     75
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -21631,7 +21631,7 @@
    "fighting": {
     "chance": [
      0.0026,
-     0.0046,
+     0.0044,
      0.0042
     ],
     "usual": [
@@ -21650,7 +21650,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0002
     ],
@@ -21660,8 +21660,8 @@
      0.0004
     ],
     "rank": [
-     96,
-     87,
+     100,
+     82,
      72
     ],
     "why": [
@@ -21670,9 +21670,9 @@
    },
    "attacks": {
     "chance": [
-     0.0016,
-     0.0022,
-     0.0029
+     0.0017,
+     0.0021,
+     0.003
     ],
     "usual": [
      0.0084,
@@ -21682,7 +21682,7 @@
     "rank": [
      74,
      71,
-     68
+     66
     ],
     "why": [
      "None in November 2026; the last month at this level was April 2011"
@@ -21707,7 +21707,7 @@
    "fighting": {
     "chance": [
      0.3631,
-     0.4934,
+     0.484,
      0.3992
     ],
     "usual": [
@@ -21726,7 +21726,7 @@
    },
    "major_war": {
     "chance": [
-     0.0014,
+     0.0013,
      0.002,
      0.0017
     ],
@@ -21746,9 +21746,9 @@
    },
    "attacks": {
     "chance": [
-     0.7052,
-     0.6085,
-     0.4473
+     0.6514,
+     0.6038,
+     0.4411
     ],
     "usual": [
      0.5253,
@@ -21767,7 +21767,7 @@
     ]
    },
    "relations": [],
-   "summary": "Fighting is going on in Mozambique: 60 people were killed in fighting involving the government in November. More deadly fighting in January is about as likely as not (49%). Armed groups killing 10 or more civilians in January is likely (61%)."
+   "summary": "Fighting is going on in Mozambique: 60 people were killed in fighting involving the government in November. More deadly fighting in January is about as likely as not (48%). Armed groups killing 10 or more civilians in January is likely (60%)."
   },
   {
    "id": 775,
@@ -21785,7 +21785,7 @@
    "fighting": {
     "chance": [
      0.9693,
-     0.9781,
+     0.9824,
      0.9745
     ],
     "usual": [
@@ -21795,7 +21795,7 @@
     ],
     "rank": [
      10,
-     7,
+     4,
      5
     ],
     "why": [
@@ -21806,7 +21806,7 @@
    "major_war": {
     "chance": [
      0.005,
-     0.0069,
+     0.0066,
      0.0068
     ],
     "usual": [
@@ -21825,8 +21825,8 @@
    },
    "attacks": {
     "chance": [
-     0.0351,
-     0.0459,
+     0.0311,
+     0.0476,
      0.0797
     ],
     "usual": [
@@ -21835,7 +21835,7 @@
      0.0098
     ],
     "rank": [
-     28,
+     31,
      27,
      23
     ],
@@ -21891,7 +21891,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -21921,9 +21921,9 @@
      0.0098
     ],
     "rank": [
-     111,
+     112,
      110,
-     110
+     111
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -21948,7 +21948,7 @@
    "fighting": {
     "chance": [
      0.0017,
-     0.0026,
+     0.0025,
      0.0026
     ],
     "usual": [
@@ -21958,7 +21958,7 @@
     ],
     "rank": [
      75,
-     75,
+     76,
      78
     ],
     "why": [
@@ -21967,7 +21967,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -21978,7 +21978,7 @@
     ],
     "rank": [
      113,
-     107,
+     110,
      81
     ],
     "why": [
@@ -21987,7 +21987,7 @@
    },
    "attacks": {
     "chance": [
-     0.0021,
+     0.0022,
      0.0024,
      0.0028
     ],
@@ -21999,7 +21999,7 @@
     "rank": [
      66,
      69,
-     69
+     67
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -22034,7 +22034,7 @@
     ],
     "rank": [
      118,
-     119,
+     117,
      122
     ],
     "why": [
@@ -22043,7 +22043,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -22054,7 +22054,7 @@
     ],
     "rank": [
      120,
-     116,
+     104,
      110
     ],
     "why": [
@@ -22063,7 +22063,7 @@
    },
    "attacks": {
     "chance": [
-     0.0009,
+     0.001,
      0.001,
      0.001
     ],
@@ -22073,9 +22073,9 @@
      0.0098
     ],
     "rank": [
-     108,
-     101,
-     109
+     95,
+     100,
+     105
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -22110,7 +22110,7 @@
     ],
     "rank": [
      122,
-     129,
+     128,
      128
     ],
     "why": [
@@ -22119,7 +22119,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -22130,7 +22130,7 @@
     ],
     "rank": [
      123,
-     122,
+     125,
      129
     ],
     "why": [
@@ -22140,8 +22140,8 @@
    "attacks": {
     "chance": [
      0.0008,
-     0.0008,
-     0.0009
+     0.001,
+     0.0008
     ],
     "usual": [
      0.0084,
@@ -22149,9 +22149,9 @@
      0.0098
     ],
     "rank": [
-     118,
-     126,
-     122
+     117,
+     97,
+     124
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -22176,7 +22176,7 @@
    "fighting": {
     "chance": [
      0.4395,
-     0.5908,
+     0.5729,
      0.5295
     ],
     "usual": [
@@ -22207,7 +22207,7 @@
      0.004
     ],
     "rank": [
-     21,
+     20,
      21,
      20
     ],
@@ -22218,9 +22218,9 @@
    },
    "attacks": {
     "chance": [
-     0.6205,
-     0.5444,
-     0.6113
+     0.6276,
+     0.5633,
+     0.6283
     ],
     "usual": [
      0.8504,
@@ -22228,9 +22228,9 @@
      0.8286
     ],
     "rank": [
+     11,
      12,
-     12,
-     10
+     9
     ],
     "why": [
      "127 civilians killed by armed groups in November 2026",
@@ -22239,7 +22239,7 @@
     ]
    },
    "relations": [],
-   "summary": "Niger saw some armed clashes in November (24 killed), below the level SAGE counts as fighting. Deadly fighting in January is about as likely as not (59%). It's leaning calmer: deaths are down 67% on the three months before. Armed groups killing 10 or more civilians in January is about as likely as not (54%)."
+   "summary": "Niger saw some armed clashes in November (24 killed), below the level SAGE counts as fighting. Deadly fighting in January is about as likely as not (57%). It's leaning calmer: deaths are down 67% on the three months before. Armed groups killing 10 or more civilians in January is about as likely as not (56%)."
   },
   {
    "id": 475,
@@ -22257,7 +22257,7 @@
    "fighting": {
     "chance": [
      0.9814,
-     0.9824,
+     0.974,
      0.9826
     ],
     "usual": [
@@ -22267,7 +22267,7 @@
     ],
     "rank": [
      4,
-     4,
+     8,
      2
     ],
     "why": [
@@ -22277,8 +22277,8 @@
    },
    "major_war": {
     "chance": [
-     0.0083,
-     0.0104,
+     0.0081,
+     0.0115,
      0.0133
     ],
     "usual": [
@@ -22288,7 +22288,7 @@
     ],
     "rank": [
      8,
-     10,
+     8,
      9
     ],
     "why": [
@@ -22298,9 +22298,9 @@
    },
    "attacks": {
     "chance": [
-     0.9342,
-     0.9264,
-     0.9069
+     0.9286,
+     0.9204,
+     0.9048
     ],
     "usual": [
      0.7041,
@@ -22318,7 +22318,7 @@
     ]
    },
    "relations": [],
-   "summary": "Fighting is going on in Nigeria: 195 people were killed in fighting involving the government in November. More deadly fighting in January is almost certain (98%). Armed groups killing 10 or more civilians in January is very likely (93%)."
+   "summary": "Fighting is going on in Nigeria: 195 people were killed in fighting involving the government in November. More deadly fighting in January is almost certain (97%). Armed groups killing 10 or more civilians in January is very likely (92%)."
   },
   {
    "id": 343,
@@ -22336,7 +22336,7 @@
    "fighting": {
     "chance": [
      0.0008,
-     0.0011,
+     0.001,
      0.0012
     ],
     "usual": [
@@ -22346,7 +22346,7 @@
     ],
     "rank": [
      104,
-     112,
+     118,
      118
     ],
     "why": [
@@ -22355,7 +22355,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -22365,8 +22365,8 @@
      0.0004
     ],
     "rank": [
-     100,
-     106,
+     99,
+     109,
      123
     ],
     "why": [
@@ -22375,8 +22375,8 @@
    },
    "attacks": {
     "chance": [
-     0.0008,
      0.0009,
+     0.001,
      0.0009
     ],
     "usual": [
@@ -22385,9 +22385,9 @@
      0.0098
     ],
     "rank": [
-     116,
-     106,
-     121
+     115,
+     109,
+     118
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -22412,7 +22412,7 @@
    "fighting": {
     "chance": [
      0.0071,
-     0.0088,
+     0.0086,
      0.014
     ],
     "usual": [
@@ -22442,7 +22442,7 @@
     ],
     "rank": [
      69,
-     70,
+     71,
      62
     ],
     "why": [
@@ -22451,9 +22451,9 @@
    },
    "attacks": {
     "chance": [
-     0.0051,
-     0.005,
-     0.0065
+     0.0059,
+     0.0048,
+     0.0061
     ],
     "usual": [
      0.0084,
@@ -22461,9 +22461,9 @@
      0.0098
     ],
     "rank": [
-     52,
+     49,
      58,
-     54
+     53
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -22488,7 +22488,7 @@
    "fighting": {
     "chance": [
      0.9854,
-     0.9905,
+     0.9883,
      0.9827
     ],
     "usual": [
@@ -22508,8 +22508,8 @@
    },
    "major_war": {
     "chance": [
-     0.0225,
-     0.0275,
+     0.0223,
+     0.0293,
      0.0159
     ],
     "usual": [
@@ -22518,7 +22518,7 @@
      0.0374
     ],
     "rank": [
-     3,
+     4,
      4,
      7
     ],
@@ -22529,9 +22529,9 @@
    },
    "attacks": {
     "chance": [
-     0.9004,
-     0.7974,
-     0.8056
+     0.8829,
+     0.7708,
+     0.8181
     ],
     "usual": [
      0.5253,
@@ -22540,7 +22540,7 @@
     ],
     "rank": [
      4,
-     6,
+     7,
      5
     ],
     "why": [
@@ -22567,7 +22567,7 @@
      "summary": "India and Pakistan have clashed in the past year. Deadly clashes between their forces in the next six months: likely (64%); war: extremely unlikely (under 1%). They last fought in October 2026."
     }
    ],
-   "summary": "Fighting is going on in Pakistan: 661 people were killed in fighting involving the government in November. More deadly fighting in January is almost certain (99%). Armed groups killing 10 or more civilians in January is likely (80%)."
+   "summary": "Fighting is going on in Pakistan: 661 people were killed in fighting involving the government in November. More deadly fighting in January is almost certain (99%). Armed groups killing 10 or more civilians in January is likely (77%)."
   },
   {
    "id": 95,
@@ -22595,7 +22595,7 @@
     ],
     "rank": [
      86,
-     84,
+     85,
      101
     ],
     "why": [
@@ -22624,7 +22624,7 @@
    },
    "attacks": {
     "chance": [
-     0.0012,
+     0.0013,
      0.0011,
      0.001
     ],
@@ -22634,9 +22634,9 @@
      0.0098
     ],
     "rank": [
-     83,
-     91,
-     102
+     82,
+     89,
+     106
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -22661,7 +22661,7 @@
    "fighting": {
     "chance": [
      0.0061,
-     0.0075,
+     0.0073,
      0.0078
     ],
     "usual": [
@@ -22691,7 +22691,7 @@
     ],
     "rank": [
      63,
-     80,
+     79,
      73
     ],
     "why": [
@@ -22700,9 +22700,9 @@
    },
    "attacks": {
     "chance": [
-     0.0573,
-     0.0593,
-     0.0505
+     0.06,
+     0.0584,
+     0.0497
     ],
     "usual": [
      0.2156,
@@ -22710,9 +22710,9 @@
      0.2184
     ],
     "rank": [
-     25,
      24,
-     28
+     24,
+     26
     ],
     "why": [
      "5 civilians killed by armed groups in November 2026, below the 10 mark"
@@ -22747,7 +22747,7 @@
     ],
     "rank": [
      93,
-     110,
+     109,
      92
     ],
     "why": [
@@ -22756,7 +22756,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -22767,7 +22767,7 @@
     ],
     "rank": [
      80,
-     100,
+     102,
      106
     ],
     "why": [
@@ -22787,8 +22787,8 @@
     ],
     "rank": [
      97,
-     90,
-     93
+     93,
+     96
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -22823,7 +22823,7 @@
     ],
     "rank": [
      62,
-     64,
+     65,
      62
     ],
     "why": [
@@ -22832,7 +22832,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0002
     ],
@@ -22843,7 +22843,7 @@
     ],
     "rank": [
      102,
-     91,
+     87,
      75
     ],
     "why": [
@@ -22852,9 +22852,9 @@
    },
    "attacks": {
     "chance": [
-     0.006,
-     0.0069,
-     0.0073
+     0.0054,
+     0.0065,
+     0.0075
     ],
     "usual": [
      0.0084,
@@ -22862,9 +22862,9 @@
      0.0098
     ],
     "rank": [
-     49,
-     50,
-     51
+     51,
+     51,
+     49
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -22889,7 +22889,7 @@
    "fighting": {
     "chance": [
      0.108,
-     0.1151,
+     0.1077,
      0.1159
     ],
     "usual": [
@@ -22908,8 +22908,8 @@
    },
    "major_war": {
     "chance": [
-     0.0008,
-     0.001,
+     0.0007,
+     0.0011,
      0.0012
     ],
     "usual": [
@@ -22919,7 +22919,7 @@
     ],
     "rank": [
      32,
-     32,
+     30,
      31
     ],
     "why": [
@@ -22928,9 +22928,9 @@
    },
    "attacks": {
     "chance": [
-     0.025,
-     0.0306,
-     0.0301
+     0.0256,
+     0.0304,
+     0.0295
     ],
     "usual": [
      0.0084,
@@ -22938,7 +22938,7 @@
      0.0098
     ],
     "rank": [
-     35,
+     34,
      35,
      36
     ],
@@ -22957,7 +22957,7 @@
      "summary": "Tension between United States of America and Philippines is above usual. From United States of America towards Philippines: criticism and demands (about 3× usual) and seizures and arrests (about 2× usual). From Philippines towards United States of America: criticism and demands (about 3× usual). Deadly clashes between their forces in the next six months: extremely unlikely (under 1%); war: extremely unlikely (under 1%). There's no record of their forces fighting each other. Since 1990, about 8 in 100 military stand-offs between countries led to deaths, and about 1 in 100 to war."
     }
    ],
-   "summary": "Philippines saw some armed clashes in November (3 killed), below the level SAGE counts as fighting. Deadly fighting in January is unlikely (12%). Tension with United States of America is above usual; deadly clashes between their forces in the next six months are extremely unlikely (under 1%)."
+   "summary": "Philippines saw some armed clashes in November (3 killed), below the level SAGE counts as fighting. Deadly fighting in January is unlikely (11%). Tension with United States of America is above usual; deadly clashes between their forces in the next six months are extremely unlikely (under 1%)."
   },
   {
    "id": 290,
@@ -22975,7 +22975,7 @@
    "fighting": {
     "chance": [
      0.0018,
-     0.0021,
+     0.002,
      0.0016
     ],
     "usual": [
@@ -22995,7 +22995,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0002
     ],
@@ -23005,8 +23005,8 @@
      0.0004
     ],
     "rank": [
-     72,
-     77,
+     74,
+     78,
      71
     ],
     "why": [
@@ -23017,8 +23017,8 @@
    "attacks": {
     "chance": [
      0.0012,
-     0.0056,
-     0.0014
+     0.0057,
+     0.0015
     ],
     "usual": [
      0.0084,
@@ -23026,9 +23026,9 @@
      0.0098
     ],
     "rank": [
-     82,
+     87,
      54,
-     82
+     79
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -23082,7 +23082,7 @@
     ],
     "rank": [
      116,
-     122,
+     114,
      108
     ],
     "why": [
@@ -23091,7 +23091,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -23102,7 +23102,7 @@
     ],
     "rank": [
      125,
-     123,
+     126,
      122
     ],
     "why": [
@@ -23113,7 +23113,7 @@
     "chance": [
      0.0007,
      0.0007,
-     0.001
+     0.0012
     ],
     "usual": [
      0.0084,
@@ -23121,9 +23121,9 @@
      0.0098
     ],
     "rank": [
-     123,
-     129,
-     112
+     125,
+     130,
+     91
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -23158,7 +23158,7 @@
     ],
     "rank": [
      97,
-     88,
+     89,
      89
     ],
     "why": [
@@ -23179,7 +23179,7 @@
     ],
     "rank": [
      61,
-     48,
+     49,
      40
     ],
     "why": [
@@ -23189,9 +23189,9 @@
    },
    "attacks": {
     "chance": [
+     0.0022,
      0.0014,
-     0.0018,
-     0.0018
+     0.0017
     ],
     "usual": [
      0.0084,
@@ -23199,8 +23199,8 @@
      0.0098
     ],
     "rank": [
-     76,
-     77,
+     65,
+     80,
      78
     ],
     "why": [
@@ -23226,7 +23226,7 @@
    "fighting": {
     "chance": [
      0.8109,
-     0.8172,
+     0.801,
      0.8113
     ],
     "usual": [
@@ -23236,7 +23236,7 @@
     ],
     "rank": [
      13,
-     12,
+     13,
      13
     ],
     "why": [
@@ -23248,7 +23248,7 @@
    "major_war": {
     "chance": [
      0.0063,
-     0.0106,
+     0.0109,
      0.0104
     ],
     "usual": [
@@ -23258,7 +23258,7 @@
     ],
     "rank": [
      10,
-     8,
+     9,
      12
     ],
     "why": [
@@ -23268,7 +23268,7 @@
    },
    "attacks": {
     "chance": [
-     0.0126,
+     0.0138,
      0.012,
      0.0123
     ],
@@ -23280,7 +23280,7 @@
     "rank": [
      40,
      41,
-     45
+     44
     ],
     "why": [
      "None in November 2026; the last month at this level was March 2024",
@@ -23316,7 +23316,7 @@
      "summary": "Tension between Poland and Russia is high. From Poland towards Russia: criticism and demands (about 3× usual) and shelling and air strikes (about 2× usual). From Russia towards Poland: shelling and air strikes (about 4× usual) and fighting (about 3× usual). Deadly clashes between their forces in the next six months: extremely unlikely (under 1%); war: extremely unlikely (under 1%). They were last at war in 1939; their last military stand-off was in 2014. Since 1990, about 8 in 100 military stand-offs between countries led to deaths, and about 1 in 100 to war."
     }
    ],
-   "summary": "Fighting is going on in Russia: 35 people were killed in fighting involving the government in November. More deadly fighting in January is very likely (82%). It's leaning calmer: deaths are down 50% on the three months before. Tension with Estonia is high; deadly clashes between their forces in the next six months are extremely unlikely (under 1%)."
+   "summary": "Fighting is going on in Russia: 35 people were killed in fighting involving the government in November. More deadly fighting in January is very likely (80%). It's leaning calmer: deaths are down 50% on the three months before. Tension with Estonia is high; deadly clashes between their forces in the next six months are extremely unlikely (under 1%)."
   },
   {
    "id": 517,
@@ -23334,7 +23334,7 @@
    "fighting": {
     "chance": [
      0.0014,
-     0.002,
+     0.0019,
      0.0022
     ],
     "usual": [
@@ -23344,7 +23344,7 @@
     ],
     "rank": [
      87,
-     82,
+     81,
      79
     ],
     "why": [
@@ -23364,7 +23364,7 @@
      0.0004
     ],
     "rank": [
-     57,
+     56,
      51,
      60
     ],
@@ -23377,7 +23377,7 @@
     "chance": [
      0.0014,
      0.0014,
-     0.0015
+     0.0014
     ],
     "usual": [
      0.0084,
@@ -23385,9 +23385,9 @@
      0.0098
     ],
     "rank": [
-     77,
+     79,
      81,
-     81
+     82
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years",
@@ -23423,7 +23423,7 @@
    "fighting": {
     "chance": [
      0.3272,
-     0.3539,
+     0.3311,
      0.3378
     ],
     "usual": [
@@ -23444,8 +23444,8 @@
    },
    "major_war": {
     "chance": [
-     0.0055,
-     0.0091,
+     0.0052,
+     0.0089,
      0.0106
     ],
     "usual": [
@@ -23454,8 +23454,8 @@
      0.008
     ],
     "rank": [
-     11,
      12,
+     11,
      11
     ],
     "why": [
@@ -23465,9 +23465,9 @@
    },
    "attacks": {
     "chance": [
-     0.01,
-     0.0108,
-     0.0176
+     0.0096,
+     0.0114,
+     0.0155
     ],
     "usual": [
      0.0084,
@@ -23477,7 +23477,7 @@
     "rank": [
      44,
      42,
-     40
+     41
     ],
     "why": [
      "None in November 2026; the last month at this level was May 2015"
@@ -23494,7 +23494,7 @@
      "summary": "Tension between Saudi Arabia and Yemen is above usual. From Saudi Arabia towards Yemen: threats (about 2× usual) and fighting (about 2× usual). Deadly clashes between their forces in the next six months: extremely unlikely (under 1%); war: extremely unlikely (under 1%). Their last deadly military stand-off was in 1995; their last of any kind was in 2005. Since 1990, about 8 in 100 military stand-offs between countries led to deaths, and about 1 in 100 to war."
     }
    ],
-   "summary": "Fighting is going on in Saudi Arabia: 64 people were killed in fighting involving the government in November. More deadly fighting in January is a real possibility (35%). Tension with Yemen is above usual; deadly clashes between their forces in the next six months are extremely unlikely (under 1%)."
+   "summary": "Fighting is going on in Saudi Arabia: 64 people were killed in fighting involving the government in November. More deadly fighting in January is a real possibility (33%). Tension with Yemen is above usual; deadly clashes between their forces in the next six months are extremely unlikely (under 1%)."
   },
   {
    "id": 433,
@@ -23512,7 +23512,7 @@
    "fighting": {
     "chance": [
      0.0007,
-     0.001,
+     0.0009,
      0.0012
     ],
     "usual": [
@@ -23522,7 +23522,7 @@
     ],
     "rank": [
      120,
-     125,
+     126,
      112
     ],
     "why": [
@@ -23531,7 +23531,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -23542,7 +23542,7 @@
     ],
     "rank": [
      111,
-     103,
+     107,
      114
     ],
     "why": [
@@ -23562,8 +23562,8 @@
     ],
     "rank": [
      126,
-     123,
-     90
+     121,
+     89
     ],
     "why": [
      "None in November 2026; the last month at this level was January 2018"
@@ -23588,7 +23588,7 @@
    "fighting": {
     "chance": [
      0.0104,
-     0.0059,
+     0.006,
      0.006
     ],
     "usual": [
@@ -23607,7 +23607,7 @@
    },
    "major_war": {
     "chance": [
-     0.0003,
+     0.0002,
      0.0002,
      0.0002
     ],
@@ -23617,7 +23617,7 @@
      0.0004
     ],
     "rank": [
-     51,
+     50,
      61,
      64
     ],
@@ -23627,9 +23627,9 @@
    },
    "attacks": {
     "chance": [
-     0.0124,
-     0.0059,
-     0.0054
+     0.0102,
+     0.0068,
+     0.0052
     ],
     "usual": [
      0.0084,
@@ -23637,9 +23637,9 @@
      0.0098
     ],
     "rank": [
-     42,
-     53,
-     56
+     43,
+     49,
+     57
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years",
@@ -23675,7 +23675,7 @@
     ],
     "rank": [
      102,
-     109,
+     108,
      117
     ],
     "why": [
@@ -23684,7 +23684,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -23694,8 +23694,8 @@
      0.0004
     ],
     "rank": [
-     99,
-     108,
+     98,
+     113,
      115
     ],
     "why": [
@@ -23714,9 +23714,9 @@
      0.0098
     ],
     "rank": [
-     100,
-     108,
-     106
+     105,
+     111,
+     107
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -23741,7 +23741,7 @@
    "fighting": {
     "chance": [
      0.0008,
-     0.0011,
+     0.001,
      0.0012
     ],
     "usual": [
@@ -23751,7 +23751,7 @@
     ],
     "rank": [
      109,
-     116,
+     119,
      114
     ],
     "why": [
@@ -23760,7 +23760,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -23771,7 +23771,7 @@
     ],
     "rank": [
      101,
-     101,
+     106,
      112
     ],
     "why": [
@@ -23780,7 +23780,7 @@
    },
    "attacks": {
     "chance": [
-     0.0008,
+     0.0009,
      0.0009,
      0.0014
     ],
@@ -23790,8 +23790,8 @@
      0.0098
     ],
     "rank": [
-     112,
-     115,
+     114,
+     114,
      83
     ],
     "why": [
@@ -23817,7 +23817,7 @@
    "fighting": {
     "chance": [
      0.9801,
-     0.9648,
+     0.9669,
      0.954
     ],
     "usual": [
@@ -23836,8 +23836,8 @@
    },
    "major_war": {
     "chance": [
-     0.0218,
-     0.0179,
+     0.0217,
+     0.0183,
      0.0187
     ],
     "usual": [
@@ -23846,7 +23846,7 @@
      0.0374
     ],
     "rank": [
-     4,
+     5,
      6,
      5
     ],
@@ -23856,9 +23856,9 @@
    },
    "attacks": {
     "chance": [
-     0.0806,
-     0.0762,
-     0.1011
+     0.0821,
+     0.0774,
+     0.0952
     ],
     "usual": [
      0.0084,
@@ -23867,7 +23867,7 @@
     ],
     "rank": [
      20,
-     22,
+     21,
      20
     ],
     "why": [
@@ -23875,7 +23875,7 @@
     ]
    },
    "relations": [],
-   "summary": "Fighting is going on in Somalia: 368 people were killed in fighting involving the government in November. More deadly fighting in January is almost certain (96%)."
+   "summary": "Fighting is going on in Somalia: 368 people were killed in fighting involving the government in November. More deadly fighting in January is almost certain (97%)."
   },
   {
    "id": 560,
@@ -23893,7 +23893,7 @@
    "fighting": {
     "chance": [
      0.0236,
-     0.0245,
+     0.0238,
      0.0299
     ],
     "usual": [
@@ -23903,7 +23903,7 @@
     ],
     "rank": [
      35,
-     38,
+     39,
      36
     ],
     "why": [
@@ -23923,7 +23923,7 @@
     ],
     "rank": [
      43,
-     49,
+     48,
      51
     ],
     "why": [
@@ -23932,9 +23932,9 @@
    },
    "attacks": {
     "chance": [
-     0.641,
-     0.6051,
-     0.6183
+     0.6494,
+     0.6023,
+     0.5518
     ],
     "usual": [
      0.7041,
@@ -23944,7 +23944,7 @@
     "rank": [
      10,
      11,
-     9
+     11
     ],
     "why": [
      "38 civilians killed by armed groups in November 2026, 3 months in a row at this level",
@@ -23952,7 +23952,7 @@
     ]
    },
    "relations": [],
-   "summary": "There was no fighting involving the government in South Africa in November, but armed groups killed 38 civilians. Deadly fighting in January is very unlikely (2%). Armed groups killing 10 or more civilians in January is likely (61%)."
+   "summary": "There was no fighting involving the government in South Africa in November, but armed groups killed 38 civilians. Deadly fighting in January is very unlikely (2%). Armed groups killing 10 or more civilians in January is likely (60%)."
   },
   {
    "id": 626,
@@ -23970,7 +23970,7 @@
    "fighting": {
     "chance": [
      0.1853,
-     0.1849,
+     0.2082,
      0.2241
     ],
     "usual": [
@@ -23991,7 +23991,7 @@
    },
    "major_war": {
     "chance": [
-     0.002,
+     0.0019,
      0.0038,
      0.0037
     ],
@@ -24012,9 +24012,9 @@
    },
    "attacks": {
     "chance": [
-     0.0836,
-     0.0929,
-     0.1445
+     0.0829,
+     0.0939,
+     0.1472
     ],
     "usual": [
      0.0084,
@@ -24042,7 +24042,7 @@
      "summary": "Tension between Sudan and South Sudan is at its usual level. Deadly clashes between their forces in the next six months: very unlikely (2%); war: extremely unlikely (under 1%). They last fought in February 2013."
     }
    ],
-   "summary": "Fighting is going on in South Sudan: 28 people were killed in fighting involving the government in November. More deadly fighting in January is unlikely (18%). It's leaning worse: deaths are 28 times the three months before. Tension with Sudan is usual; deadly clashes between their forces in the next six months are very unlikely (2%)."
+   "summary": "Fighting is going on in South Sudan: 28 people were killed in fighting involving the government in November. More deadly fighting in January is a real possibility (21%). It's leaning worse: deaths are 28 times the three months before. Tension with Sudan is usual; deadly clashes between their forces in the next six months are very unlikely (2%)."
   },
   {
    "id": 230,
@@ -24060,7 +24060,7 @@
    "fighting": {
     "chance": [
      0.0017,
-     0.0029,
+     0.0026,
      0.003
     ],
     "usual": [
@@ -24070,7 +24070,7 @@
     ],
     "rank": [
      77,
-     71,
+     74,
      73
     ],
     "why": [
@@ -24079,7 +24079,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -24090,7 +24090,7 @@
     ],
     "rank": [
      128,
-     128,
+     129,
      108
     ],
     "why": [
@@ -24101,7 +24101,7 @@
     "chance": [
      0.0019,
      0.0028,
-     0.0036
+     0.0034
     ],
     "usual": [
      0.0084,
@@ -24109,8 +24109,8 @@
      0.0098
     ],
     "rank": [
-     70,
-     65,
+     72,
+     66,
      64
     ],
     "why": [
@@ -24136,7 +24136,7 @@
    "fighting": {
     "chance": [
      0.0233,
-     0.0255,
+     0.0247,
      0.032
     ],
     "usual": [
@@ -24146,7 +24146,7 @@
     ],
     "rank": [
      36,
-     37,
+     38,
      35
     ],
     "why": [
@@ -24155,7 +24155,7 @@
    },
    "major_war": {
     "chance": [
-     0.0004,
+     0.0003,
      0.0004,
      0.0005
     ],
@@ -24165,7 +24165,7 @@
      0.0004
     ],
     "rank": [
-     39,
+     38,
      42,
      44
     ],
@@ -24175,9 +24175,9 @@
    },
    "attacks": {
     "chance": [
-     0.0027,
-     0.0032,
-     0.0039
+     0.0028,
+     0.0031,
+     0.0038
     ],
     "usual": [
      0.0084,
@@ -24185,7 +24185,7 @@
      0.0098
     ],
     "rank": [
-     63,
+     62,
      64,
      62
     ],
@@ -24194,7 +24194,7 @@
     ]
    },
    "relations": [],
-   "summary": "Sri Lanka was largely calm in November. Deadly fighting in January is very unlikely (3%)."
+   "summary": "Sri Lanka was largely calm in November. Deadly fighting in January is very unlikely (2%)."
   },
   {
    "id": 625,
@@ -24212,7 +24212,7 @@
    "fighting": {
     "chance": [
      0.9821,
-     0.98,
+     0.9776,
      0.9802
     ],
     "usual": [
@@ -24222,7 +24222,7 @@
     ],
     "rank": [
      3,
-     6,
+     7,
      3
     ],
     "why": [
@@ -24232,8 +24232,8 @@
    },
    "major_war": {
     "chance": [
-     0.0195,
-     0.0357,
+     0.0226,
+     0.0432,
      0.0265
     ],
     "usual": [
@@ -24242,7 +24242,7 @@
      0.0374
     ],
     "rank": [
-     5,
+     3,
      3,
      3
     ],
@@ -24253,9 +24253,9 @@
    },
    "attacks": {
     "chance": [
-     0.8868,
-     0.8556,
-     0.8501
+     0.8821,
+     0.8538,
+     0.8795
     ],
     "usual": [
      0.7041,
@@ -24291,7 +24291,7 @@
      "summary": "Tension between Sudan and South Sudan is at its usual level. Deadly clashes between their forces in the next six months: very unlikely (2%); war: extremely unlikely (under 1%). They last fought in February 2013."
     }
    ],
-   "summary": "Fighting is going on in Sudan: 317 people were killed in fighting involving the government in November. More deadly fighting in January is almost certain (98%). It's leaning worse: deaths are up 81% on the three months before. Armed groups killing 10 or more civilians in January is very likely (86%). Tension with Ethiopia is above usual; deadly clashes between their forces in the next six months are extremely unlikely (under 1%). Tension with South Sudan is usual; deadly clashes between their forces in the next six months are very unlikely (2%)."
+   "summary": "Fighting is going on in Sudan: 317 people were killed in fighting involving the government in November. More deadly fighting in January is almost certain (98%). It's leaning worse: deaths are up 81% on the three months before. Armed groups killing 10 or more civilians in January is very likely (85%). Tension with Ethiopia is above usual; deadly clashes between their forces in the next six months are extremely unlikely (under 1%). Tension with South Sudan is usual; deadly clashes between their forces in the next six months are very unlikely (2%)."
   },
   {
    "id": 380,
@@ -24309,7 +24309,7 @@
    "fighting": {
     "chance": [
      0.0028,
-     0.0039,
+     0.0038,
      0.0047
     ],
     "usual": [
@@ -24328,7 +24328,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -24339,7 +24339,7 @@
     ],
     "rank": [
      103,
-     99,
+     94,
      92
     ],
     "why": [
@@ -24348,9 +24348,9 @@
    },
    "attacks": {
     "chance": [
-     0.008,
+     0.0077,
      0.0096,
-     0.012
+     0.0121
     ],
     "usual": [
      0.0084,
@@ -24358,9 +24358,9 @@
      0.0098
     ],
     "rank": [
-     45,
      46,
-     46
+     46,
+     45
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -24385,7 +24385,7 @@
    "fighting": {
     "chance": [
      0.7236,
-     0.7119,
+     0.728,
      0.7024
     ],
     "usual": [
@@ -24406,8 +24406,8 @@
    },
    "major_war": {
     "chance": [
-     0.0024,
-     0.0043,
+     0.0023,
+     0.0044,
      0.0052
     ],
     "usual": [
@@ -24416,7 +24416,7 @@
      0.008
     ],
     "rank": [
-     18,
+     17,
      19,
      19
     ],
@@ -24427,9 +24427,9 @@
    },
    "attacks": {
     "chance": [
-     0.7312,
-     0.7591,
-     0.6785
+     0.7222,
+     0.7778,
+     0.6802
     ],
     "usual": [
      0.7041,
@@ -24438,7 +24438,7 @@
     ],
     "rank": [
      8,
-     7,
+     6,
      8
     ],
     "why": [
@@ -24456,7 +24456,7 @@
      "summary": "Syria and Israel have clashed in the past year. Deadly clashes between their forces in the next six months: very likely (91%); war: extremely unlikely (under 1%). They last fought in October 2026."
     }
    ],
-   "summary": "Fighting is going on in Syria: 26 people were killed in fighting involving the government in November. More deadly fighting in January is likely (71%). It's leaning worse: deaths are up 78% on the three months before. Armed groups killing 10 or more civilians in January is likely (76%)."
+   "summary": "Fighting is going on in Syria: 26 people were killed in fighting involving the government in November. More deadly fighting in January is likely (73%). It's leaning worse: deaths are up 78% on the three months before. Armed groups killing 10 or more civilians in January is likely (78%)."
   },
   {
    "id": 702,
@@ -24474,7 +24474,7 @@
    "fighting": {
     "chance": [
      0.0049,
-     0.006,
+     0.0061,
      0.0065
     ],
     "usual": [
@@ -24484,7 +24484,7 @@
     ],
     "rank": [
      52,
-     53,
+     52,
      55
     ],
     "why": [
@@ -24494,7 +24494,7 @@
    },
    "major_war": {
     "chance": [
-     0.0003,
+     0.0002,
      0.0003,
      0.0004
     ],
@@ -24505,7 +24505,7 @@
     ],
     "rank": [
      48,
-     44,
+     45,
      46
     ],
     "why": [
@@ -24515,9 +24515,9 @@
    },
    "attacks": {
     "chance": [
-     0.003,
-     0.004,
-     0.0041
+     0.0032,
+     0.0038,
+     0.004
     ],
     "usual": [
      0.0084,
@@ -24562,7 +24562,7 @@
    "fighting": {
     "chance": [
      0.0018,
-     0.0024,
+     0.0025,
      0.0035
     ],
     "usual": [
@@ -24572,7 +24572,7 @@
     ],
     "rank": [
      73,
-     76,
+     75,
      69
     ],
     "why": [
@@ -24601,9 +24601,9 @@
    },
    "attacks": {
     "chance": [
-     0.0018,
+     0.002,
      0.0019,
-     0.0019
+     0.0023
     ],
     "usual": [
      0.0084,
@@ -24611,9 +24611,9 @@
      0.0098
     ],
     "rank": [
-     72,
-     74,
-     76
+     69,
+     73,
+     70
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -24638,7 +24638,7 @@
    "fighting": {
     "chance": [
      0.0304,
-     0.0403,
+     0.0383,
      0.0399
     ],
     "usual": [
@@ -24658,7 +24658,7 @@
    "major_war": {
     "chance": [
      0.0006,
-     0.0012,
+     0.0011,
      0.0014
     ],
     "usual": [
@@ -24668,7 +24668,7 @@
     ],
     "rank": [
      33,
-     29,
+     31,
      30
     ],
     "why": [
@@ -24677,9 +24677,9 @@
    },
    "attacks": {
     "chance": [
-     0.0056,
-     0.0078,
-     0.007
+     0.0057,
+     0.0071,
+     0.0073
     ],
     "usual": [
      0.0084,
@@ -24689,7 +24689,7 @@
     "rank": [
      50,
      48,
-     52
+     50
     ],
     "why": [
      "None in November 2026; the last month at this level was October 2013"
@@ -24744,7 +24744,7 @@
    },
    "major_war": {
     "chance": [
-     0.0004,
+     0.0003,
      0.0002,
      0.0003
     ],
@@ -24754,7 +24754,7 @@
      0.0004
     ],
     "rank": [
-     38,
+     39,
      50,
      53
     ],
@@ -24765,9 +24765,9 @@
    },
    "attacks": {
     "chance": [
-     0.0021,
-     0.0021,
-     0.0019
+     0.0022,
+     0.002,
+     0.0023
     ],
     "usual": [
      0.0084,
@@ -24775,9 +24775,9 @@
      0.0098
     ],
     "rank": [
-     65,
+     67,
      72,
-     77
+     71
     ],
     "why": [
      "None in November 2026; the last month at this level was February 2023",
@@ -24803,7 +24803,7 @@
    "fighting": {
     "chance": [
      0.0014,
-     0.0015,
+     0.0014,
      0.0015
     ],
     "usual": [
@@ -24813,7 +24813,7 @@
     ],
     "rank": [
      84,
-     91,
+     93,
      95
     ],
     "why": [
@@ -24822,7 +24822,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -24833,7 +24833,7 @@
     ],
     "rank": [
      87,
-     97,
+     100,
      111
     ],
     "why": [
@@ -24842,8 +24842,8 @@
    },
    "attacks": {
     "chance": [
-     0.0009,
-     0.0011,
+     0.001,
+     0.001,
      0.0011
     ],
     "usual": [
@@ -24852,9 +24852,9 @@
      0.0098
     ],
     "rank": [
-     101,
-     95,
-     92
+     98,
+     99,
+     98
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -24898,7 +24898,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -24919,8 +24919,8 @@
    "attacks": {
     "chance": [
      0.0011,
-     0.001,
-     0.0011
+     0.0013,
+     0.001
     ],
     "usual": [
      0.0084,
@@ -24928,9 +24928,9 @@
      0.0098
     ],
     "rank": [
-     88,
-     96,
-     97
+     89,
+     85,
+     101
     ],
     "why": [
      "None in November 2026; the last month at this level was June 2015"
@@ -24955,7 +24955,7 @@
    "fighting": {
     "chance": [
      0.0081,
-     0.0136,
+     0.0131,
      0.0216
     ],
     "usual": [
@@ -24965,7 +24965,7 @@
     ],
     "rank": [
      46,
-     46,
+     47,
      45
     ],
     "why": [
@@ -24975,7 +24975,7 @@
    },
    "major_war": {
     "chance": [
-     0.0003,
+     0.0002,
      0.0003,
      0.0004
     ],
@@ -24985,8 +24985,8 @@
      0.0004
     ],
     "rank": [
-     53,
-     46,
+     52,
+     47,
      47
     ],
     "why": [
@@ -24996,9 +24996,9 @@
    },
    "attacks": {
     "chance": [
-     0.0035,
-     0.0047,
-     0.0047
+     0.0037,
+     0.0046,
+     0.0043
     ],
     "usual": [
      0.0084,
@@ -25006,9 +25006,9 @@
      0.0098
     ],
     "rank": [
-     58,
+     57,
      59,
-     58
+     59
     ],
     "why": [
      "None in November 2026; the last month at this level was January 2017",
@@ -25034,7 +25034,7 @@
    "fighting": {
     "chance": [
      0.0043,
-     0.0076,
+     0.0074,
      0.0092
     ],
     "usual": [
@@ -25065,7 +25065,7 @@
     ],
     "rank": [
      70,
-     57,
+     58,
      50
     ],
     "why": [
@@ -25075,9 +25075,9 @@
    },
    "attacks": {
     "chance": [
-     0.0136,
-     0.0131,
-     0.0291
+     0.0139,
+     0.0135,
+     0.0267
     ],
     "usual": [
      0.0084,
@@ -25113,7 +25113,7 @@
    "fighting": {
     "chance": [
      0.9843,
-     0.9895,
+     0.9881,
      0.9772
     ],
     "usual": [
@@ -25133,8 +25133,8 @@
    },
    "major_war": {
     "chance": [
-     0.9421,
-     0.9836,
+     0.9517,
+     0.9842,
      0.9653
     ],
     "usual": [
@@ -25154,9 +25154,9 @@
    },
    "attacks": {
     "chance": [
-     0.0709,
-     0.0367,
-     0.0543
+     0.0684,
+     0.0354,
+     0.0466
     ],
     "usual": [
      0.0084,
@@ -25166,7 +25166,7 @@
     "rank": [
      21,
      30,
-     26
+     27
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years",
@@ -25220,7 +25220,7 @@
    "fighting": {
     "chance": [
      0.002,
-     0.0046,
+     0.0043,
      0.0049
     ],
     "usual": [
@@ -25239,7 +25239,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0002
     ],
@@ -25259,7 +25259,7 @@
    },
    "attacks": {
     "chance": [
-     0.0013,
+     0.0012,
      0.0011,
      0.0013
     ],
@@ -25269,8 +25269,8 @@
      0.0098
     ],
     "rank": [
-     80,
-     93,
+     88,
+     94,
      86
     ],
     "why": [
@@ -25306,7 +25306,7 @@
     ],
     "rank": [
      125,
-     127,
+     125,
      127
     ],
     "why": [
@@ -25315,7 +25315,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -25326,7 +25326,7 @@
     ],
     "rank": [
      122,
-     129,
+     128,
      124
     ],
     "why": [
@@ -25335,9 +25335,9 @@
    },
    "attacks": {
     "chance": [
-     0.0011,
+     0.0009,
      0.001,
-     0.0014
+     0.0019
     ],
     "usual": [
      0.0084,
@@ -25345,9 +25345,9 @@
      0.0098
     ],
     "rank": [
-     91,
-     98,
-     84
+     109,
+     101,
+     76
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -25391,7 +25391,7 @@
    "fighting": {
     "chance": [
      0.003,
-     0.0023,
+     0.0021,
      0.0034
     ],
     "usual": [
@@ -25410,7 +25410,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0,
      0.0
     ],
@@ -25430,9 +25430,9 @@
    },
    "attacks": {
     "chance": [
-     0.0036,
-     0.0052,
-     0.0057
+     0.004,
+     0.0056,
+     0.0054
     ],
     "usual": [
      0.0084,
@@ -25440,7 +25440,7 @@
      0.0098
     ],
     "rank": [
-     57,
+     56,
      56,
      55
     ],
@@ -25505,7 +25505,7 @@
     ],
     "rank": [
      90,
-     86,
+     87,
      81
     ],
     "why": [
@@ -25515,7 +25515,7 @@
    },
    "major_war": {
     "chance": [
-     0.0003,
+     0.0002,
      0.0002,
      0.0002
     ],
@@ -25525,8 +25525,8 @@
      0.0004
     ],
     "rank": [
-     52,
-     55,
+     51,
+     54,
      58
     ],
     "why": [
@@ -25536,9 +25536,9 @@
    },
    "attacks": {
     "chance": [
+     0.0011,
      0.001,
-     0.001,
-     0.0011
+     0.001
     ],
     "usual": [
      0.0084,
@@ -25546,9 +25546,9 @@
      0.0098
     ],
     "rank": [
-     96,
-     97,
-     100
+     94,
+     98,
+     103
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
@@ -25573,7 +25573,7 @@
    "fighting": {
     "chance": [
      0.0157,
-     0.0192,
+     0.0188,
      0.023
     ],
     "usual": [
@@ -25583,7 +25583,7 @@
     ],
     "rank": [
      40,
-     43,
+     42,
      42
     ],
     "why": [
@@ -25592,8 +25592,8 @@
    },
    "major_war": {
     "chance": [
-     0.0003,
-     0.0007,
+     0.0002,
+     0.0009,
      0.0007
     ],
     "usual": [
@@ -25602,8 +25602,8 @@
      0.0004
     ],
     "rank": [
-     45,
-     34,
+     47,
+     33,
      35
     ],
     "why": [
@@ -25612,8 +25612,8 @@
    },
    "attacks": {
     "chance": [
-     0.0166,
-     0.0172,
+     0.0167,
+     0.0196,
      0.0252
     ],
     "usual": [
@@ -25659,7 +25659,7 @@
    "fighting": {
     "chance": [
      0.9588,
-     0.971,
+     0.9702,
      0.9654
     ],
     "usual": [
@@ -25680,8 +25680,8 @@
    },
    "major_war": {
     "chance": [
-     0.2474,
-     0.3524,
+     0.2468,
+     0.3417,
      0.1717
     ],
     "usual": [
@@ -25702,9 +25702,9 @@
    },
    "attacks": {
     "chance": [
-     0.2473,
-     0.2156,
-     0.1759
+     0.2187,
+     0.2292,
+     0.1951
     ],
     "usual": [
      0.2156,
@@ -25714,7 +25714,7 @@
     "rank": [
      16,
      16,
-     18
+     17
     ],
     "why": [
      "2 civilians killed by armed groups in November 2026, below the 10 mark",
@@ -25741,7 +25741,7 @@
      "summary": "Tension between Israel and Yemen is at its usual level. Deadly clashes between their forces in the next six months: unlikely (6%); war: extremely unlikely (under 1%). They last fought in September 2025."
     }
    ],
-   "summary": "Fighting is going on in Yemen: 834 people were killed in fighting involving the government in November. More deadly fighting in January is almost certain (97%), and escalation to full-scale war is a real possibility (35%). It's leaning worse: deaths are 3 times the three months before. Armed groups killing 10 or more civilians in January is a real possibility (22%). Tension with Saudi Arabia is above usual; deadly clashes between their forces in the next six months are extremely unlikely (under 1%). Tension with Israel is usual; deadly clashes between their forces in the next six months are unlikely (6%)."
+   "summary": "Fighting is going on in Yemen: 834 people were killed in fighting involving the government in November. More deadly fighting in January is almost certain (97%), and escalation to full-scale war is a real possibility (34%). It's leaning worse: deaths are 3 times the three months before. Armed groups killing 10 or more civilians in January is a real possibility (23%). Tension with Saudi Arabia is above usual; deadly clashes between their forces in the next six months are extremely unlikely (under 1%). Tension with Israel is usual; deadly clashes between their forces in the next six months are unlikely (6%)."
   },
   {
    "id": 551,
@@ -25759,7 +25759,7 @@
    "fighting": {
     "chance": [
      0.0017,
-     0.0032,
+     0.0031,
      0.0035
     ],
     "usual": [
@@ -25769,7 +25769,7 @@
     ],
     "rank": [
      79,
-     67,
+     66,
      70
     ],
     "why": [
@@ -25778,7 +25778,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -25789,7 +25789,7 @@
     ],
     "rank": [
      104,
-     89,
+     91,
      89
     ],
     "why": [
@@ -25798,9 +25798,9 @@
    },
    "attacks": {
     "chance": [
-     0.002,
+     0.0021,
      0.0027,
-     0.0032
+     0.0031
     ],
     "usual": [
      0.0084,
@@ -25808,7 +25808,7 @@
      0.0098
     ],
     "rank": [
-     67,
+     68,
      67,
      65
     ],
@@ -25854,7 +25854,7 @@
    },
    "major_war": {
     "chance": [
-     0.0002,
+     0.0001,
      0.0001,
      0.0001
     ],
@@ -25865,7 +25865,7 @@
     ],
     "rank": [
      106,
-     118,
+     119,
      121
     ],
     "why": [
@@ -25874,7 +25874,7 @@
    },
    "attacks": {
     "chance": [
-     0.0008,
+     0.0009,
      0.0009,
      0.001
     ],
@@ -25885,8 +25885,8 @@
     ],
     "rank": [
      113,
-     105,
-     105
+     113,
+     104
     ],
     "why": [
      "No month with 10 or more civilians killed by armed groups in the last 20 years"
